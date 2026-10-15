@@ -3,3 +3,6 @@
 <p align="center"><a href="#why">Why</a> · <a href="#proven-in-production">Proven in production</a> · <a href="#how-teams-use-it">How teams use it</a> · <a href="#getting-started">Getting started</a> · <a href="#skills">Skills</a> · <a href="#models">Models</a> · <a href="#license">License</a></p>
 
 Once a product decision is made, each skill takes the work one step further until it's done
+
+- Every step has its own skill: ticket, scope, code, in-app check, pull request, review
+- Each skill picks up where the previous one stopped, and teams can swap or extend any of them
