@@ -1,0 +1,5 @@
+<h1><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.svg"><img alt="CoreSkills, AI agent skills for the software development lifecycle (AI-SDLC)" src=".github/assets/hero-light.svg" width="100%"></picture></h1>
+
+<p align="center"><a href="#why">Why</a> · <a href="#proven-in-production">Proven in production</a> · <a href="#how-teams-use-it">How teams use it</a> · <a href="#getting-started">Getting started</a> · <a href="#skills">Skills</a> · <a href="#models">Models</a> · <a href="#license">License</a></p>
+
+Once a product decision is made, each skill takes the work one step further until it's done
