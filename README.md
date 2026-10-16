@@ -13,3 +13,5 @@ Once a product decision is made, each skill takes the work one step further unti
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/why-dark.svg"><img alt="Why" src=".github/assets/why-light.svg" width="100%"></picture>
 
+AI frameworks are sets of prompts, often bundled with CLIs and git hooks that a repo then depends on. Good results with AI come from people who know how to use it, guardrails in each repo and a shared process
+
