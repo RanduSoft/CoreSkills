@@ -15,3 +15,4 @@ Once a product decision is made, each skill takes the work one step further unti
 
 AI frameworks are sets of prompts, often bundled with CLIs and git hooks that a repo then depends on. Good results with AI come from people who know how to use it, guardrails in each repo and a shared process
 
+- Mobile, backend and frontend teams build, test and release differently, so one framework can't fit all of them
