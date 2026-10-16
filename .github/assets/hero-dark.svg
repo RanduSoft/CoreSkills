@@ -21,3 +21,10 @@
 <rect width="840" height="232" fill="url(#grid)" opacity=".28"/>
 <rect x="0" y="0" width="840" height="232" rx="0" fill="url(#veil)" stroke="none" stroke-width="1"/>
 <path d="M408  -12l145 77 59-31" fill="none" stroke="#58acd9" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".57"/>
+<path d="M449 232l126-67-49-26-85 45" fill="none" stroke="#58acd9" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".57"/>
+<path d="M853 37l-124 66 44 24 78-42" fill="none" stroke="#58acd9" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".57"/>
+<path d="M693 252l93-49-75-40" fill="none" stroke="#58acd9" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".57"/>
+<path d="M753 71l100-53" fill="none" stroke="#58acd9" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".57"/>
+<path d="M492 90l64 34-32 17" fill="none" stroke="#58acd9" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".57"/>
+<path d="M722 26l98-52" fill="none" stroke="#58acd9" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".57"/>
+<path d="M474 62l96 51 35-19" fill="none" stroke="#45e8d0" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
