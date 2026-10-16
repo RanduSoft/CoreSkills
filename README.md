@@ -8,3 +8,6 @@ Once a product decision is made, each skill takes the work one step further unti
 - Each skill picks up where the previous one stopped, and teams can swap or extend any of them
 - Plain Markdown that teams edit for their own repos, with no CLIs or hooks to remove later
 - One command installs them into Claude Code, Codex, Cursor and other agents
+
+<a name="why"></a>
+
