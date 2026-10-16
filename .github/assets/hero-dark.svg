@@ -13,3 +13,11 @@
 <linearGradient id="face1" x1="0.28" y1="0" x2="0.7" y2="1"><stop offset="0.0" stop-color="#c2faff"/><stop offset="0.5" stop-color="#49c4ff"/><stop offset="1.0" stop-color="#0784dd"/></linearGradient>
 <linearGradient id="edge1" x1="0" y1="0" x2="1" y2="0"><stop offset="0.0" stop-color="#1489d6"/><stop offset="0.333" stop-color="#59c4ff"/><stop offset="0.667" stop-color="#0964bd"/><stop offset="1.0" stop-color="#09549d"/></linearGradient>
 <linearGradient id="face2" x1="0.28" y1="0" x2="0.7" y2="1"><stop offset="0.0" stop-color="#c9ffed"/><stop offset="0.5" stop-color="#72f7dc"/><stop offset="1.0" stop-color="#26ccba"/></linearGradient>
+<linearGradient id="edge2" x1="0" y1="0" x2="1" y2="0"><stop offset="0.0" stop-color="#14ad9f"/><stop offset="0.333" stop-color="#4deed2"/><stop offset="0.667" stop-color="#019998"/><stop offset="1.0" stop-color="#027b86"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="838" height="230" rx="18" fill="url(#sky)" stroke="#24415c" stroke-width="1.4"/>
+<g clip-path="url(#frame)">
+<ellipse cx="648" cy="127" rx="232" ry="192" fill="url(#halo)"/>
+<rect width="840" height="232" fill="url(#grid)" opacity=".28"/>
+<rect x="0" y="0" width="840" height="232" rx="0" fill="url(#veil)" stroke="none" stroke-width="1"/>
+<path d="M408  -12l145 77 59-31" fill="none" stroke="#58acd9" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".57"/>

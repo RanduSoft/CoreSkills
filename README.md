@@ -11,3 +11,5 @@ Once a product decision is made, each skill takes the work one step further unti
 
 <a name="why"></a>
 
+## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/why-dark.svg"><img alt="Why" src=".github/assets/why-light.svg" width="100%"></picture>
+
