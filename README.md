@@ -20,3 +20,5 @@ AI frameworks are sets of prompts, often bundled with CLIs and git hooks that a 
 - Overlapping instruction files confuse agents and fill up their context
 - An agent loads a skill only when the task needs it, so it reads less and AI costs stay low
 - Skills are plain files that a team can edit or delete at any time
+- New models arrive every few months, and updating a skill for one takes minutes
+- A well written Jira or Linear ticket works as the spec for every role
