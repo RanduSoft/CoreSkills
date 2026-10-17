@@ -16,3 +16,7 @@ Once a product decision is made, each skill takes the work one step further unti
 AI frameworks are sets of prompts, often bundled with CLIs and git hooks that a repo then depends on. Good results with AI come from people who know how to use it, guardrails in each repo and a shared process
 
 - Mobile, backend and frontend teams build, test and release differently, so one framework can't fit all of them
+- Tests, linters, CI and `AGENTS.md` files are what keep an agent from breaking things
+- Overlapping instruction files confuse agents and fill up their context
+- An agent loads a skill only when the task needs it, so it reads less and AI costs stay low
+- Skills are plain files that a team can edit or delete at any time
