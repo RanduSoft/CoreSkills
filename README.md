@@ -24,3 +24,4 @@ AI frameworks are sets of prompts, often bundled with CLIs and git hooks that a 
 - A well written Jira or Linear ticket works as the spec for every role
 
 CoreSkills standardizes the process around the tracker and leaves each team free to adapt the skills
+
