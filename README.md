@@ -22,3 +22,5 @@ AI frameworks are sets of prompts, often bundled with CLIs and git hooks that a 
 - Skills are plain files that a team can edit or delete at any time
 - New models arrive every few months, and updating a skill for one takes minutes
 - A well written Jira or Linear ticket works as the spec for every role
+
+CoreSkills standardizes the process around the tracker and leaves each team free to adapt the skills
