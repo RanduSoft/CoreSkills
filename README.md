@@ -26,3 +26,4 @@ AI frameworks are sets of prompts, often bundled with CLIs and git hooks that a 
 CoreSkills standardizes the process around the tracker and leaves each team free to adapt the skills
 
 <a name="proven-in-production"></a>
+

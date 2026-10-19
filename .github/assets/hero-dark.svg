@@ -30,3 +30,17 @@
 <path d="M474 62l96 51 35-19" fill="none" stroke="#45e8d0" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
 <circle cx="474" cy="62" r="7" fill="#45e8d0" stroke="none" stroke-width="1" opacity=".17"/>
 <circle cx="474" cy="62" r="3.8" fill="#45e8d0" stroke="none" stroke-width="1"/>
+<circle cx="474" cy="62" r="1.6" fill="#eaffff" stroke="none" stroke-width="1"/>
+<path d="M512 188l83-44" fill="none" stroke="#6eaaff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+<circle cx="512" cy="188" r="7" fill="#6eaaff" stroke="none" stroke-width="1" opacity=".17"/>
+<circle cx="512" cy="188" r="3.8" fill="#6eaaff" stroke="none" stroke-width="1"/>
+<circle cx="512" cy="188" r="1.6" fill="#eaffff" stroke="none" stroke-width="1"/>
+<path d="M793 55l-117 62" fill="none" stroke="#45e8d0" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+<circle cx="793" cy="55" r="7" fill="#45e8d0" stroke="none" stroke-width="1" opacity=".17"/>
+<circle cx="793" cy="55" r="3.8" fill="#45e8d0" stroke="none" stroke-width="1"/>
+<circle cx="793" cy="55" r="1.6" fill="#eaffff" stroke="none" stroke-width="1"/>
+<path d="M788 185l-110-58" fill="none" stroke="#6eaaff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+<circle cx="788" cy="185" r="7" fill="#6eaaff" stroke="none" stroke-width="1" opacity=".17"/>
+<circle cx="788" cy="185" r="3.8" fill="#6eaaff" stroke="none" stroke-width="1"/>
+<circle cx="788" cy="185" r="1.6" fill="#eaffff" stroke="none" stroke-width="1"/>
+<path d="M760 132l15 8 80-42" fill="none" stroke="#45e8d0" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
