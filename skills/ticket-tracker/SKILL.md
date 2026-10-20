@@ -8,3 +8,5 @@ description: Work out whether a ticket lives in Jira or Linear, find the MCP con
 Settle two things before any ticket work: which tracker, and which tools reach it. Do it once per session and reuse the answer
 
 ## 1. Which tracker
+
+Most people have one tracker connected, so this is usually instant. Take the first one that answers:
