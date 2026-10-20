@@ -3,3 +3,7 @@
 <desc id="desc">AI agent skills for the software development lifecycle (AI-SDLC)</desc>
 <defs>
 <linearGradient id="sky" x1="0" y1="0" x2="1" y2="0"><stop offset="0.0" stop-color="#f6fbff"/><stop offset="0.5" stop-color="#e7f2ff"/><stop offset="1.0" stop-color="#d0f4f3"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#ffffff" stop-opacity="0.58"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<radialGradient id="shadow"><stop stop-color="#32609b" stop-opacity="0.34"/><stop offset="1" stop-color="#32609b" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect x="1" y="1" width="838" height="230" rx="18"/></clipPath>
+<pattern id="grid" width="68" height="36" patternUnits="userSpaceOnUse"><path d="M0 0L68 36M0 36L68 0" fill="none" stroke="#75a9c1" stroke-width=".8"/></pattern>
