@@ -11,3 +11,6 @@ Settle two things before any ticket work: which tracker, and which tools reach i
 
 Most people have one tracker connected, so this is usually instant. Take the first one that answers:
 
+1. **The link says so**: `linear.app/...` is Linear, `*.atlassian.net/...` or another Jira URL is Jira. When that tracker isn't connected, go to setup instead of trying the other one
+2. **Only one is connected**: that's the tracker
+3. **The project says so**: a `Tracker:` line in `AGENTS.md` or `CLAUDE.md`, like `Tracker: Linear, team MOB` or `Tracker: Jira, acme.atlassian.net, project MOB`
