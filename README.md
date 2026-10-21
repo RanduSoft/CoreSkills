@@ -39,3 +39,5 @@ Each team adds its own skills on top of these, and each repo adds its convention
 
 <a name="getting-started"></a>
 
+## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/getting-started-dark.svg"><img alt="Getting started" src=".github/assets/getting-started-light.svg" width="100%"></picture>
+
