@@ -50,3 +50,6 @@
 <path d="M549 27l38 20 86-46" fill="none" stroke="#6eaaff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
 <circle cx="549" cy="27" r="7" fill="#6eaaff" stroke="none" stroke-width="1" opacity=".17"/>
 <circle cx="549" cy="27" r="3.8" fill="#6eaaff" stroke="none" stroke-width="1"/>
+<circle cx="549" cy="27" r="1.6" fill="#eaffff" stroke="none" stroke-width="1"/>
+<path d="M515 108l4 -2.3 4 2.3-4 2.3z" fill="#58acd9" />
+<path d="M549 54l4 -2.3 4 2.3-4 2.3z" fill="#58acd9" />

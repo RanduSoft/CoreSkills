@@ -10,3 +10,4 @@ Settle two things before any ticket work: which tracker, and which tools reach i
 ## 1. Which tracker
 
 Most people have one tracker connected, so this is usually instant. Take the first one that answers:
+

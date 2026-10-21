@@ -35,3 +35,7 @@ We use them daily at [RanduSoft](https://randusoft.ro) and have reshaped them al
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/how-teams-use-it-dark.svg"><img alt="How teams use it" src=".github/assets/how-teams-use-it-light.svg" width="100%"></picture>
 
+Each team adds its own skills on top of these, and each repo adds its conventions in `AGENTS.md` or `CLAUDE.md`. Whatever a repo's rules say about commits, PRs, builds or tests wins over the skills' defaults, so a mobile team and a backend team can work in different ways from the same base
+
+<a name="getting-started"></a>
+
