@@ -45,3 +45,5 @@ Each team adds its own skills on top of these, and each repo adds its convention
 2. Install the [GitHub CLI](https://cli.github.com) with [Homebrew](https://brew.sh) and sign in, picking your company's GitHub when it asks:
 
    ```bash
+   brew install gh && gh auth login
+   ```
