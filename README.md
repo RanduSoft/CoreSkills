@@ -47,3 +47,6 @@ Each team adds its own skills on top of these, and each repo adds its convention
    ```bash
    brew install gh && gh auth login
    ```
+
+3. Install the skills for all of your projects:
+
