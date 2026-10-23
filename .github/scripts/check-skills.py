@@ -7,3 +7,6 @@ SKILLS = ROOT / "skills"
 README = ROOT / "README.md"
 DIAGRAMS = [ROOT / ".github/assets/workflow-dark.svg", ROOT / ".github/assets/workflow-light.svg"]
 OFF_DIAGRAM = {"ticket-tracker"}
+
+errors = []
+

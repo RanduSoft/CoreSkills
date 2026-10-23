@@ -26,3 +26,6 @@
 <path d="M693 252l93-49-75-40" fill="none" stroke="#609dba" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".57"/>
 <path d="M753 71l100-53" fill="none" stroke="#609dba" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".57"/>
 <path d="M492 90l64 34-32 17" fill="none" stroke="#609dba" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".57"/>
+<path d="M722 26l98-52" fill="none" stroke="#609dba" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity=".57"/>
+<path d="M474 62l96 51 35-19" fill="none" stroke="#148f91" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+<circle cx="474" cy="62" r="7" fill="#148f91" stroke="none" stroke-width="1" opacity=".17"/>
