@@ -52,3 +52,5 @@ Each team adds its own skills on top of these, and each repo adds its convention
 
    ```bash
    gh skill install RanduSoft/CoreSkills --all --scope user
+   ```
+

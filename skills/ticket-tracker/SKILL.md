@@ -15,3 +15,6 @@ Most people have one tracker connected, so this is usually instant. Take the fir
 2. **Only one is connected**: that's the tracker
 3. **The project says so**: a `Tracker:` line in `AGENTS.md` or `CLAUDE.md`, like `Tracker: Linear, team MOB` or `Tracker: Jira, acme.atlassian.net, project MOB`
 4. **Ask**: both are connected and nothing above decided it, so ask "Jira or Linear?" once
+
+When you had to ask, offer to add a `Tracker:` line to the project so the next session skips the question
+
