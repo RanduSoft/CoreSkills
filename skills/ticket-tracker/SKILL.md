@@ -18,3 +18,5 @@ Most people have one tracker connected, so this is usually instant. Take the fir
 
 When you had to ask, offer to add a `Tracker:` line to the project so the next session skips the question
 
+## 2. Find the tools
+
