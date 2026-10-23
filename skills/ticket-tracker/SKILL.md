@@ -20,3 +20,6 @@ When you had to ask, offer to add a `Tracker:` line to the project so the next s
 
 ## 2. Find the tools
 
+Look at your available tools by what they do, not by server name. Claude connectors, gateways and clients rename servers, sometimes to a random id, and add prefixes or suffixes (`mcp__<server>__`, `__<hex>`), so match the tool part. Tools may also be hidden until searched for: search the tool catalog for "issue", "jira" and "linear" before deciding nothing is connected
+
+- **Linear**: `get_issue`, `list_issues`, `save_issue` alongside Linear specific ones like `list_issue_statuses` or `list_cycles` (other servers also have a `get_issue`)

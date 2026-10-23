@@ -3,3 +3,4 @@
 Fill every `<placeholder>` before handing it over. Leave out a section that has nothing in it
 
 ```markdown
+You are planning <KEY> in the worktree at "<worktree path>", based on origin/<base>. Read only: change no files, run no builds, write nothing to the tracker
