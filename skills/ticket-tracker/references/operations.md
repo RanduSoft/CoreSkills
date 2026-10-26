@@ -4,3 +4,5 @@ Names as the official servers expose them. Gateways may add prefixes or suffixes
 
 | Operation | Linear | Jira (Atlassian) |
 | --- | --- | --- |
+| Current user | `whoami` | `getJiraCurrentUser` or `atlassianUserInfo` |
+| Read a ticket | `get_issue` | `getJiraIssue` |
