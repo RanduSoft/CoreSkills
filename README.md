@@ -54,3 +54,4 @@ Each team adds its own skills on top of these, and each repo adds its convention
    gh skill install RanduSoft/CoreSkills --all --scope user
    ```
 
+4. In your project, type `connect Jira` or `connect Linear`, then paste a ticket link and ask the agent to fix it
