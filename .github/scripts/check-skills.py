@@ -13,3 +13,4 @@ errors = []
 
 def frontmatter_name(path):
     match = re.search(r"^---\n(.*?)\n---", path.read_text(), re.S)
+    if not match:

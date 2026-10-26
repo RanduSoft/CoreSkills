@@ -7,3 +7,4 @@ The one list of facts that travels with a ticket from skill to skill. Every call
 | Repo path, worktree path | `implement-ticket` |
 | Branch, base branch | `implement-ticket` |
 | Workflow, `pr` or `trunk` | `implement-ticket` |
+| Ticket key, title, link | `implement-ticket` through `ticket-tracker` |
