@@ -55,3 +55,4 @@ Each team adds its own skills on top of these, and each repo adds its convention
    ```
 
 4. In your project, type `connect Jira` or `connect Linear`, then paste a ticket link and ask the agent to fix it
+

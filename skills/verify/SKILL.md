@@ -1,2 +1,3 @@
 ---
 name: verify
+description: Test a code change in the running app, in an iOS simulator or Android emulator for native, React Native, Flutter or other mobile apps and in a browser for web and frontend work, covering the change and everything around it, compared against the design when there is one, then capture screenshots or a recording for the PR. Called by implement-ticket and watch-pr after the build and tests pass. Use directly when the user asks to test, try, check or demo a change in the simulator, emulator or browser
