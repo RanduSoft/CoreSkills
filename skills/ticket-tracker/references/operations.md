@@ -6,3 +6,4 @@ Names as the official servers expose them. Gateways may add prefixes or suffixes
 | --- | --- | --- |
 | Current user | `whoami` | `getJiraCurrentUser` or `atlassianUserInfo` |
 | Read a ticket | `get_issue` | `getJiraIssue` |
+| Read comments | `list_comments` | `listJiraIssueComments` |
