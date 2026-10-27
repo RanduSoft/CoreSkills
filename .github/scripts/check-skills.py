@@ -15,3 +15,6 @@ def frontmatter_name(path):
     match = re.search(r"^---\n(.*?)\n---", path.read_text(), re.S)
     if not match:
         return None
+    found = re.search(r"^name:\s*(\S+)\s*$", match.group(1), re.M)
+    return found.group(1) if found else None
+
