@@ -7,3 +7,4 @@ Offer these once, when only the command line is left. Restart the agent session 
 Builds, runs, takes screenshots and records simulators, and drives the UI through AXe, which it bundles. Needs Xcode 16 or later
 
 - Claude Code: `claude mcp add MobileBuildMCP -- npx -y mobilebuildmcp@latest mcp`
+- Codex: `codex mcp add MobileBuildMCP -- npx -y mobilebuildmcp@latest mcp`
