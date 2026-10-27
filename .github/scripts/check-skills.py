@@ -18,3 +18,6 @@ def frontmatter_name(path):
     found = re.search(r"^name:\s*(\S+)\s*$", match.group(1), re.M)
     return found.group(1) if found else None
 
+
+skills = sorted(p.name for p in SKILLS.iterdir() if (p / "SKILL.md").is_file())
+for name in skills:

@@ -7,3 +7,5 @@ Names as the official servers expose them. Gateways may add prefixes or suffixes
 | Current user | `whoami` | `getJiraCurrentUser` or `atlassianUserInfo` |
 | Read a ticket | `get_issue` | `getJiraIssue` |
 | Read comments | `list_comments` | `listJiraIssueComments` |
+| Search | `list_issues` with a query or filters | `searchJiraIssuesUsingJql` |
+| Teams or projects | `list_teams`, `list_projects` | `listJiraProjects` |
