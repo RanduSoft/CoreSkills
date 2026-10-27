@@ -58,3 +58,7 @@ Each team adds its own skills on top of these, and each repo adds its convention
 
 Describe what you want and the agent picks the skill:
 
+| You want to | Type something like |
+| --- | --- |
+| Understand a ticket | "what's ABC-123 about?" |
+| Get it done | "fix ABC-123" or "work on ABC-123 and ABC-124" |
