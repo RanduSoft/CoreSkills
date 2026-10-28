@@ -4,3 +4,5 @@ description: Test a code change in the running app, in an iOS simulator or Andro
 ---
 
 # Verify in app
+
+Builds and tests cover the code paths. This skill tests what the user will see, then keeps the proof for the PR
