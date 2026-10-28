@@ -9,3 +9,5 @@ Names as the official servers expose them. Gateways may add prefixes or suffixes
 | Read comments | `list_comments` | `listJiraIssueComments` |
 | Search | `list_issues` with a query or filters | `searchJiraIssuesUsingJql` |
 | Teams or projects | `list_teams`, `list_projects` | `listJiraProjects` |
+| Create | `save_issue` without an id | `createJiraIssue` |
+| Required fields | team is enough | `getJiraIssueTypeMetaWithFields` |

@@ -8,3 +8,4 @@ Quote every path in commands, it may contain spaces
 
 ## Writing
 Succinct, no filler, no em dashes, no periods at the end of sentences
+
