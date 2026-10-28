@@ -21,3 +21,6 @@ def frontmatter_name(path):
 
 skills = sorted(p.name for p in SKILLS.iterdir() if (p / "SKILL.md").is_file())
 for name in skills:
+    declared = frontmatter_name(SKILLS / name / "SKILL.md")
+    if declared != name:
+        errors.append(f"skills/{name}/SKILL.md declares name '{declared}', expected '{name}'")

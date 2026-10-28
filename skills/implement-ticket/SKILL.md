@@ -4,3 +4,6 @@ description: Implement or fix one or more Jira or Linear tickets end to end, eac
 ---
 
 # Implement ticket
+
+One ticket or a batch, the flow is the same. The ticket says what to build, the code says how: each ticket gets investigated, the user picks the approach, then its own agent builds it in its own worktree. Agents run in parallel, and every ticket ends verified, as a PR handed to human review or, in trunk based repos, pushed straight to the base branch
+
