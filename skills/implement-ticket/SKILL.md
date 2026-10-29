@@ -12,3 +12,4 @@ The repo's own rules come first. Its `AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING` an
 Everything written along the way (commits, PR text, reports) stays succinct, with no filler, no em dashes and no periods at the end of sentences
 
 ## 1. Preflight
+
