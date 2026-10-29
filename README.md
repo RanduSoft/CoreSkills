@@ -66,3 +66,7 @@ Describe what you want and the agent picks the skill:
 | Check a change | "test this in the simulator" |
 
 The skills offer to install anything else they need, like Xcode or Android Studio tools for the simulator check, or the Atlassian CLI as a Jira fallback
+
+To share the skills with a team, install them with `--scope project` and commit them through review like any other change. `--agent` skips the agent question, behind a firewall `gh skill install ./CoreSkills --from-local --all` works from a clone, and `gh skill update --all` updates them. `gh skill` is still in preview, so its flags may change
+
+<a name="skills"></a>

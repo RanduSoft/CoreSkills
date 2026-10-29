@@ -17,3 +17,4 @@ You are judging one review comment or failing CI check on a PR, and fixing the c
 - App check target: <simulator, emulator, browser or "none">
 - Current commit message on the PR: <git log -1 --format=%B "origin/<branch>">
 - Commit and push procedure: "<absolute path to open-pr/references/commit-and-push.md>"
+
