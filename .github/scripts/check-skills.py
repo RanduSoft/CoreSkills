@@ -24,3 +24,4 @@ for name in skills:
     declared = frontmatter_name(SKILLS / name / "SKILL.md")
     if declared != name:
         errors.append(f"skills/{name}/SKILL.md declares name '{declared}', expected '{name}'")
+

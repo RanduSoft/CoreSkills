@@ -7,3 +7,8 @@ description: Implement or fix one or more Jira or Linear tickets end to end, eac
 
 One ticket or a batch, the flow is the same. The ticket says what to build, the code says how: each ticket gets investigated, the user picks the approach, then its own agent builds it in its own worktree. Agents run in parallel, and every ticket ends verified, as a PR handed to human review or, in trunk based repos, pushed straight to the base branch
 
+The repo's own rules come first. Its `AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING` and hooks override the defaults here wherever they say something, from commit style to how verification runs
+
+Everything written along the way (commits, PR text, reports) stays succinct, with no filler, no em dashes and no periods at the end of sentences
+
+## 1. Preflight
