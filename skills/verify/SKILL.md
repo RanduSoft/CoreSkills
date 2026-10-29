@@ -7,3 +7,4 @@ description: Test a code change in the running app, in an iOS simulator or Andro
 
 Builds and tests cover the code paths. This skill tests what the user will see, then keeps the proof for the PR
 
+It needs the worktree path, what changed and what to check, usually the acceptance criteria or repro steps. A caller may also pass the device or port to use and a folder for screenshots. Changes with nothing to run, like a backend library or a CI config, skip this skill, the tests are the check

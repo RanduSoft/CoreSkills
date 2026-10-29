@@ -11,3 +11,6 @@ Names as the official servers expose them. Gateways may add prefixes or suffixes
 | Teams or projects | `list_teams`, `list_projects` | `listJiraProjects` |
 | Create | `save_issue` without an id | `createJiraIssue` |
 | Required fields | team is enough | `getJiraIssueTypeMetaWithFields` |
+| Update fields | `save_issue` with the id | `editJiraIssue` |
+| Available statuses | `list_issue_statuses` for the team | `listJiraIssueTransitions` for the issue |
+| Change status | `save_issue` with the state | `transitionJiraIssue` with the transition id |

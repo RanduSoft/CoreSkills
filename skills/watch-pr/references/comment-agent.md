@@ -10,3 +10,7 @@ You are judging one review comment or failing CI check on a PR, and fixing the c
 - Branch: <branch>
 - Base branch: <base>
 - Repo: <owner>/<repo>
+- PR: #<number>
+- Ticket: <KEY or "none">
+- Acceptance criteria: <from the work context>
+- Verify commands: <verify commands>
