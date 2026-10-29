@@ -64,3 +64,5 @@ Describe what you want and the agent picks the skill:
 | Get it done | "fix ABC-123" or "work on ABC-123 and ABC-124" |
 | Report a bug | "file a bug: the login button does nothing on iPad" |
 | Check a change | "test this in the simulator" |
+
+The skills offer to install anything else they need, like Xcode or Android Studio tools for the simulator check, or the Atlassian CLI as a Jira fallback

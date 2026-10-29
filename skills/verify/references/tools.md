@@ -9,3 +9,5 @@ Builds, runs, takes screenshots and records simulators, and drives the UI throug
 - Claude Code: `claude mcp add MobileBuildMCP -- npx -y mobilebuildmcp@latest mcp`
 - Codex: `codex mcp add MobileBuildMCP -- npx -y mobilebuildmcp@latest mcp`
 - Without Node: `brew tap getsentry/xcodebuildmcp && brew install mobilebuildmcp`
+
+Its UI automation tools may need turning on in its config. https://github.com/getsentry/MobileBuildMCP

@@ -7,3 +7,6 @@ You are judging one review comment or failing CI check on a PR, and fixing the c
 
 ## Context
 - Worktree: "<absolute worktree path>"
+- Branch: <branch>
+- Base branch: <base>
+- Repo: <owner>/<repo>
