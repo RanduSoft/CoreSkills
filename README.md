@@ -73,3 +73,4 @@ To share the skills with a team, install them with `--scope project` and commit 
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/skills-dark.svg"><img alt="Skills" src=".github/assets/skills-light.svg" width="100%"></picture>
 
+Each skill does one job and hands the work to the next, and each one also works on its own. Dashed lines lead from skills that are still planned

@@ -4,3 +4,4 @@ description: Write and file a Jira or Linear ticket from the team's bug or task 
 ---
 
 # Create ticket
+

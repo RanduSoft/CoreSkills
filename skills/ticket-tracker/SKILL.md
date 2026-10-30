@@ -27,3 +27,4 @@ Look at your available tools by what they do, not by server name. Claude connect
 - **Hidden behind a gateway**: when you see meta tools instead, search them for `jira` and `linear` before deciding nothing is connected. That means `discover` with `executeRead` and `executeWrite` (Atlassian), `search_tools` with `execute_tool` (Runlayer), `COMPOSIO_*` (Composio) or `portal_list_servers` (Cloudflare)
 
 Nothing found but a config mentions the tracker (`.mcp.json`, `~/.claude.json`, `~/.cursor/mcp.json`, `~/.codex/config.toml`, `.vscode/mcp.json`), with a `linear`, `atlassian` or `runlayer` entry, or a URL containing `/api/v1/proxy/`: it's set up but not signed in or not loaded. Tell the user to authenticate (`/mcp` in Claude Code) or restart the session, don't send them through setup again
+
