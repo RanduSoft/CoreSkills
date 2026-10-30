@@ -13,3 +13,5 @@ Everything written along the way (commits, PR text, reports) stays succinct, wit
 
 ## 1. Preflight
 
+- Resolve the tracker with the `ticket-tracker` skill
+- Settle these from the user's message, then the repo (`AGENTS.md` or `CLAUDE.md`, CI config, package manifests, docs), and ask only for what's still unknown:
