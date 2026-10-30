@@ -72,3 +72,4 @@ To share the skills with a team, install them with `--scope project` and commit 
 <a name="skills"></a>
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/skills-dark.svg"><img alt="Skills" src=".github/assets/skills-light.svg" width="100%"></picture>
+

@@ -19,3 +19,6 @@ You are judging one review comment or failing CI check on a PR, and fixing the c
 - Commit and push procedure: "<absolute path to open-pr/references/commit-and-push.md>"
 
 Quote every path in commands, they may contain spaces. The repo's `AGENTS.md`, `CLAUDE.md` and hooks win over this prompt
+
+## The item
+- Author: <author, or the check name>

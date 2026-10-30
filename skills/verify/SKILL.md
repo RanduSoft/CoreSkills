@@ -13,3 +13,4 @@ The repo's `AGENTS.md` or `CLAUDE.md` comes first when it says how to run or tes
 
 ## 1. Pick the target
 
+From the files that changed and the project type:
