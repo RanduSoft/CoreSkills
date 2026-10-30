@@ -70,3 +70,4 @@ The skills offer to install anything else they need, like Xcode or Android Studi
 To share the skills with a team, install them with `--scope project` and commit them through review like any other change. `--agent` skips the agent question, behind a firewall `gh skill install ./CoreSkills --from-local --all` works from a clone, and `gh skill update --all` updates them. `gh skill` is still in preview, so its flags may change
 
 <a name="skills"></a>
+
