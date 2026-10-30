@@ -14,3 +14,6 @@ Names as the official servers expose them. Gateways may add prefixes or suffixes
 | Update fields | `save_issue` with the id | `editJiraIssue` |
 | Available statuses | `list_issue_statuses` for the team | `listJiraIssueTransitions` for the issue |
 | Change status | `save_issue` with the state | `transitionJiraIssue` with the transition id |
+| Assign | `save_issue` with assignee `me` or a name | `editJiraIssue` with an account id from `lookupJiraAccountId` |
+| Comment | `save_comment` | `addOrEditJiraIssueComment` |
+| Labels | `list_issue_labels` | allowed values from `getJiraIssueTypeMetaWithFields` |
