@@ -75,3 +75,4 @@ To share the skills with a team, install them with `--scope project` and commit 
 
 Each skill does one job and hands the work to the next, and each one also works on its own. Dashed lines lead from skills that are still planned
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/workflow-dark.svg"><img alt="How the skills connect, from a product decision to human review" src=".github/assets/workflow-light.svg" width="100%"></picture></p>
