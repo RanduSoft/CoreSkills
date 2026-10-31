@@ -9,3 +9,5 @@ Quote every path in commands, it may contain spaces
 ## Writing
 Succinct, no filler, no em dashes, no periods at the end of sentences
 
+## Ticket
+Fetch it with its comments, attachments and linked tickets: <tool and parameters for this tracker>. Tracker tools may be hidden until you search the tool catalog for them

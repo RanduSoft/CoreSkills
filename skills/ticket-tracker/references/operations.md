@@ -17,3 +17,4 @@ Names as the official servers expose them. Gateways may add prefixes or suffixes
 | Assign | `save_issue` with assignee `me` or a name | `editJiraIssue` with an account id from `lookupJiraAccountId` |
 | Comment | `save_comment` | `addOrEditJiraIssueComment` |
 | Labels | `list_issue_labels` | allowed values from `getJiraIssueTypeMetaWithFields` |
+| Priorities and components | priority is a number, 1 urgent to 4 low, 0 none | allowed values from `getJiraIssueTypeMetaWithFields` |

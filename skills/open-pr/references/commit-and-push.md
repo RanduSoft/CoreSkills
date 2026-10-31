@@ -6,3 +6,4 @@ The repo's own rules come first: `AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING`, commi
 
 ## 1. Commit what belongs to the change
 
+```bash
