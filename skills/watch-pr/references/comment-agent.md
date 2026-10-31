@@ -24,3 +24,5 @@ Quote every path in commands, they may contain spaces. The repo's `AGENTS.md`, `
 - Author: <author, or the check name>
 - Where: <path:line for an inline comment, otherwise "general comment", "review" or "CI check">
 - Body:
+"""
+<full comment body, or the failing part of the check log>

@@ -21,3 +21,4 @@ Everything written along the way (commits, PR text, reports) stays succinct, wit
 | Workflow | `pr`. Use `trunk` only when `AGENTS.md` or `CLAUDE.md` says `Workflow: trunk` |
 | Base branch | the repo's default branch |
 | Verify commands | the build plus the tests, and lint only when the repo has a lint config or CI runs it |
+| App check | `verify` for anything a user can see, skipped for changes with nothing to run |
