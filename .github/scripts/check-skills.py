@@ -25,3 +25,6 @@ for name in skills:
     if declared != name:
         errors.append(f"skills/{name}/SKILL.md declares name '{declared}', expected '{name}'")
 
+readme = README.read_text()
+linked = set(re.findall(r"^\| \[`([a-z0-9-]+)`\]\(skills/([a-z0-9-]+)/SKILL\.md\) \|", readme, re.M))
+planned = set(re.findall(r"^\| `([a-z0-9-]+)` \|", readme, re.M))
