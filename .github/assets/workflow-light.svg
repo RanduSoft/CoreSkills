@@ -1,3 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="430" viewBox="0 0 840 430" role="img" aria-labelledby="title desc">
 <title id="title">CoreSkills workflow</title>
 <desc id="desc">Planned product-decision and design-review lead to create-ticket, then optionally discuss-ticket, then implement-ticket, which plans, asks you, builds and uses verify / The pull request route goes through open-pr and watch-pr to human review / Workflow: trunk pushes directly to the base branch</desc>
+<rect x="1" y="1" width="838" height="428" rx="18" fill="#f6f9fd" stroke="#cbd9e8" stroke-width="1.25"/>
+<rect x="24" y="24" width="276" height="52" rx="11" fill="#ffffff" stroke="#cbd9e8" stroke-width="1.2"/>
+<g transform="translate(36 40) scale(0.833333)"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9ZM10 21h4" fill="none" stroke="#516886" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="65" y="55" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15.5" font-weight="600" letter-spacing="-0.45" text-anchor="start" fill="#122b46">product-decision</text>
+<rect x="222" y="36" width="68" height="28" rx="8" fill="#f1edff" stroke="none" stroke-width="1"/>
+<text x="256" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#6347b5" textLength="53" lengthAdjust="spacingAndGlyphs">Planned</text>
+<rect x="24" y="88" width="276" height="52" rx="11" fill="#ffffff" stroke="#cbd9e8" stroke-width="1.2"/>
+<g transform="translate(36 104) scale(0.833333)"><path d="M3 9l4-6h10l4 6-9 12ZM3 9h18M12 21L9 9l3-6 3 6Z" fill="none" stroke="#516886" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g>

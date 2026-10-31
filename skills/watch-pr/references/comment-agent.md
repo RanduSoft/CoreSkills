@@ -22,3 +22,5 @@ Quote every path in commands, they may contain spaces. The repo's `AGENTS.md`, `
 
 ## The item
 - Author: <author, or the check name>
+- Where: <path:line for an inline comment, otherwise "general comment", "review" or "CI check">
+- Body:
