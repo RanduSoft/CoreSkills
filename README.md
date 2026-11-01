@@ -79,3 +79,5 @@ Each skill does one job and hands the work to the next, and each one also works 
 
 | Skill | Does | Steps |
 | --- | --- | --- |
+| [`create-ticket`](skills/create-ticket/SKILL.md) | Files a ticket from the team's template, assigned to you | find the project → check duplicates → draft → you confirm |
+| [`discuss-ticket`](skills/discuss-ticket/SKILL.md) | Scopes a ticket with you before any code changes | read the ticket → read the code → brief → discuss |
