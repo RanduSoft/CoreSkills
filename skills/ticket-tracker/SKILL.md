@@ -28,3 +28,5 @@ Look at your available tools by what they do, not by server name. Claude connect
 
 Nothing found but a config mentions the tracker (`.mcp.json`, `~/.claude.json`, `~/.cursor/mcp.json`, `~/.codex/config.toml`, `.vscode/mcp.json`), with a `linear`, `atlassian` or `runlayer` entry, or a URL containing `/api/v1/proxy/`: it's set up but not signed in or not loaded. Tell the user to authenticate (`/mcp` in Claude Code) or restart the session, don't send them through setup again
 
+## 3. Nothing connected
+
