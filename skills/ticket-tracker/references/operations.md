@@ -18,3 +18,5 @@ Names as the official servers expose them. Gateways may add prefixes or suffixes
 | Comment | `save_comment` | `addOrEditJiraIssueComment` |
 | Labels | `list_issue_labels` | allowed values from `getJiraIssueTypeMetaWithFields` |
 | Priorities and components | priority is a number, 1 urgent to 4 low, 0 none | allowed values from `getJiraIssueTypeMetaWithFields` |
+| Cycles or sprints | `list_cycles` for the team | boards and sprints tools, reached through `discover` |
+| Projects, epics, parents | `project`, `milestone` and `parentId` on `save_issue` | epic or parent issue key on create |

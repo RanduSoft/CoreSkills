@@ -31,3 +31,4 @@ planned = set(re.findall(r"^\| `([a-z0-9-]+)` \|", readme, re.M))
 for name, folder in linked:
     if name != folder:
         errors.append(f"README links `{name}` to skills/{folder}")
+    if folder not in skills:

@@ -26,3 +26,4 @@ Quote every path in commands, they may contain spaces. The repo's `AGENTS.md`, `
 - Body:
 """
 <full comment body, or the failing part of the check log>
+"""
