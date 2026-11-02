@@ -20,3 +20,5 @@ Names as the official servers expose them. Gateways may add prefixes or suffixes
 | Priorities and components | priority is a number, 1 urgent to 4 low, 0 none | allowed values from `getJiraIssueTypeMetaWithFields` |
 | Cycles or sprints | `list_cycles` for the team | boards and sprints tools, reached through `discover` |
 | Projects, epics, parents | `project`, `milestone` and `parentId` on `save_issue` | epic or parent issue key on create |
+| Relations and links | `relatedTo`, `blocks`, `blockedBy` and `links` on `save_issue` | issue links through `discover` |
+| Branch name | the issue's suggested git branch name | none, build `<KEY>-<title in lowercase kebab case>` |

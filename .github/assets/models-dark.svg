@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="60" viewBox="0 0 840 60" role="img" aria-labelledby="title">
+<title id="title">Models</title>
+<rect x="0" y="8" width="44" height="44" rx="12" fill="#103437" stroke="none" stroke-width="1"/>
+<g transform="translate(9 17) scale(1.08333)"><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2M7 5h10q2 0 2 2v10q0 2-2 2H7q-2 0-2-2V7q0-2 2-2ZM9.5 9.5h5v5h-5Z" fill="none" stroke="#50e7d0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="59" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.65" text-anchor="start" fill="#eff6ff">Models</text>

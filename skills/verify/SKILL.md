@@ -15,3 +15,4 @@ The repo's `AGENTS.md` or `CLAUDE.md` comes first when it says how to run or tes
 
 From the files that changed and the project type:
 
+- **Native iOS, iPadOS, watchOS, tvOS, visionOS**: a simulator
