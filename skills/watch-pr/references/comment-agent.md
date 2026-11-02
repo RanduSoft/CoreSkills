@@ -27,3 +27,6 @@ Quote every path in commands, they may contain spaces. The repo's `AGENTS.md`, `
 """
 <full comment body, or the failing part of the check log>
 """
+
+## Task
+1. Work out exactly what is being claimed

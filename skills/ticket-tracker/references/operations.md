@@ -22,3 +22,6 @@ Names as the official servers expose them. Gateways may add prefixes or suffixes
 | Projects, epics, parents | `project`, `milestone` and `parentId` on `save_issue` | epic or parent issue key on create |
 | Relations and links | `relatedTo`, `blocks`, `blockedBy` and `links` on `save_issue` | issue links through `discover` |
 | Branch name | the issue's suggested git branch name | none, build `<KEY>-<title in lowercase kebab case>` |
+
+## Linear notes
+
