@@ -85,3 +85,5 @@ Each skill does one job and hands the work to the next, and each one also works 
 | [`verify`](skills/verify/SKILL.md) | Tests the change in a simulator, emulator or browser | pick the target → run → test around the change → screenshots |
 | [`open-pr`](skills/open-pr/SKILL.md) | Opens the PR in the team format, with screenshots | commit → rebase → squash → push → open |
 | [`watch-pr`](skills/watch-pr/SKILL.md) | Handles the first 10 minutes of review | sweep → judge each comment → fix or ignore → label |
+| [`ticket-tracker`](skills/ticket-tracker/SKILL.md) | Connects Jira or Linear, directly or through a gateway | detect → connect → check the account |
+| `product-decision` | Planned: a Q&A that settles a product question and records it | |

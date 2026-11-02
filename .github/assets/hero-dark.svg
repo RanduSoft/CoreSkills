@@ -75,3 +75,11 @@
 <path d="M-99 14Q-97 18 -92 20L-12 63Q0 69 12 63L92 20Q97 18 99 14" fill="none" stroke="#9deaFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".56"/>
 <path d="M-93 -8L-12 -51Q0 -57 12 -51L93 -8Q107 0 93 8L12 51Q0 57 -12 51L-93 8Q-107 0 -93 -8Z" fill="url(#face1)" stroke="#9deaFF" stroke-width="1.4"/>
 <path d="M-87 -4L-10 -45Q0 -50 10 -45L87 -4Q95 0 87 4L10 45Q0 50 -10 45L-87 4Q-95 0 -87 -4Z" fill="none" stroke="#9deaFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".68"/>
+<path d="M61 32.5l3 -1.6" fill="none" stroke="#9deaFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M69 28.25l3 -1.6" fill="none" stroke="#9deaFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M77 24.0l3 -1.6" fill="none" stroke="#9deaFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(648 70)">
+<ellipse cx="0" cy="37" rx="96" ry="32" fill="url(#shadow)" opacity=".72"/>
+<path d="M-100 0V12Q-100 16 -93 20L-12 63Q0 69 12 63L93 20Q100 16 100 12V0Z" fill="url(#edge2)" />
+<path d="M-99 14Q-97 18 -92 20L-12 63Q0 69 12 63L92 20Q97 18 99 14" fill="none" stroke="#e1fff6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".56"/>
