@@ -87,3 +87,4 @@ Each skill does one job and hands the work to the next, and each one also works 
 | [`watch-pr`](skills/watch-pr/SKILL.md) | Handles the first 10 minutes of review | sweep → judge each comment → fix or ignore → label |
 | [`ticket-tracker`](skills/ticket-tracker/SKILL.md) | Connects Jira or Linear, directly or through a gateway | detect → connect → check the account |
 | `product-decision` | Planned: a Q&A that settles a product question and records it | |
+| `design-review` | Planned: turns Figma or Sketch designs into tickets and checks builds against them | |

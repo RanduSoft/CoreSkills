@@ -27,3 +27,6 @@ Everything written along the way (commits, PR text, reports) stays succinct, wit
 | Start status | the team's in progress status |
 | End status | `pr`: the team's review status. `trunk`: the status the team set in `AGENTS.md`, otherwise ask |
 
+- In the `pr` workflow, check gh now as `open-pr` describes, so a missing sign in doesn't block the PRs later
+- When settings had to be worked out or asked for, offer to record them in `AGENTS.md` or `CLAUDE.md`, through a PR when the repo needs one for that file
+
