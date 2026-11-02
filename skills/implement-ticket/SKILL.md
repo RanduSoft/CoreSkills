@@ -22,3 +22,6 @@ Everything written along the way (commits, PR text, reports) stays succinct, wit
 | Base branch | the repo's default branch |
 | Verify commands | the build plus the tests, and lint only when the repo has a lint config or CI runs it |
 | App check | `verify` for anything a user can see, skipped for changes with nothing to run |
+| Related repos | when the ticket touches an API, the backend or frontend it talks to. Look in `AGENTS.md`, the repo's API docs, docker or compose files and package manifests before asking. Make sure a local folder is that repo and not another client. A remote gets a shallow clone in a temporary folder, at the version the app targets. Read only |
+| Design | Figma, Sketch or other design links from the ticket, read through a design MCP when one is connected |
+| Start status | the team's in progress status |

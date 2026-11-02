@@ -33,3 +33,5 @@ Nothing found but a config mentions the tracker (`.mcp.json`, `~/.claude.json`, 
 Ask which tracker the team uses if that's still open, and whether the company connects tools through an MCP gateway like Runlayer. Then give only the setup lines for that tracker, that agent and that route, from [references/setup.md](references/setup.md). Stop until it's connected, every ticket skill depends on it
 
 For Jira, the Atlassian CLI `acli` is the fallback when the MCP is down or a single call fails, if `acli jira auth status` shows it signed in. When it isn't installed, offer to install it (`brew tap atlassian/homebrew-acli && brew install acli`, then `acli jira auth login --web`). It covers Jira Cloud only. Linear has no official CLI, so it needs the MCP. Mention the fallback once in the final report whenever it was used
+
+## 4. Signed in as the right person
