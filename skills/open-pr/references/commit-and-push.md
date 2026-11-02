@@ -9,3 +9,4 @@ The repo's own rules come first: `AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING`, commi
 ```bash
 git status --porcelain
 ```
+

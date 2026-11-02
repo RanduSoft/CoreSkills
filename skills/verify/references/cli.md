@@ -7,3 +7,7 @@ For when no MCP is available. Quote every path, they may contain spaces
 ```bash
 xcrun simctl list devices available
 xcrun simctl boot "<udid>"
+xcrun simctl bootstatus "<udid>" -b
+```
+
+Pick a device that isn't booted, or create one with `xcrun simctl create "<name>" "<device type>" "<runtime>"` and delete it afterwards
