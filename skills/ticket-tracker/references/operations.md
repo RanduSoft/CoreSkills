@@ -28,3 +28,4 @@ Names as the official servers expose them. Gateways may add prefixes or suffixes
 - Tools accept readable references: `ABC-123`, team keys, `me`
 - `get_issue` returns linked tickets only with `includeRelations: true`
 - Linear has no issue types. Bug, feature and the like are labels
+- Older Linear servers name the current user tool `get_authenticated_user`
