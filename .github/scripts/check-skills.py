@@ -34,3 +34,5 @@ for name, folder in linked:
     if folder not in skills:
         errors.append(f"README lists `{name}` but skills/{folder} doesn't exist")
 for name in skills:
+    if (name, name) not in linked:
+        errors.append(f"README skills table is missing `{name}`")
