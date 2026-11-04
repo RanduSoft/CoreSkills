@@ -93,3 +93,6 @@
 </g>
 </g>
 </g>
+<text x="40" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-2.6" text-anchor="start" fill="#f5fbff">CoreSkills</text>
+<text x="44" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="400" letter-spacing="-0.3" text-anchor="start" fill="#c3d6e8">AI agent skills for the software</text>
+<text x="44" y="179" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="400" letter-spacing="-0.3" text-anchor="start" fill="#c3d6e8">development lifecycle (AI-SDLC)</text>
