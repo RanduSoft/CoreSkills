@@ -38,3 +38,6 @@ for name in skills:
         errors.append(f"README skills table is missing `{name}`")
 
 known = set(skills) | planned
+diagram_names = []
+for diagram in DIAGRAMS:
+    texts = set(re.findall(r">([a-z0-9]+(?:-[a-z0-9]+)+|[a-z]+)</text>", diagram.read_text()))

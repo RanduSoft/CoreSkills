@@ -24,3 +24,6 @@ From the files that changed and the project type:
 
 Prefer tools that work through the accessibility tree over driving the simulator screen directly. Tools may be hidden until searched for, so search the tool catalog for "simulator", "emulator" and "browser" before deciding one is missing. Pass the device explicitly on every call, since some tools default to a real phone or tablet that's plugged in. Use the first that's available:
 
+**iOS**
+1. MobileBuildMCP, formerly XcodeBuildMCP, or the AXe CLI on its own
+2. Device MCP
