@@ -14,3 +14,5 @@ Pick a device that isn't booted, or create one with `xcrun simctl create "<name>
 
 Build and install:
 
+```bash
+xcodebuild -workspace "<App>.xcworkspace" -scheme "<scheme>" -destination "id=<udid>" -derivedDataPath "<tmp>/DerivedData" build

@@ -10,3 +10,5 @@ The repo's own rules come first: `AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING`, commi
 git status --porcelain
 ```
 
+- Stage the files the change created or modified, untracked ones included
+- Leave out build output, local config, secrets and demo assets. When a file's place isn't obvious, show it and ask, or in the background leave it out and report it
