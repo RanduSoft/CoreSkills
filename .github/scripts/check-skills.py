@@ -36,3 +36,5 @@ for name, folder in linked:
 for name in skills:
     if (name, name) not in linked:
         errors.append(f"README skills table is missing `{name}`")
+
+known = set(skills) | planned

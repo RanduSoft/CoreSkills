@@ -90,3 +90,4 @@ Each skill does one job and hands the work to the next, and each one also works 
 | `design-review` | Planned: turns Figma or Sketch designs into tickets and checks builds against them | |
 
 `implement-ticket` moves tickets to in progress, `watch-pr` moves them to review, and a person closes them. In repos set to `Workflow: trunk`, `implement-ticket` pushes straight to the base branch instead of opening a PR. Tickets assigned to someone else are never touched
+
