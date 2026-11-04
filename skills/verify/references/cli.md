@@ -12,3 +12,5 @@ xcrun simctl bootstatus "<udid>" -b
 
 Pick a device that isn't booted, or create one with `xcrun simctl create "<name>" "<device type>" "<runtime>"` and delete it afterwards
 
+Build and install:
+

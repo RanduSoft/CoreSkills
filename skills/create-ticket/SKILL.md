@@ -10,3 +10,5 @@ description: Write and file a Jira or Linear ticket from the team's bug or task 
 Resolve the tracker with the `ticket-tracker` skill. Take the Linear team or Jira project from what the user said, the repo's `AGENTS.md` or `CLAUDE.md`, or tickets already tied to this work. Ask when it isn't clear, never guess between teams
 
 ## 2. Check for duplicates
+
+Search open tickets for the key terms. On a likely match, show it and ask whether to update it, link to it or still create a new one
