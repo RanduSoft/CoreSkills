@@ -20,3 +20,4 @@ From the files that changed and the project type:
 - **React Native, Expo, Flutter, Kotlin Multiplatform, Capacitor**: a simulator and an emulator when the change reaches shared code, otherwise just the platform it touches
 - **Web or frontend**: a browser, against the project's local dev server
 
+## 2. Pick the tools
