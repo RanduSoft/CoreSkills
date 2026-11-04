@@ -12,3 +12,6 @@ Resolve the tracker with the `ticket-tracker` skill. Take the Linear team or Jir
 ## 2. Check for duplicates
 
 Search open tickets for the key terms. On a likely match, show it and ask whether to update it, link to it or still create a new one
+
+## 3. Pick the template
+
