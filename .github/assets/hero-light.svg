@@ -51,3 +51,5 @@
 <circle cx="549" cy="27" r="7" fill="#497edf" stroke="none" stroke-width="1" opacity=".17"/>
 <circle cx="549" cy="27" r="3.8" fill="#497edf" stroke="none" stroke-width="1"/>
 <circle cx="549" cy="27" r="1.6" fill="#ffffff" stroke="none" stroke-width="1"/>
+<path d="M515 108l4 -2.3 4 2.3-4 2.3z" fill="#609dba" />
+<path d="M549 54l4 -2.3 4 2.3-4 2.3z" fill="#609dba" />

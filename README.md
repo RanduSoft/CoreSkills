@@ -91,3 +91,5 @@ Each skill does one job and hands the work to the next, and each one also works 
 
 `implement-ticket` moves tickets to in progress, `watch-pr` moves them to review, and a person closes them. In repos set to `Workflow: trunk`, `implement-ticket` pushes straight to the base branch instead of opening a PR. Tickets assigned to someone else are never touched
 
+<a name="models"></a>
+
