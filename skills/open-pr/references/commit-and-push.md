@@ -14,3 +14,4 @@ git status --porcelain
 - Leave out build output, local config, secrets and demo assets. When a file's place isn't obvious, show it and ask, or in the background leave it out and report it
 - Commit message: the repo's convention, otherwise `[<KEY>] <what the whole branch does>`, without the prefix when there's no ticket. On a branch that's already pushed, start from the current message (`git log -1 --format=%B "origin/<branch>"`) and update it to cover the whole branch
 - Never pass `--no-verify`. When a hook fails, fix what it reports and commit again
+
