@@ -32,3 +32,5 @@ Everything written along the way (commits, PR text, reports) stays succinct, wit
 
 ## 2. Claim the tickets, first
 
+Before any code work, read each ticket's assignee and status, and compare the assignee with the tracker's current user. Take the first rule that matches:
+
