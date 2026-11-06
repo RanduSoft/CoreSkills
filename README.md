@@ -101,3 +101,4 @@ Optimized for and tested with
 - Claude Fable 5.2 (High, Medium)
 
 Also working with any other AI agent models and harnesses but might require different optimizations made
+

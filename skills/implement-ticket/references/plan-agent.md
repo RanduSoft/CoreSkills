@@ -15,3 +15,4 @@ The ticket says what to build. How to build it is your job to find out
 
 Decisions already made:
 <decisions and answers from discuss-ticket, or "none">
+

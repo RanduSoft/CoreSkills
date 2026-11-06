@@ -39,3 +39,5 @@ For Jira, the Atlassian CLI `acli` is the fallback when the MCP is down or a sin
 Before the first write in a session, read the current user from the tracker, through whichever path the writes will use, and compare it with the git `user.name` and `user.email` when git is set up. A matching name or email is enough, since work and personal emails often differ. The skills compare ticket assignees with this tracker user, never with git. Stop only when the account clearly belongs to someone else, and ask the user to sign in again, otherwise tickets get moved and assigned under another person's name
 
 ## 5. Working with the tracker
+
+[references/operations.md](references/operations.md) maps each ticket operation to the Linear and Jira tools. Rules that apply everywhere:
