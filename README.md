@@ -97,3 +97,6 @@ Each skill does one job and hands the work to the next, and each one also works 
 
 Optimized for and tested with
 
+- Claude Opus 5.5 (High)
+- Claude Fable 5.2 (High, Medium)
+
