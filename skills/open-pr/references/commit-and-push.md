@@ -17,3 +17,5 @@ git status --porcelain
 
 ## 2. Check what's already there
 
+```bash
+git fetch --prune origin
