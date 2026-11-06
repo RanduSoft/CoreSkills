@@ -16,3 +16,9 @@ The ticket says what to build. How to build it is your job to find out
 Decisions already made:
 <decisions and answers from discuss-ticket, or "none">
 
+## References
+- Related repos, read only: <paths of the backend or frontend clones, or "none">
+- Design: <Figma, Sketch or other design links, or "none">
+
+## Investigate
+Follow steps 1 and 2 of the `discuss-ticket` skill, reading only what's close to the problem: the code the ticket touches, its callers and tests, the endpoints it uses in the related repo, and the design screens it changes. Search first and open files as the trail leads, instead of reading whole folders
