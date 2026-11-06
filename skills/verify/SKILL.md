@@ -29,3 +29,4 @@ Prefer tools that work through the accessibility tree over driving the simulator
 2. Device MCP
 3. `xcodebuild` and `xcrun simctl`
 
+**Android**
