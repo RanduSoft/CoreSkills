@@ -28,3 +28,4 @@ Prefer tools that work through the accessibility tree over driving the simulator
 1. MobileBuildMCP, formerly XcodeBuildMCP, or the AXe CLI on its own
 2. Device MCP
 3. `xcodebuild` and `xcrun simctl`
+

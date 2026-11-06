@@ -100,3 +100,4 @@ Optimized for and tested with
 - Claude Opus 5.5 (High)
 - Claude Fable 5.2 (High, Medium)
 
+Also working with any other AI agent models and harnesses but might require different optimizations made

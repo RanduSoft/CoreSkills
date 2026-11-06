@@ -15,3 +15,5 @@ git status --porcelain
 - Commit message: the repo's convention, otherwise `[<KEY>] <what the whole branch does>`, without the prefix when there's no ticket. On a branch that's already pushed, start from the current message (`git log -1 --format=%B "origin/<branch>"`) and update it to cover the whole branch
 - Never pass `--no-verify`. When a hook fails, fix what it reports and commit again
 
+## 2. Check what's already there
+
