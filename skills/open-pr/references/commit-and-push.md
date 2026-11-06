@@ -19,3 +19,4 @@ git status --porcelain
 
 ```bash
 git fetch --prune origin
+git rev-parse -q --verify "origin/<branch>"

@@ -35,3 +35,5 @@ Everything written along the way (commits, PR text, reports) stays succinct, wit
 Before any code work, read each ticket's assignee and status, and compare the assignee with the tracker's current user. Take the first rule that matches:
 
 1. **Assigned to someone else**: leave it alone. Don't move it, don't reassign it, tell the user. Take it over only when the user says so explicitly
+2. **Already in review or done**: ask before moving it back
+3. **Unassigned or the user's**: assign it to the user and move it to the start status, in parallel across tickets. Missing acceptance criteria are fine, the agent works from what the ticket says

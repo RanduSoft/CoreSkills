@@ -13,3 +13,4 @@ Builds, runs, takes screenshots and records simulators, and drives the UI throug
 Its UI automation tools may need turning on in its config. https://github.com/getsentry/MobileBuildMCP
 
 ## AXe (iOS)
+
