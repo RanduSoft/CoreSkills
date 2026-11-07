@@ -14,3 +14,5 @@ Its UI automation tools may need turning on in its config. https://github.com/ge
 
 ## AXe (iOS)
 
+A command line tool that drives simulators through the accessibility tree, for agents without MobileBuildMCP
+
