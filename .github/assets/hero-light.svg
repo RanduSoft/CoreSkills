@@ -58,3 +58,8 @@
 <path d="M448 144l4 -2.3 4 2.3-4 2.3z" fill="#609dba" />
 <path d="M720 18l4 -2.3 4 2.3-4 2.3z" fill="#609dba" />
 <path d="M584 216l4 -2.3 4 2.3-4 2.3z" fill="#609dba" />
+<path d="M822 144l4 -2.3 4 2.3-4 2.3z" fill="#609dba" />
+<ellipse cx="649" cy="181" rx="132" ry="48" fill="url(#shadow)"/>
+<g transform="translate(648 150)">
+<path d="M-100 0V12Q-100 16 -93 20L-12 63Q0 69 12 63L93 20Q100 16 100 12V0Z" fill="url(#edge0)" />
+<path d="M-99 14Q-97 18 -92 20L-12 63Q0 69 12 63L92 20Q97 18 99 14" fill="none" stroke="#abcaff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".56"/>
