@@ -15,3 +15,6 @@ Search open tickets for the key terms. On a likely match, show it and ask whethe
 
 ## 3. Pick the template
 
+The team's own template comes first, when the project has one (a Linear template, a Jira description template or one named in `AGENTS.md`). Otherwise:
+
+- **Bug**, something broken: [references/bug.md](references/bug.md)
