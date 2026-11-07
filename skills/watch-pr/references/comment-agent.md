@@ -31,3 +31,4 @@ Quote every path in commands, they may contain spaces. The repo's `AGENTS.md`, `
 ## Task
 1. Work out exactly what is being claimed
 2. Read the referenced code in the worktree, with enough context to confirm or refute it. Check related call sites when needed
+3. Decide VALID or INVALID. Treat the comment as a claim to test, whoever wrote it
