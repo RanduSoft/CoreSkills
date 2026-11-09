@@ -22,3 +22,5 @@ xcrun simctl launch "<udid>" "<bundle id>"
 ```
 
 Use `-project "<App>.xcodeproj"` when there's no workspace, and `xcodebuild -list` to find the schemes. Projects using Swift macros may need `-skipMacroValidation`
+
+| Need | Command |
