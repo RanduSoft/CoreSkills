@@ -4,3 +4,4 @@ Fill every `<placeholder>` before handing it over. Leave out a section that has 
 
 ```markdown
 You are implementing <KEY> in the worktree at "<worktree path>", on branch <branch>, based on origin/<base>
+Work only inside that worktree. Quote every path in commands, it may contain spaces

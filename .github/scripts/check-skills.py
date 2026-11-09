@@ -45,3 +45,6 @@ for diagram in DIAGRAMS:
     diagram_names.append(shown)
     for name in skills:
         if name not in OFF_DIAGRAM and name not in shown:
+            errors.append(f"{diagram.name} doesn't show `{name}`")
+    for name in shown - known:
+        errors.append(f"{diagram.name} shows `{name}`, which is neither a skill nor planned in the README")

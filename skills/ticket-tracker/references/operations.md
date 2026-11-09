@@ -30,3 +30,6 @@ Names as the official servers expose them. Gateways may add prefixes or suffixes
 - Linear has no issue types. Bug, feature and the like are labels
 - Older Linear servers name the current user tool `get_authenticated_user`
 
+## Jira notes
+
+- The Atlassian v2 server lists only its main tools. Reach the rest (transitions, projects, issue type fields, user lookup) through `discover`, then `executeRead` or `executeWrite`
