@@ -45,3 +45,4 @@ Look up the status or transition ids once per team or project and reuse them for
 Prepare the shared pieces here, from the main checkout, since parallel agents collide on them:
 
 1. `git fetch --prune origin` once, then `git worktree prune`
+2. Branch name: the repo's convention, otherwise the tracker's suggested name (Linear provides one), otherwise `<KEY>-<ticket title in lowercase kebab case>`. Also check `git branch --list "*<KEY>*"`, since a renamed ticket gives a new name to an old branch

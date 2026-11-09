@@ -106,3 +106,4 @@ Also working with any other AI agent models and harnesses but might require diff
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/license-dark.svg"><img alt="License" src=".github/assets/license-light.svg" width="100%"></picture>
 
+[MIT](LICENSE)
