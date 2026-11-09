@@ -11,3 +11,5 @@ The one list of facts that travels with a ticket from skill to skill. Every call
 | Purpose, one line on why the change exists | `implement-ticket` from the ticket |
 | Agreed approach | the user's pick in `implement-ticket`, or `discuss-ticket` |
 | Acceptance criteria and decisions | the ticket, `discuss-ticket` and the user's answers |
+| Related repos, read only | `implement-ticket` |
+| Design links | the ticket |
