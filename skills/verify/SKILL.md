@@ -34,3 +34,5 @@ Prefer tools that work through the accessibility tree over driving the simulator
 2. `emulator` and `adb`
 
 **Browser**
+1. A browser built into the agent app, like the Claude desktop app's browser pane
+2. A Chrome MCP, like Chrome DevTools MCP or Claude in Chrome

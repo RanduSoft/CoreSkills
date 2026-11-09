@@ -18,3 +18,4 @@ Build and install:
 xcodebuild -workspace "<App>.xcworkspace" -scheme "<scheme>" -destination "id=<udid>" -derivedDataPath "<tmp>/DerivedData" build
 xcrun simctl install "<udid>" "<tmp>/DerivedData/Build/Products/Debug-iphonesimulator/<App>.app"
 /usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "<path to .app>/Info.plist"
+xcrun simctl launch "<udid>" "<bundle id>"
