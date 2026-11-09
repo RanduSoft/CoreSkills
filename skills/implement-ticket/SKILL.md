@@ -43,3 +43,5 @@ Look up the status or transition ids once per team or project and reuse them for
 ## 3. One worktree per ticket
 
 Prepare the shared pieces here, from the main checkout, since parallel agents collide on them:
+
+1. `git fetch --prune origin` once, then `git worktree prune`

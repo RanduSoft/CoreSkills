@@ -12,3 +12,4 @@ Update all of these in the same change:
 - Both workflow diagrams, `.github/assets/workflow-dark.svg` and `.github/assets/workflow-light.svg`, for every skill in the flow. `ticket-tracker` stays out of the diagram since every skill uses it
 - Every reference to the skill in other skills and in the README
 
+Then run the check, which CI also runs on every push:

@@ -19,3 +19,6 @@ xcodebuild -workspace "<App>.xcworkspace" -scheme "<scheme>" -destination "id=<u
 xcrun simctl install "<udid>" "<tmp>/DerivedData/Build/Products/Debug-iphonesimulator/<App>.app"
 /usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "<path to .app>/Info.plist"
 xcrun simctl launch "<udid>" "<bundle id>"
+```
+
+Use `-project "<App>.xcodeproj"` when there's no workspace, and `xcodebuild -list` to find the schemes. Projects using Swift macros may need `-skipMacroValidation`
