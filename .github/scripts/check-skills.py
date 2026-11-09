@@ -43,3 +43,5 @@ for diagram in DIAGRAMS:
     texts = set(re.findall(r">([a-z0-9]+(?:-[a-z0-9]+)+|[a-z]+)</text>", diagram.read_text()))
     shown = {t for t in texts if t in known or re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)+", t)}
     diagram_names.append(shown)
+    for name in skills:
+        if name not in OFF_DIAGRAM and name not in shown:
