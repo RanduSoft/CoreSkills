@@ -40,3 +40,5 @@ Prefer tools that work through the accessibility tree over driving the simulator
 
 When only the command line is left, offer once to install the better tool from [references/tools.md](references/tools.md), and carry on with the command line if the user declines. The commands are in [references/cli.md](references/cli.md)
 
+## 3. Run it
+
