@@ -32,3 +32,5 @@ Prefer tools that work through the accessibility tree over driving the simulator
 **Android**
 1. Device MCP
 2. `emulator` and `adb`
+
+**Browser**

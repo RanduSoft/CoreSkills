@@ -18,3 +18,5 @@ Search open tickets for the key terms. On a likely match, show it and ask whethe
 The team's own template comes first, when the project has one (a Linear template, a Jira description template or one named in `AGENTS.md`). Otherwise:
 
 - **Bug**, something broken: [references/bug.md](references/bug.md)
+- **Task**, anything else (task, story, feature, chore, improvement): [references/task.md](references/task.md)
+

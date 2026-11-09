@@ -39,3 +39,5 @@ Before any code work, read each ticket's assignee and status, and compare the as
 3. **Unassigned or the user's**: assign it to the user and move it to the start status, in parallel across tickets. Missing acceptance criteria are fine, the agent works from what the ticket says
 
 Look up the status or transition ids once per team or project and reuse them for the whole run. If a move fails, report the error verbatim and leave that ticket out, the rest carry on
+
+## 3. One worktree per ticket
