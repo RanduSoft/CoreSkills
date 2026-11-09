@@ -41,3 +41,5 @@ Before any code work, read each ticket's assignee and status, and compare the as
 Look up the status or transition ids once per team or project and reuse them for the whole run. If a move fails, report the error verbatim and leave that ticket out, the rest carry on
 
 ## 3. One worktree per ticket
+
+Prepare the shared pieces here, from the main checkout, since parallel agents collide on them:
