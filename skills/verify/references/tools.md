@@ -16,3 +16,6 @@ Its UI automation tools may need turning on in its config. https://github.com/ge
 
 A command line tool that drives simulators through the accessibility tree, for agents without MobileBuildMCP
 
+- Install: `brew install cameroncooke/axe/axe`
+- Read the screen: `axe describe-ui --udid "<udid>"`
+- Tap: `axe tap --label "Done" --udid "<udid>"` or `axe tap --id SaveButton --udid "<udid>"`
