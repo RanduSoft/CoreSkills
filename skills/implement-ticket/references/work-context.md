@@ -14,3 +14,4 @@ The one list of facts that travels with a ticket from skill to skill. Every call
 | Related repos, read only | `implement-ticket` |
 | Design links | the ticket |
 | Verify commands | `implement-ticket` from the repo |
+| App check target, the device, emulator or port to use | `implement-ticket` |

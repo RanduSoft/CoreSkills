@@ -23,3 +23,4 @@ git rev-parse -q --verify "origin/<branch>"
 gh pr view "<branch>" --json number,url,state,author
 ```
 
+- No `origin/<branch>`: the branch was never pushed or was deleted after a merge, so skip the comparison below

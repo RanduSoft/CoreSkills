@@ -33,3 +33,4 @@ Quote every path in commands, they may contain spaces. The repo's `AGENTS.md`, `
 2. Read the referenced code in the worktree, with enough context to confirm or refute it. Check related call sites when needed
 3. Decide VALID or INVALID. Treat the comment as a claim to test, whoever wrote it
 
+VALID needs proof in the code: a real bug, a missing edge case, a broken rule the repo actually documents, or a failing check this PR caused
