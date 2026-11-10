@@ -6,3 +6,6 @@ Fill every `<placeholder>` before handing it over. Leave out a section that has 
 You are implementing <KEY> in the worktree at "<worktree path>", on branch <branch>, based on origin/<base>
 Work only inside that worktree. Quote every path in commands, it may contain spaces
 <Only when the worktree was reused: it holds work from an earlier run, read `git log "origin/<base>..HEAD"` and `git diff` before changing anything>
+
+## Writing
+Succinct, no filler, no em dashes, no periods at the end of sentences

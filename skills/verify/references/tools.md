@@ -19,3 +19,6 @@ A command line tool that drives simulators through the accessibility tree, for a
 - Install: `brew install cameroncooke/axe/axe`
 - Read the screen: `axe describe-ui --udid "<udid>"`
 - Tap: `axe tap --label "Done" --udid "<udid>"` or `axe tap --id SaveButton --udid "<udid>"`
+
+## Device MCP (iOS, Android, real devices)
+
