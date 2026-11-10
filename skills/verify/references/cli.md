@@ -25,3 +25,4 @@ Use `-project "<App>.xcodeproj"` when there's no workspace, and `xcodebuild -lis
 
 | Need | Command |
 | --- | --- |
+| Dark or light mode | `xcrun simctl ui "<udid>" appearance dark` |

@@ -21,3 +21,4 @@ git status --porcelain
 git fetch --prune origin
 git rev-parse -q --verify "origin/<branch>"
 gh pr view "<branch>" --json number,url,state,author
+```

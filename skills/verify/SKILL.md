@@ -42,3 +42,6 @@ When only the command line is left, offer once to install the better tool from [
 
 ## 3. Run it
 
+- Use the device, port and folder the caller passed. Otherwise boot a simulator or emulator nobody is using, never one the user already has open. `adb devices` maps a running emulator to its serial
+- Note the starting state before changing it: appearance, text size, rotation, permissions
+- Build and launch with the project's own commands. React Native and Expo need their bundler, Flutter its own run command, each on its own port when several agents run at once

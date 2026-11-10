@@ -13,3 +13,4 @@ The one list of facts that travels with a ticket from skill to skill. Every call
 | Acceptance criteria and decisions | the ticket, `discuss-ticket` and the user's answers |
 | Related repos, read only | `implement-ticket` |
 | Design links | the ticket |
+| Verify commands | `implement-ticket` from the repo |
