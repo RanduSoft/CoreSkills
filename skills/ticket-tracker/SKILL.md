@@ -44,3 +44,4 @@ Before the first write in a session, read the current user from the tracker, thr
 
 - **Statuses differ per team**: Read the team's workflow (Linear statuses, Jira transitions for that issue) and pick by meaning: in progress, in review, done. When no review status exists, leave the ticket in progress and say so. Never invent a status
 - **Jira needs a site**: Calls take a `cloudId`, and the site URL works in its place. Use the site from the ticket link, otherwise the one `getAccessibleAtlassianResources` returns, and ask only when there are several
+- **Jira needs ids**: Transitions go by transition id and people by account id, so look them up first

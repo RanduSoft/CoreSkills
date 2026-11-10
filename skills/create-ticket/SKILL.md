@@ -20,3 +20,4 @@ The team's own template comes first, when the project has one (a Linear template
 - **Bug**, something broken: [references/bug.md](references/bug.md)
 - **Task**, anything else (task, story, feature, chore, improvement): [references/task.md](references/task.md)
 
+Use the template's sections exactly, in order, and replace every placeholder:
