@@ -33,3 +33,11 @@
 <text x="48" y="258" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="0" text-anchor="start" fill="#122b46">Plan</text>
 <text x="138" y="258" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="0" text-anchor="start" fill="#122b46" textLength="60" lengthAdjust="spacingAndGlyphs">Ask you</text>
 <text x="254" y="258" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="0" text-anchor="start" fill="#122b46">Build</text>
+<path d="M96 252H117" fill="none" stroke="#00776f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M124 252l-8 -5v10z" fill="#00776f" />
+<path d="M210 252H232" fill="none" stroke="#00776f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M239 252l-8 -5v10z" fill="#00776f" />
+<path d="M356 228H514" fill="none" stroke="#00776f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M521 228l-8 -5v10z" fill="#00776f" />
+<text x="438" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#00776f">uses</text>
+<rect x="528" y="196" width="262" height="64" rx="12" fill="#ffffff" stroke="#92d6ce" stroke-width="1.35"/>

@@ -46,3 +46,6 @@ Prepare the shared pieces here, from the main checkout, since parallel agents co
 
 1. `git fetch --prune origin` once, then `git worktree prune`
 2. Branch name: the repo's convention, otherwise the tracker's suggested name (Linear provides one), otherwise `<KEY>-<ticket title in lowercase kebab case>`. Also check `git branch --list "*<KEY>*"`, since a renamed ticket gives a new name to an old branch
+3. Worktree folder: the agent's own worktree location when it has one (Claude Code uses `.claude/worktrees`), otherwise `../<repo folder>-<KEY>`
+4. Create each worktree one after another:
+   - It already exists in `git worktree list`: reuse it, and tell the agent it holds an earlier run's work
