@@ -27,3 +27,5 @@ Use `-project "<App>.xcodeproj"` when there's no workspace, and `xcodebuild -lis
 | --- | --- |
 | Dark or light mode | `xcrun simctl ui "<udid>" appearance dark` |
 | Screenshot | `xcrun simctl io "<udid>" screenshot "<file>.png"` |
+| Recording | `xcrun simctl io "<udid>" recordVideo "<file>.mp4"` in the background, stopped with `kill -INT <pid>` |
+| Permissions up front | `xcrun simctl privacy "<udid>" grant <service> "<bundle id>"`, `reset all` to undo |
