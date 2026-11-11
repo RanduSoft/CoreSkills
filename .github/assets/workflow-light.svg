@@ -21,3 +21,9 @@
 <path d="M550 82H591" fill="none" stroke="#6a819f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M598 82l-8 -5v10z" fill="#6a819f" />
 <rect x="600" y="51" width="216" height="62" rx="12" fill="#ffffff" stroke="#cbd9e8" stroke-width="1.35"/>
+<g transform="translate(624.8 71) scale(0.916667)"><path d="M6 3h12q3 0 3 3v8q0 3-3 3h-8l-6.5 4v-5q-.5-.8-.5-2V6q0-3 3-3ZM7.5 8h9m-9 4h5" fill="none" stroke="#275ec3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="724.0" y="87.4" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="600" letter-spacing="-0.35" text-anchor="middle" fill="#122b46">discuss-ticket</text>
+<path d="M446 113V161" fill="none" stroke="#6a819f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M446 168l-5 -8h10z" fill="#6a819f" />
+<path d="M708 113V161" fill="none" stroke="#6a819f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M708 168l-5 -8h10z" fill="#6a819f" />

@@ -33,3 +33,4 @@ Names as the official servers expose them. Gateways may add prefixes or suffixes
 ## Jira notes
 
 - The Atlassian v2 server lists only its main tools. Reach the rest (transitions, projects, issue type fields, user lookup) through `discover`, then `executeRead` or `executeWrite`
+- Older v1 connections use `getVisibleJiraProjects`, `getTransitionsForJiraIssue`, `addCommentToJiraIssue` and `getJiraProjectIssueTypesMetadata`
