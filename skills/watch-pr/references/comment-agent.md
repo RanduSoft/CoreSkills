@@ -34,3 +34,4 @@ Quote every path in commands, they may contain spaces. The repo's `AGENTS.md`, `
 3. Decide VALID or INVALID. Treat the comment as a claim to test, whoever wrote it
 
 VALID needs proof in the code: a real bug, a missing edge case, a broken rule the repo actually documents, or a failing check this PR caused
+

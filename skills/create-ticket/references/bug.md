@@ -7,3 +7,5 @@
 <the actual mechanism, including the file:line where it goes wrong; quote a snippet in a code block if it clarifies>
 
 ### Why this matters
+
+<one or two sentences on user impact, skip if obvious from Symptom>
