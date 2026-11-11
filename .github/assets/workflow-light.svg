@@ -27,3 +27,9 @@
 <path d="M446 168l-5 -8h10z" fill="#6a819f" />
 <path d="M708 113V161" fill="none" stroke="#6a819f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M708 168l-5 -8h10z" fill="#6a819f" />
+<rect x="24" y="170" width="792" height="116" rx="14" fill="#e2f7f4" stroke="#78c5bf" stroke-width="1.4"/>
+<g transform="translate(46.5 194.5) scale(1.125)"><path d="M6.5 7L1.5 12l5 5M17.5 7l5 5-5 5M14 4l-4 16" fill="none" stroke="#00776f" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="86" y="214" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" letter-spacing="-0.55" text-anchor="start" fill="#122b46">implement-ticket</text>
+<text x="48" y="258" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="0" text-anchor="start" fill="#122b46">Plan</text>
+<text x="138" y="258" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="0" text-anchor="start" fill="#122b46" textLength="60" lengthAdjust="spacingAndGlyphs">Ask you</text>
+<text x="254" y="258" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="0" text-anchor="start" fill="#122b46">Build</text>

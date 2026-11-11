@@ -9,3 +9,5 @@ Work only inside that worktree. Quote every path in commands, it may contain spa
 
 ## Writing
 Succinct, no filler, no em dashes, no periods at the end of sentences
+
+## Ticket

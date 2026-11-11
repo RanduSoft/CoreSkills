@@ -6,3 +6,5 @@
 <path d="M300 30H766l14-8h22" fill="none" stroke="#34485f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
 <circle cx="802" cy="22" r="3" fill="#84b8ff" stroke="none" stroke-width="1"/>
 <path d="M757 30h18l14 8h41" fill="none" stroke="#34485f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="830" cy="38" r="3" fill="#50e7d0" stroke="none" stroke-width="1"/>
+<circle cx="757" cy="30" r="2.4" fill="#a1b5d0" stroke="none" stroke-width="1"/>
