@@ -49,3 +49,4 @@ When only the command line is left, offer once to install the better tool from [
 - Start capturing logs before launching the app, since some tools only record from the moment you ask
 - Local runs can send real analytics and ad requests. Use the build type or flag the project has for turning them off, when it has one
 - Sign in only with test accounts from the project's seed or fixture files, or ones the user gave. When the flow needs an account you don't have, ask, or in the background report the check as blocked
+- System prompts for tracking, notifications or location block the screen: pick the privacy preserving answer, or set the permission up front when the test needs it, then take the screenshot again
