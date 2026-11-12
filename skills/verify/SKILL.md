@@ -52,3 +52,4 @@ When only the command line is left, offer once to install the better tool from [
 - System prompts for tracking, notifications or location block the screen: pick the privacy preserving answer, or set the permission up front when the test needs it, then take the screenshot again
 
 ## 4. Test the change and what's around it
+

@@ -38,3 +38,5 @@ VALID needs proof in the code: a real bug, a missing edge case, a broken rule th
 INVALID covers everything else:
 - Claims the code doesn't support, like a "null crash" on a value that can't be null
 - Style preferences the repo's rules and linters don't require
+- Speculative "consider" or "might want to" suggestions with no concrete problem
+- Requests outside the ticket's scope

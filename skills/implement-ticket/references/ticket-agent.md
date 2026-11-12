@@ -16,3 +16,6 @@ Comments often hold repro steps or decisions the description lacks
 
 Agreed approach:
 <the approach the user picked, or the obvious fix>
+
+Plan:
+<where the change goes and the root cause, from the plan step>
