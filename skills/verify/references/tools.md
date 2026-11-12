@@ -22,3 +22,4 @@ A command line tool that drives simulators through the accessibility tree, for a
 
 ## Device MCP (iOS, Android, real devices)
 
+A Mac app that drives simulators, emulators and connected devices. Needs macOS 26 or later
