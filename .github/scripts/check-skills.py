@@ -48,3 +48,4 @@ for diagram in DIAGRAMS:
             errors.append(f"{diagram.name} doesn't show `{name}`")
     for name in shown - known:
         errors.append(f"{diagram.name} shows `{name}`, which is neither a skill nor planned in the README")
+    for name in planned - shown:
