@@ -35,3 +35,6 @@ Quote every path in commands, they may contain spaces. The repo's `AGENTS.md`, `
 
 VALID needs proof in the code: a real bug, a missing edge case, a broken rule the repo actually documents, or a failing check this PR caused
 
+INVALID covers everything else:
+- Claims the code doesn't support, like a "null crash" on a value that can't be null
+- Style preferences the repo's rules and linters don't require
