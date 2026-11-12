@@ -5,3 +5,4 @@ description: Watch a pull request for 10 minutes, judging each new review commen
 
 # Watch PR
 
+Review bots and quick reviewers comment within minutes of a PR opening. This window deals with those, then hands the PR to humans
