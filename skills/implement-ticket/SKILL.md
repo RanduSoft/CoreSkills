@@ -52,3 +52,4 @@ Prepare the shared pieces here, from the main checkout, since parallel agents co
    - The branch exists but has no worktree: `git worktree add "<folder>" "<branch>"`
    - The branch is checked out somewhere else: stop and ask
    - Otherwise: `git worktree add -b "<branch>" "<folder>" "origin/<base>"`
+5. Bootstrap each new worktree the way the repo's docs say: copy the ignored files the build needs from the main checkout (like `.env` or `Secrets.xcconfig`) and run the setup step (`npm ci`, `pod install` and the like), so builds and commit hooks work there

@@ -41,3 +41,7 @@
 <path d="M521 228l-8 -5v10z" fill="#00776f" />
 <text x="438" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#00776f">uses</text>
 <rect x="528" y="196" width="262" height="64" rx="12" fill="#ffffff" stroke="#92d6ce" stroke-width="1.35"/>
+<g transform="translate(612 217) scale(0.916667)"><path d="M6 3h12q3 0 3 3v12q0 3-3 3H6q-3 0-3-3V6q0-3 3-3ZM7 12l3.5 3.5L17 9" fill="none" stroke="#00776f" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="676" y="233.4" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="600" letter-spacing="-0.35" text-anchor="middle" fill="#122b46">verify</text>
+<path d="M95 286V326" fill="none" stroke="#6a819f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M95 333l-5 -8h10z" fill="#6a819f" />

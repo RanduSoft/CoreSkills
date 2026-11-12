@@ -34,3 +34,6 @@ Names as the official servers expose them. Gateways may add prefixes or suffixes
 
 - The Atlassian v2 server lists only its main tools. Reach the rest (transitions, projects, issue type fields, user lookup) through `discover`, then `executeRead` or `executeWrite`
 - Older v1 connections use `getVisibleJiraProjects`, `getTransitionsForJiraIssue`, `addCommentToJiraIssue` and `getJiraProjectIssueTypesMetadata`
+- Self hosted servers like `sooperset/mcp-atlassian` use snake case: `jira_get_issue`, `jira_search`, `jira_create_issue`, `jira_update_issue`, `jira_transition_issue`, `jira_add_comment`
+
+## Jira through acli
