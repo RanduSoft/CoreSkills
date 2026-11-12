@@ -45,3 +45,5 @@ When only the command line is left, offer once to install the better tool from [
 - Use the device, port and folder the caller passed. Otherwise boot a simulator or emulator nobody is using, never one the user already has open. `adb devices` maps a running emulator to its serial
 - Note the starting state before changing it: appearance, text size, rotation, permissions
 - Build and launch with the project's own commands. React Native and Expo need their bundler, Flutter its own run command, each on its own port when several agents run at once
+- Start the dev server for web work with the project's own command, in the background, and open it by URL. Don't add config files to the project for the browser tool
+- Start capturing logs before launching the app, since some tools only record from the moment you ask
