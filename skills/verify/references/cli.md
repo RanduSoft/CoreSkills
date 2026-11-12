@@ -30,3 +30,4 @@ Use `-project "<App>.xcodeproj"` when there's no workspace, and `xcodebuild -lis
 | Recording | `xcrun simctl io "<udid>" recordVideo "<file>.mp4"` in the background, stopped with `kill -INT <pid>` |
 | Permissions up front | `xcrun simctl privacy "<udid>" grant <service> "<bundle id>"`, `reset all` to undo |
 | App logs | `xcrun simctl spawn "<udid>" log show --last 5m --predicate 'process == "<App>"'` |
+| Crash reports | `~/Library/Logs/DiagnosticReports` |

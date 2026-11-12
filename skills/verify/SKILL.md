@@ -47,3 +47,5 @@ When only the command line is left, offer once to install the better tool from [
 - Build and launch with the project's own commands. React Native and Expo need their bundler, Flutter its own run command, each on its own port when several agents run at once
 - Start the dev server for web work with the project's own command, in the background, and open it by URL. Don't add config files to the project for the browser tool
 - Start capturing logs before launching the app, since some tools only record from the moment you ask
+- Local runs can send real analytics and ad requests. Use the build type or flag the project has for turning them off, when it has one
+- Sign in only with test accounts from the project's seed or fixture files, or ones the user gave. When the flow needs an account you don't have, ask, or in the background report the check as blocked
