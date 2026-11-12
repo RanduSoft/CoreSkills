@@ -15,3 +15,4 @@ Fetch it with its comments, attachments and linked tickets: <tool and parameters
 Comments often hold repro steps or decisions the description lacks
 
 Agreed approach:
+<the approach the user picked, or the obvious fix>
