@@ -23,3 +23,4 @@ The team's own template comes first, when the project has one (a Linear template
 Use the template's sections exactly, in order, and replace every placeholder:
 
 - Ground it in the code: `file:line` refs on the default branch, short snippets only when they make the point
+- Include the data the user gave or you can pull (error counts, Datadog queries, logs, dashboards). Never invent numbers or queries. Placeholder hints that don't fit the project, like a Datadog query where nobody uses Datadog, get skipped
