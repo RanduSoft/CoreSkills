@@ -40,3 +40,6 @@ INVALID covers everything else:
 - Style preferences the repo's rules and linters don't require
 - Speculative "consider" or "might want to" suggestions with no concrete problem
 - Requests outside the ticket's scope
+- Checks that fail on the base branch too, or fail for infrastructure reasons
+
+### VALID

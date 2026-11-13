@@ -24,3 +24,5 @@ Use the template's sections exactly, in order, and replace every placeholder:
 
 - Ground it in the code: `file:line` refs on the default branch, short snippets only when they make the point
 - Include the data the user gave or you can pull (error counts, Datadog queries, logs, dashboards). Never invent numbers or queries. Placeholder hints that don't fit the project, like a Datadog query where nobody uses Datadog, get skipped
+- When a section can't be filled yet, like a root cause nobody has found, say what's known and what's missing in one line instead of guessing
+- Skip "Why this matters" when the symptom makes it obvious, as the template says. Every other section stays
