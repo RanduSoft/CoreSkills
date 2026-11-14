@@ -6,3 +6,5 @@ description: Watch a pull request for 10 minutes, judging each new review commen
 # Watch PR
 
 Review bots and quick reviewers comment within minutes of a PR opening. This window deals with those, then hands the PR to humans
+
+It needs the [work context](../implement-ticket/references/work-context.md) `open-pr` passes, including the PR number and whether `open-pr` created the PR. Ask for whatever is missing. Run on its own, check gh first as `open-pr` describes, and work in the PR's existing worktree, or create one with `git worktree add`, never in the user's main checkout
