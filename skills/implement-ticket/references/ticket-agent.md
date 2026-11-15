@@ -21,3 +21,4 @@ Plan:
 <where the change goes and the root cause, from the plan step>
 
 Decisions already made:
+<answers to the open questions, and decisions from discuss-ticket>

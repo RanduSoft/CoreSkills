@@ -25,3 +25,4 @@ A command line tool that drives simulators through the accessibility tree, for a
 A Mac app that drives simulators, emulators and connected devices. Needs macOS 26 or later
 
 - Install: `brew install --cask device-mcp`
+- Turn on Settings, MCP, Enable MCP Server in the app
