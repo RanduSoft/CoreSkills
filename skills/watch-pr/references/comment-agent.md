@@ -43,3 +43,5 @@ INVALID covers everything else:
 - Checks that fail on the base branch too, or fail for infrastructure reasons
 
 ### VALID
+- Apply the smallest fix in the worktree
+- Run the verify commands. If they fail, don't push: report the output verbatim and stop
