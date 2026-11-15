@@ -55,3 +55,4 @@ Prepare the shared pieces here, from the main checkout, since parallel agents co
 5. Bootstrap each new worktree the way the repo's docs say: copy the ignored files the build needs from the main checkout (like `.env` or `Secrets.xcconfig`) and run the setup step (`npm ci`, `pod install` and the like), so builds and commit hooks work there
 6. Give each agent its own simulator or emulator, dev server port and temporary folder for screenshots
 
+Agents don't see this conversation, so every agent prompt below is self contained. Without subagents, do each step yourself, one ticket at a time, each still in its own worktree

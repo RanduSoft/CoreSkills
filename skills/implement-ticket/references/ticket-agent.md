@@ -19,3 +19,5 @@ Agreed approach:
 
 Plan:
 <where the change goes and the root cause, from the plan step>
+
+Decisions already made:
