@@ -37,3 +37,4 @@ Names as the official servers expose them. Gateways may add prefixes or suffixes
 - Self hosted servers like `sooperset/mcp-atlassian` use snake case: `jira_get_issue`, `jira_search`, `jira_create_issue`, `jira_update_issue`, `jira_transition_issue`, `jira_add_comment`
 
 ## Jira through acli
+
