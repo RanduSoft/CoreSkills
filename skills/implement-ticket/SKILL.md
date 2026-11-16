@@ -56,3 +56,4 @@ Prepare the shared pieces here, from the main checkout, since parallel agents co
 6. Give each agent its own simulator or emulator, dev server port and temporary folder for screenshots
 
 Agents don't see this conversation, so every agent prompt below is self contained. Without subagents, do each step yourself, one ticket at a time, each still in its own worktree
+

@@ -45,3 +45,4 @@ INVALID covers everything else:
 ### VALID
 - Apply the smallest fix in the worktree
 - Run the verify commands. If they fail, don't push: report the output verbatim and stop
+- If the fix changes something users can see, check it with the `verify` skill on the app check target
