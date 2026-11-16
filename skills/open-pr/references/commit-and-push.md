@@ -28,3 +28,4 @@ gh pr view "<branch>" --json number,url,state,author
 - When the branch already has an open PR, update that one. When its author isn't the gh user (`gh api user --jq .login`), it's someone else's PR: stop unless the user explicitly asked to work on it
 
 ## 3. Catch up with the base
+
