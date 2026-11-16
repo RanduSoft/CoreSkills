@@ -38,3 +38,6 @@ Names as the official servers expose them. Gateways may add prefixes or suffixes
 
 ## Jira through acli
 
+The fallback when the Atlassian MCP is down. Install with `brew tap atlassian/homebrew-acli && brew install acli`, sign in with `acli jira auth login --web`
+
+| Operation | Command |
