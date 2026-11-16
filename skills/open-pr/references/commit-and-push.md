@@ -30,3 +30,5 @@ gh pr view "<branch>" --json number,url,state,author
 ## 3. Catch up with the base
 
 ```bash
+before=$(git merge-base HEAD "origin/<base>")
+git rebase "origin/<base>"
