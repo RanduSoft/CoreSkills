@@ -24,3 +24,6 @@ Decisions already made:
 <answers to the open questions, and decisions from discuss-ticket>
 
 Build the agreed approach. If the code proves it can't work, stop and report why instead of switching to another approach
+
+Acceptance criteria:
+<from the ticket or the discussion, or "none given, work from the ticket's description">

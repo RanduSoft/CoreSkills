@@ -28,3 +28,4 @@ Use the template's sections exactly, in order, and replace every placeholder:
 - Skip "Why this matters" when the symptom makes it obvious, as the template says. Every other section stays
 - For a bug reported from testing rather than from the code, the symptom carries the steps to reproduce, expected and actual result, build and device, and the root cause says it's not known yet
 
+## 4. Title

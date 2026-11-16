@@ -32,3 +32,6 @@ gh pr view "<branch>" --json number,url,state,author
 ```bash
 before=$(git merge-base HEAD "origin/<base>")
 git rebase "origin/<base>"
+```
+
+On a conflict, note the files with `git diff --name-only --diff-filter=U`, then `git rebase --abort`. With the user present, resolve it together only when the right result is obvious. In the background, report the files and leave the branch as it was
