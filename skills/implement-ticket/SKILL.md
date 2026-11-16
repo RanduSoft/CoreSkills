@@ -57,3 +57,5 @@ Prepare the shared pieces here, from the main checkout, since parallel agents co
 
 Agents don't see this conversation, so every agent prompt below is self contained. Without subagents, do each step yourself, one ticket at a time, each still in its own worktree
 
+## 4. Plan each ticket
+

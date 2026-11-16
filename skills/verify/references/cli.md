@@ -32,3 +32,4 @@ Use `-project "<App>.xcodeproj"` when there's no workspace, and `xcodebuild -lis
 | App logs | `xcrun simctl spawn "<udid>" log show --last 5m --predicate 'process == "<App>"'` |
 | Crash reports | `~/Library/Logs/DiagnosticReports` |
 | Shut down | `xcrun simctl shutdown "<udid>"` |
+
