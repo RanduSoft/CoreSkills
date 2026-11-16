@@ -13,3 +13,5 @@
 
 ### Validation
 
+<how we'll know it worked: Datadog query, dashboard, manual repro, test added>
+

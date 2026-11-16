@@ -65,3 +65,5 @@ A ticket already discussed with `discuss-ticket` in this session, with an approa
 
 ## 5. Agree the approach
 
+- **Obvious fixes**: go ahead with the one approach, and list them for the user in one line each so nothing happens unseen
+- **Everything else**: ask the user with the agent's question tool (`AskUserQuestion` in Claude Code), otherwise in chat, and wait. One question per ticket with its approaches as the options, the recommended one first, then one question per open question. Put a two line summary of where the change goes and the root cause in the question so it stands on its own. Batch tickets into as few rounds as the tool allows
