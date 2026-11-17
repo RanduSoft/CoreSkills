@@ -53,3 +53,4 @@ for diagram in DIAGRAMS:
 if diagram_names[0] != diagram_names[1]:
     errors.append("the dark and light workflow diagrams show different skills")
 
+for doc in list(SKILLS.rglob("*.md")) + [README]:

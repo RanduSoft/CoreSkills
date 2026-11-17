@@ -17,3 +17,5 @@ Then run the check, which CI also runs on every push:
 ```bash
 python3 .github/scripts/check-skills.py
 ```
+
+## Artwork
