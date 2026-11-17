@@ -52,3 +52,4 @@ for diagram in DIAGRAMS:
         errors.append(f"{diagram.name} doesn't show the planned `{name}`")
 if diagram_names[0] != diagram_names[1]:
     errors.append("the dark and light workflow diagrams show different skills")
+
