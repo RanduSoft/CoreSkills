@@ -67,3 +67,5 @@ A ticket already discussed with `discuss-ticket` in this session, with an approa
 
 - **Obvious fixes**: go ahead with the one approach, and list them for the user in one line each so nothing happens unseen
 - **Everything else**: ask the user with the agent's question tool (`AskUserQuestion` in Claude Code), otherwise in chat, and wait. One question per ticket with its approaches as the options, the recommended one first, then one question per open question. Put a two line summary of where the change goes and the root cause in the question so it stands on its own. Batch tickets into as few rounds as the tool allows
+
+Once the answers are in, offer once to post each ticket's decision as a short comment on the ticket, so it lives in the tracker and not only in chat. Post only on a yes, and only on the user's own tickets
