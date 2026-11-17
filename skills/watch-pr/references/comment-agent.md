@@ -49,3 +49,6 @@ INVALID covers everything else:
 - Commit and push by following the commit and push procedure above, staging only the files your fix touched and updating the current commit message to cover the fix. Stop and report on a conflict, a rejected push, or commits from someone else on the branch, never force past them
 
 ### INVALID
+Do nothing. Don't reply, don't resolve the thread, don't comment anywhere
+
+## Writing

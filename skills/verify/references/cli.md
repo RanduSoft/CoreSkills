@@ -35,3 +35,4 @@ Use `-project "<App>.xcodeproj"` when there's no workspace, and `xcodebuild -lis
 
 ## Android emulator
 
+```bash

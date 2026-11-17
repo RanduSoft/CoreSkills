@@ -27,3 +27,5 @@ Build the agreed approach. If the code proves it can't work, stop and report why
 
 Acceptance criteria:
 <from the ticket or the discussion, or "none given, work from the ticket's description">
+
+## References
