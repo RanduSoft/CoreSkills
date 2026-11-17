@@ -33,3 +33,5 @@ Use `-project "<App>.xcodeproj"` when there's no workspace, and `xcodebuild -lis
 | Crash reports | `~/Library/Logs/DiagnosticReports` |
 | Shut down | `xcrun simctl shutdown "<udid>"` |
 
+## Android emulator
+

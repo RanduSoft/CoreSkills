@@ -10,3 +10,4 @@ Review bots and quick reviewers comment within minutes of a PR opening. This win
 It needs the [work context](../implement-ticket/references/work-context.md) `open-pr` passes, including the PR number and whether `open-pr` created the PR. Ask for whatever is missing. Run on its own, check gh first as `open-pr` describes, and work in the PR's existing worktree, or create one with `git worktree add`, never in the user's main checkout
 
 ## Rules
+
