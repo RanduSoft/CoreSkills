@@ -2,3 +2,4 @@
 name: discuss-ticket
 description: Read a Jira or Linear ticket and talk it through before any code changes, covering what it asks for, what is unclear, where it lands in the code and how to approach it. Use when the user shares a ticket key or link and wants to discuss, understand, scope, estimate or plan it, or asks what a ticket is about
 ---
+

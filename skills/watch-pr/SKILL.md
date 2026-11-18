@@ -14,3 +14,5 @@ It needs the [work context](../implement-ticket/references/work-context.md) `ope
 - **Never reply** to a comment in any form, and never comment on the PR
 - **Never resolve** a thread, reviewers manage their own
 - **One agent per item**, never batched, so every judgment stays independent
+- **Each item once**: track the ids already handled and skip them on later sweeps
+- **Skeptical by default**: a comment is a claim to check against the code, from a human or a bot alike. Fix only what the code proves is a real problem, ignore the rest
