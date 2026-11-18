@@ -11,3 +11,6 @@ It needs the [work context](../implement-ticket/references/work-context.md) `ope
 
 ## Rules
 
+- **Never reply** to a comment in any form, and never comment on the PR
+- **Never resolve** a thread, reviewers manage their own
+- **One agent per item**, never batched, so every judgment stays independent

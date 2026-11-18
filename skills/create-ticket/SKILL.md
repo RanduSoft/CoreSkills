@@ -29,3 +29,5 @@ Use the template's sections exactly, in order, and replace every placeholder:
 - For a bug reported from testing rather than from the code, the symptom carries the steps to reproduce, expected and actual result, build and device, and the root cause says it's not known yet
 
 ## 4. Title
+
+Specific and searchable, like "Login times out after 30s on slow networks", never "Login bug"
