@@ -36,3 +36,6 @@ Use `-project "<App>.xcodeproj"` when there's no workspace, and `xcodebuild -lis
 ## Android emulator
 
 ```bash
+emulator -list-avds
+emulator -avd "<name>" -no-snapshot-save &
+adb -s "<serial>" wait-for-device

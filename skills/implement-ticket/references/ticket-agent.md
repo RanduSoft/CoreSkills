@@ -29,3 +29,4 @@ Acceptance criteria:
 <from the ticket or the discussion, or "none given, work from the ticket's description">
 
 ## References
+- Related repos, read only: <paths of the backend or frontend clones, or "none">
