@@ -9,3 +9,6 @@ The repo's own rules come first. Its `AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING`, P
 
 When `implement-ticket` calls this, it passes the full [work context](../implement-ticket/references/work-context.md). Work inside that worktree and don't ask again for what it passed. Run on its own, take the verify commands from `AGENTS.md` or `CLAUDE.md`, then the CI config, and ask only when they're still unclear
 
+Run on its own, it only works on the user's own branch and tickets. When the branch's open PR was opened by someone else, or the ticket is assigned to someone else, say so and stop unless the user explicitly asked to work on it
+
+Everything written here stays succinct, with no filler, no em dashes and no periods at the end of sentences

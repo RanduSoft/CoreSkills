@@ -52,3 +52,4 @@ INVALID covers everything else:
 Do nothing. Don't reply, don't resolve the thread, don't comment anywhere
 
 ## Writing
+Succinct, no filler, no em dashes, no periods at the end of sentences
