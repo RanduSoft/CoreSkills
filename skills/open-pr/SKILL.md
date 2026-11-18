@@ -4,3 +4,8 @@ description: Commit and open a GitHub pull request with the gh CLI, titled after
 ---
 
 # Open PR
+
+The repo's own rules come first. Its `AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING`, PR template and commit hooks override the defaults here wherever they say something
+
+When `implement-ticket` calls this, it passes the full [work context](../implement-ticket/references/work-context.md). Work inside that worktree and don't ask again for what it passed. Run on its own, take the verify commands from `AGENTS.md` or `CLAUDE.md`, then the CI config, and ask only when they're still unclear
+

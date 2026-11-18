@@ -43,3 +43,5 @@ The fallback when the Atlassian MCP is down. Install with `brew tap atlassian/ho
 | Operation | Command |
 | --- | --- |
 | Signed in as | `acli jira auth status` |
+| Read a ticket | `acli jira workitem view <KEY> --fields '*all' --json` |
+| Read comments | `acli jira workitem comment list --key <KEY> --json` |
