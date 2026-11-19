@@ -56,3 +56,4 @@ if diagram_names[0] != diagram_names[1]:
 for doc in list(SKILLS.rglob("*.md")) + [README]:
     text = re.sub(r"```.*?```", "", doc.read_text(), flags=re.S)
     text = re.sub(r"`[^`\n]*`", "", text)
+    for target in re.findall(r"\]\(([^)#\s]+)\)", text):

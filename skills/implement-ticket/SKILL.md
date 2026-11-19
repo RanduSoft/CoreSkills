@@ -70,3 +70,4 @@ A ticket already discussed with `discuss-ticket` in this session, with an approa
 
 Once the answers are in, offer once to post each ticket's decision as a short comment on the ticket, so it lives in the tracker and not only in chat. Post only on a yes, and only on the user's own tickets
 
+## 6. Build
