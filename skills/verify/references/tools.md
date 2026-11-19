@@ -27,3 +27,5 @@ A Mac app that drives simulators, emulators and connected devices. Needs macOS 2
 - Install: `brew install --cask device-mcp`
 - Turn on Settings, MCP, Enable MCP Server in the app
 - Claude Code: `claude mcp add --scope user device-mcp -- "/Applications/Device MCP.app/Contents/MacOS/device-mcp"`
+
+https://devicemcp.ai
