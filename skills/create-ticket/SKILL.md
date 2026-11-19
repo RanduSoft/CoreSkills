@@ -31,3 +31,5 @@ Use the template's sections exactly, in order, and replace every placeholder:
 ## 4. Title
 
 Specific and searchable, like "Login times out after 30s on slow networks", never "Login bug"
+
+## 5. Metadata
