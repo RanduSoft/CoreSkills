@@ -35,3 +35,4 @@ Specific and searchable, like "Login times out after 30s on slow networks", neve
 ## 5. Metadata
 
 **Assignee**: always the signed in user (Linear `me`, Jira the account id of the current user), unless the user names someone else
+
