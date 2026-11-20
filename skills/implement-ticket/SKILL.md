@@ -74,3 +74,4 @@ Once the answers are in, offer once to post each ticket's decision as a short co
 
 Give each ticket an agent with a prompt built from [references/ticket-agent.md](references/ticket-agent.md), carrying the agreed approach and the answers. Start all of them at once, in the background. A single small ticket can be built inline. From here the flow runs to the PR without stopping, unless an agent finds the agreed approach can't work
 
+## 7. Check every result
