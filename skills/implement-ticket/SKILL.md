@@ -71,3 +71,6 @@ A ticket already discussed with `discuss-ticket` in this session, with an approa
 Once the answers are in, offer once to post each ticket's decision as a short comment on the ticket, so it lives in the tracker and not only in chat. Post only on a yes, and only on the user's own tickets
 
 ## 6. Build
+
+Give each ticket an agent with a prompt built from [references/ticket-agent.md](references/ticket-agent.md), carrying the agreed approach and the answers. Start all of them at once, in the background. A single small ticket can be built inline. From here the flow runs to the PR without stopping, unless an agent finds the agreed approach can't work
+

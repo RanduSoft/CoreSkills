@@ -33,3 +33,5 @@ Use the template's sections exactly, in order, and replace every placeholder:
 Specific and searchable, like "Login times out after 30s on slow networks", never "Login bug"
 
 ## 5. Metadata
+
+**Assignee**: always the signed in user (Linear `me`, Jira the account id of the current user), unless the user names someone else

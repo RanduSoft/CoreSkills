@@ -61,3 +61,5 @@ Run the checks the change can affect. A copy change doesn't need rotation and of
 - **States**: empty, loading, error, offline, very long text
 - **Appearance**: light and dark mode, a larger text size, a small screen, rotation and iPad when the app supports them
 - **Data**: what should survive a relaunch does
+- **Design**: when the ticket links a Figma, Sketch or other design and a design MCP is available, compare the screens with the design: layout, spacing, colors, typography and copy
+- **Logs**: new errors or crashes from the app's own process, the browser console or failed network requests. Built in browser panes may only show requests to the page's own site, so check calls to APIs and CDNs with a Chrome MCP or `performance.getEntriesByType('resource')`
