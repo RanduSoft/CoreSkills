@@ -65,3 +65,5 @@ Run the checks the change can affect. A copy change doesn't need rotation and of
 - **Logs**: new errors or crashes from the app's own process, the browser console or failed network requests. Built in browser panes may only show requests to the page's own site, so check calls to APIs and CDNs with a Chrome MCP or `performance.getEntriesByType('resource')`
 
 When something fails, go back to the code, fix it, rebuild and test again. When a check can't run here, it goes in the report as a step for a person
+
+## 5. Report

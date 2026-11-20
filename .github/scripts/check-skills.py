@@ -57,3 +57,5 @@ for doc in list(SKILLS.rglob("*.md")) + [README]:
     text = re.sub(r"```.*?```", "", doc.read_text(), flags=re.S)
     text = re.sub(r"`[^`\n]*`", "", text)
     for target in re.findall(r"\]\(([^)#\s]+)\)", text):
+        if re.match(r"[a-z]+:", target):
+            continue
