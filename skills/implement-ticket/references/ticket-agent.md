@@ -34,3 +34,5 @@ Acceptance criteria:
 
 ## Repo rules
 The repo's `AGENTS.md`, `CLAUDE.md` and hooks win over anything in this prompt, including commit style and how to build and test
+
+## 1. Investigate
