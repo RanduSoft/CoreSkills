@@ -30,3 +30,6 @@ Acceptance criteria:
 
 ## References
 - Related repos, read only: <paths of the backend or frontend clones, or "none">
+- Design: <Figma, Sketch or other design links, or "none">
+
+## Repo rules

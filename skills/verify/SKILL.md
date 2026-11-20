@@ -60,3 +60,4 @@ Run the checks the change can affect. A copy change doesn't need rotation and of
 - **The flow around it**: the screens before and after it, other ways into the same screen, and other features that use the code that changed
 - **States**: empty, loading, error, offline, very long text
 - **Appearance**: light and dark mode, a larger text size, a small screen, rotation and iPad when the app supports them
+- **Data**: what should survive a relaunch does
