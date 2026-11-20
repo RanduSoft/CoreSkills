@@ -17,3 +17,4 @@
 
 ### Acceptance criteria
 
+* <the observable outcome that lets us close the ticket>
