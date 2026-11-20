@@ -36,3 +36,4 @@ Specific and searchable, like "Login times out after 30s on slow networks", neve
 
 **Assignee**: always the signed in user (Linear `me`, Jira the account id of the current user), unless the user names someone else
 
+Fill everything else the context supports, using only values that already exist in the tracker:

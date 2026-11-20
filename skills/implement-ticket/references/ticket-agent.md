@@ -33,3 +33,4 @@ Acceptance criteria:
 - Design: <Figma, Sketch or other design links, or "none">
 
 ## Repo rules
+The repo's `AGENTS.md`, `CLAUDE.md` and hooks win over anything in this prompt, including commit style and how to build and test
