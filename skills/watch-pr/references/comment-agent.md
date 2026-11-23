@@ -55,3 +55,4 @@ Do nothing. Don't reply, don't resolve the thread, don't comment anywhere
 Succinct, no filler, no em dashes, no periods at the end of sentences
 
 ## Report
+VALID or INVALID, your reasoning in one to three sentences and, when valid, the file:line you changed and the new commit SHA
