@@ -13,3 +13,5 @@ Run on its own, it only works on the user's own branch and tickets. When the bra
 
 Everything written here stays succinct, with no filler, no em dashes and no periods at the end of sentences
 
+## 1. Check gh
+

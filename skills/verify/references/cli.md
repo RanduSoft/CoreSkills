@@ -39,3 +39,5 @@ Use `-project "<App>.xcodeproj"` when there's no workspace, and `xcodebuild -lis
 emulator -list-avds
 emulator -avd "<name>" -no-snapshot-save &
 adb -s "<serial>" wait-for-device
+adb -s "<serial>" shell getprop sys.boot_completed
+```

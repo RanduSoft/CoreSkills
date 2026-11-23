@@ -17,3 +17,4 @@ It needs the [work context](../implement-ticket/references/work-context.md) `ope
 - **Each item once**: track the ids already handled and skip them on later sweeps
 - **Skeptical by default**: a comment is a claim to check against the code, from a human or a bot alike. Fix only what the code proves is a real problem, ignore the rest
 - **Only the user's PRs**: when the PR's author isn't the gh user, only report what you find, unless the user explicitly asked to work on it
+- **The handoff is unconditional**: label and status change at the end, whether zero or fifty comments came in
