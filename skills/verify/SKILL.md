@@ -67,3 +67,5 @@ Run the checks the change can affect. A copy change doesn't need rotation and of
 When something fails, go back to the code, fix it, rebuild and test again. When a check can't run here, it goes in the report as a step for a person
 
 ## 5. Report
+
+- What you tested and on which target (device and OS version, or browser)

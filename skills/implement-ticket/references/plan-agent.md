@@ -29,3 +29,5 @@ For a bug, find the root cause. The repo's `AGENTS.md` or `CLAUDE.md` explains i
 - **Root cause**: for a bug, the mechanism with file:line
 - **Approaches**: one to three that are genuinely different, each with what it changes and its trade-off. Mark the one you recommend and say why in a line
 - **Open questions**: what the ticket and the code leave undecided, each with the options you see
+- **Obvious**: yes only when there is one sensible approach, it stays within a couple of files, it changes no API, data model or user facing behaviour beyond what the ticket states, and there are no open questions. Otherwise no
+```
