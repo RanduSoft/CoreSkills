@@ -60,3 +60,5 @@ for doc in list(SKILLS.rglob("*.md")) + [README]:
         if re.match(r"[a-z]+:", target):
             continue
         if not (doc.parent / target).resolve().exists():
+            errors.append(f"{doc.relative_to(ROOT)} links to missing {target}")
+

@@ -15,3 +15,4 @@ Everything written here stays succinct, with no filler, no em dashes and no peri
 
 ## 1. Check gh
 
+Run `gh auth status`:
