@@ -40,3 +40,6 @@ On a conflict, note the files with `git diff --name-only --diff-filter=U`, then 
 
 Default is one commit per PR, also after review fixes. Skip this when the repo prefers small commits, or when `git log --format='%an <%ae>' "origin/<base>..HEAD" | sort -u` shows another author
 
+```bash
+git merge-base --is-ancestor "origin/<base>" HEAD
+git reset --soft "origin/<base>"

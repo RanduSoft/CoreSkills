@@ -76,3 +76,5 @@ Give each ticket an agent with a prompt built from [references/ticket-agent.md](
 
 ## 7. Check every result
 
+As each agent finishes, from its worktree:
+
