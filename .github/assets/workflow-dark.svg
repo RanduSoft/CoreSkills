@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="430" viewBox="0 0 840 430" role="img" aria-labelledby="title desc">
+<title id="title">CoreSkills workflow</title>
+<desc id="desc">Planned product-decision and design-review lead to create-ticket, then optionally discuss-ticket, then implement-ticket, which plans, asks you, builds and uses verify / The pull request route goes through open-pr and watch-pr to human review / Workflow: trunk pushes directly to the base branch</desc>
