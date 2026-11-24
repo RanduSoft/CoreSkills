@@ -59,3 +59,4 @@ for doc in list(SKILLS.rglob("*.md")) + [README]:
     for target in re.findall(r"\]\(([^)#\s]+)\)", text):
         if re.match(r"[a-z]+:", target):
             continue
+        if not (doc.parent / target).resolve().exists():

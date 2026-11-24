@@ -40,3 +40,5 @@ Fill everything else the context supports, using only values that already exist 
 
 - **Type**: Bug or Task, or the closest match the project offers (Story, Improvement). Linear has no types, so use the matching label
 - **Priority**: from the impact and urgency the user or the data shows
+- **Labels and components**: from the area of the code and the platform, matched against existing ones
+- **Project, epic or parent**: when the work belongs to an ongoing effort the user mentioned or the context shows
