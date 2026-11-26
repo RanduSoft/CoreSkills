@@ -79,3 +79,4 @@ Give each ticket an agent with a prompt built from [references/ticket-agent.md](
 As each agent finishes, from its worktree:
 
 - `git status --porcelain` and `git diff --stat "origin/<base>"` show changes only in files the ticket explains
+- The full diff is sensible, complete and scoped to the ticket

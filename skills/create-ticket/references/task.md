@@ -18,3 +18,4 @@
 ### Acceptance criteria
 
 * <the observable outcome that lets us close the ticket>
+* <usually one to three bullets, each independently checkable>

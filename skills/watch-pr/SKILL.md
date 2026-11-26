@@ -20,3 +20,5 @@ It needs the [work context](../implement-ticket/references/work-context.md) `ope
 - **The handoff is unconditional**: label and status change at the end, whether zero or fifty comments came in
 
 ## 1. Start
+
+- **PR created by `open-pr` in this run**: every item counts
