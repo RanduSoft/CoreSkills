@@ -80,3 +80,6 @@ As each agent finishes, from its worktree:
 
 - `git status --porcelain` and `git diff --stat "origin/<base>"` show changes only in files the ticket explains
 - The full diff is sensible, complete and scoped to the ticket
+- The verify commands passed
+- The `verify` check passed, or the report says why it was skipped
+
