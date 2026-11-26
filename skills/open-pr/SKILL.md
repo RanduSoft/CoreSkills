@@ -16,3 +16,5 @@ Everything written here stays succinct, with no filler, no em dashes and no peri
 ## 1. Check gh
 
 Run `gh auth status`:
+
+- **Not installed**: offer to install it with `brew install gh`, and run that on a yes. Without Homebrew, point to https://cli.github.com

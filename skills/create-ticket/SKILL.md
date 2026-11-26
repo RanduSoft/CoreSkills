@@ -42,3 +42,5 @@ Fill everything else the context supports, using only values that already exist 
 - **Priority**: from the impact and urgency the user or the data shows
 - **Labels and components**: from the area of the code and the platform, matched against existing ones
 - **Project, epic or parent**: when the work belongs to an ongoing effort the user mentioned or the context shows
+- **Cycle or sprint**: the current one when the user is picking it up now
+- **Estimate**: only when the team uses estimates and the scope is clear
