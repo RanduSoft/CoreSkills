@@ -85,3 +85,5 @@ As each agent finishes, from its worktree:
 
 Report each failure with its reason, never drop one silently. On a failed verification, show the output and ask how to proceed. When an agent stopped because the agreed approach can't work, show its reason and ask again with the question tool. Only passing tickets go on
 
+## 8. Land the work
+
