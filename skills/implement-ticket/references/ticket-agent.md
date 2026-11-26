@@ -37,3 +37,4 @@ The repo's `AGENTS.md`, `CLAUDE.md` and hooks win over anything in this prompt, 
 
 ## 1. Investigate
 Start from the plan and read what you need around it to change the code safely, without re-investigating from scratch. Read the description and every comment. Take your time
+When the work touches an API, read the related repo for the real endpoints, payloads, validation and errors instead of guessing them. Never change that repo

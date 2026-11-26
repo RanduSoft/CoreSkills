@@ -7,3 +7,4 @@
 Update the iOS GitHub Actions workflows to use the Xcode 26.5 image now available on the hosted macOS runners, so test, release, and TestFlight builds compile against the latest toolchain
 
 # Implementation
+Switched the `Select Xcode` step in all three Xcode-using workflows from the default `Xcode.app` symlink to the explicit `/Applications/Xcode_26.5.app/Contents/Developer` path:
