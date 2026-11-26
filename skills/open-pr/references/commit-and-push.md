@@ -43,3 +43,4 @@ Default is one commit per PR, also after review fixes. Skip this when the repo p
 ```bash
 git merge-base --is-ancestor "origin/<base>" HEAD
 git reset --soft "origin/<base>"
+git commit -m "<message from step 1>"

@@ -1,3 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="430" viewBox="0 0 840 430" role="img" aria-labelledby="title desc">
 <title id="title">CoreSkills workflow</title>
 <desc id="desc">Planned product-decision and design-review lead to create-ticket, then optionally discuss-ticket, then implement-ticket, which plans, asks you, builds and uses verify / The pull request route goes through open-pr and watch-pr to human review / Workflow: trunk pushes directly to the base branch</desc>
+<rect x="1" y="1" width="838" height="428" rx="18" fill="#101a29" stroke="#34485f" stroke-width="1.25"/>
+<rect x="24" y="24" width="276" height="52" rx="11" fill="#19293d" stroke="#34485f" stroke-width="1.2"/>
+<g transform="translate(36 40) scale(0.833333)"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9ZM10 21h4" fill="none" stroke="#a1b5d0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="65" y="55" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15.5" font-weight="600" letter-spacing="-0.45" text-anchor="start" fill="#eff6ff">product-decision</text>
+<rect x="222" y="36" width="68" height="28" rx="8" fill="#322d50" stroke="none" stroke-width="1"/>
