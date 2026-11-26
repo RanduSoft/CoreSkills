@@ -69,3 +69,6 @@ When something fails, go back to the code, fix it, rebuild and test again. When 
 ## 5. Report
 
 - What you tested and on which target (device and OS version, or browser)
+- Pass or fail for each acceptance criterion, and for the checks around it
+- Differences from the design
+- New errors from the logs
