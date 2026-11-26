@@ -64,3 +64,5 @@ for doc in list(SKILLS.rglob("*.md")) + [README]:
 
 if errors:
     print("\n".join(errors))
+    sys.exit(1)
+print(f"{len(skills)} skills, README table and workflow diagrams are in sync")
