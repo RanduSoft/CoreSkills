@@ -22,3 +22,4 @@ Run `gh auth status`:
 - **Remote not on GitHub**: say this skill covers GitHub only and stop
 
 ## 2. Get the ticket
+

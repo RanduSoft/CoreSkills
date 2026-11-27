@@ -44,3 +44,4 @@ adb -s "<serial>" shell getprop sys.boot_completed
 
 `emulator` blocks, so run it in the background. Repeat the last command until it prints `1`. `adb devices` lists the serial of each running emulator, like `emulator-5554`
 
+| Need | Command |
