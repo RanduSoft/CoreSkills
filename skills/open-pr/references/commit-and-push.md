@@ -47,3 +47,6 @@ git commit -m "<message from step 1>"
 ```
 
 The first command must succeed, otherwise the rebase didn't take and the reset would quietly undo work merged into the base: stop and report. Always rebase in step 3 before resetting here
+
+## 5. Check and push
+

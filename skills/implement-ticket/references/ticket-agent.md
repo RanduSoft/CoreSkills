@@ -39,3 +39,4 @@ The repo's `AGENTS.md`, `CLAUDE.md` and hooks win over anything in this prompt, 
 Start from the plan and read what you need around it to change the code safely, without re-investigating from scratch. Read the description and every comment. Take your time
 When the work touches an API, read the related repo for the real endpoints, payloads, validation and errors instead of guessing them. Never change that repo
 When there's a design, read it through the design MCP for layout, spacing, colors, typography, assets and copy. Without a design MCP, work from the images in the ticket and say so in your report
+
