@@ -11,3 +11,6 @@ Switched the `Select Xcode` step in all three Xcode-using workflows from the def
 - `.github/workflows/test.yml`
 - `.github/workflows/release.yml`
 - `.github/workflows/beta.yml`
+
+No other workflow shells out to Xcode (the lint job runs on Ubuntu)
+
