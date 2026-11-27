@@ -90,3 +90,8 @@ Report each failure with its reason, never drop one silently. On a failed verifi
 Every handoff carries the full [work context](references/work-context.md)
 
 **`pr` workflow**: run `open-pr` for each passing worktree, in parallel. It commits, pushes, opens the PR and hands it to `watch-pr`, which ends by labelling the PR and moving the ticket to the end status. The worktrees stay for follow up work, list them in the report so they can be removed after the merge
+
+**`trunk` workflow**: no PR and no review window. Land one worktree at a time, from inside it:
+
+1. Commit anything left, following step 1 of `open-pr`'s [commit and push procedure](../open-pr/references/commit-and-push.md), and squash unless the repo prefers small commits
+2. `git fetch origin "<base>"` and `git rebase "origin/<base>"`. On a conflict, abort, report the files, skip this ticket and carry on with the next
