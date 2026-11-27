@@ -48,3 +48,5 @@ The fallback when the Atlassian MCP is down. Install with `brew tap atlassian/ho
 | Change status | `acli jira workitem transition --key "<KEY>,<KEY>" --status "<status name>" --yes` |
 | Assign | `acli jira workitem assign --key <KEY> --assignee "@me" --yes` |
 | Comment | `acli jira workitem comment create --key <KEY> --body-file <file>` |
+
+acli can't list the transitions available to a ticket. It moves by status name, so take the names from the MCP or from the ticket's current workflow, and report the error verbatim when a name doesn't match

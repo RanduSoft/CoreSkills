@@ -18,3 +18,5 @@ Everything written here stays succinct, with no filler, no em dashes and no peri
 Run `gh auth status`:
 
 - **Not installed**: offer to install it with `brew install gh`, and run that on a yes. Without Homebrew, point to https://cli.github.com
+- **Not signed in**: sign in is interactive, so the user runs `gh auth login` themselves (`! gh auth login` from Claude Code), picking their company's GitHub when it asks, then the browser login. Check again after
+- **Remote not on GitHub**: say this skill covers GitHub only and stop
