@@ -98,3 +98,5 @@ Every handoff carries the full [work context](references/work-context.md)
 3. If the rebase brought in new commits, run the verify commands again
 4. `git push origin "HEAD:<base>"`. When it's rejected because someone pushed meanwhile, go back to step 2 once, then stop and report
 5. Move the ticket to the end status and comment on it with the commit link
+6. From the main checkout, `git worktree remove "<folder>"` and `git branch -d "<branch>"`. When leftover files block the removal, list them and ask before forcing it
+

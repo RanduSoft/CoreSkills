@@ -8,3 +8,4 @@ permissions:
   contents: read
 
 jobs:
+  check:
