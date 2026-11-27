@@ -87,3 +87,6 @@ Report each failure with its reason, never drop one silently. On a failed verifi
 
 ## 8. Land the work
 
+Every handoff carries the full [work context](references/work-context.md)
+
+**`pr` workflow**: run `open-pr` for each passing worktree, in parallel. It commits, pushes, opens the PR and hands it to `watch-pr`, which ends by labelling the PR and moving the ticket to the end status. The worktrees stay for follow up work, list them in the report so they can be removed after the merge

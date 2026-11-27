@@ -26,3 +26,4 @@ Run `gh auth status`:
 A PR needs a ticket by default. Take it from the caller, the conversation, the branch name or the commits, and fetch it with the `ticket-tracker` skill for its key, title and link. When none turns up, ask for one or offer to file it with `create-ticket`, and go without only when the user says there is none
 
 ## 3. Branch, commit and push
+
