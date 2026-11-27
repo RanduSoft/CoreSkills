@@ -95,3 +95,6 @@ Every handoff carries the full [work context](references/work-context.md)
 
 1. Commit anything left, following step 1 of `open-pr`'s [commit and push procedure](../open-pr/references/commit-and-push.md), and squash unless the repo prefers small commits
 2. `git fetch origin "<base>"` and `git rebase "origin/<base>"`. On a conflict, abort, report the files, skip this ticket and carry on with the next
+3. If the rebase brought in new commits, run the verify commands again
+4. `git push origin "HEAD:<base>"`. When it's rejected because someone pushed meanwhile, go back to step 2 once, then stop and report
+5. Move the ticket to the end status and comment on it with the commit link
