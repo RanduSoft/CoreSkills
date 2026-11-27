@@ -12,3 +12,5 @@
 
 ### Proposed fix
 
+<the smallest change that addresses the root cause. If there are multiple options, label them "Option 1 (surgical)", "Option 2 (broader)" and recommend one>
+

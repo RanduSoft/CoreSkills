@@ -8,3 +8,6 @@ Update the iOS GitHub Actions workflows to use the Xcode 26.5 image now availabl
 
 # Implementation
 Switched the `Select Xcode` step in all three Xcode-using workflows from the default `Xcode.app` symlink to the explicit `/Applications/Xcode_26.5.app/Contents/Developer` path:
+- `.github/workflows/test.yml`
+- `.github/workflows/release.yml`
+- `.github/workflows/beta.yml`
