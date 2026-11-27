@@ -44,3 +44,5 @@ Fill everything else the context supports, using only values that already exist 
 - **Project, epic or parent**: when the work belongs to an ongoing effort the user mentioned or the context shows
 - **Cycle or sprint**: the current one when the user is picking it up now
 - **Estimate**: only when the team uses estimates and the scope is clear
+- **Relations and links**: related or blocking tickets, plus PRs, docs, dashboards or threads the user mentioned
+
