@@ -26,3 +26,4 @@ It needs the [work context](../implement-ticket/references/work-context.md) `ope
 
 ## 2. Sweep for 10 minutes
 
+Sweep at minute 0, 3, 6 and 9 without blocking other work, using whatever the agent has for that (background commands, scheduled wakeups). Each sweep reads, with `--paginate` so nothing past the first page gets missed:

@@ -47,3 +47,4 @@ adb -s "<serial>" shell getprop sys.boot_completed
 | Need | Command |
 | --- | --- |
 | Install | `./gradlew installDebug`, or `adb -s "<serial>" install -r "<apk>"` |
+| Launch | `adb -s "<serial>" shell monkey -p <package> 1` |
