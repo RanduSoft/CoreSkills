@@ -48,3 +48,4 @@ adb -s "<serial>" shell getprop sys.boot_completed
 | --- | --- |
 | Install | `./gradlew installDebug`, or `adb -s "<serial>" install -r "<apk>"` |
 | Launch | `adb -s "<serial>" shell monkey -p <package> 1` |
+| Dark or light mode | `adb -s "<serial>" shell cmd uimode night yes` |

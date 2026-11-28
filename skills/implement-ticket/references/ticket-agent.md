@@ -44,3 +44,4 @@ When there's a design, read it through the design MCP for layout, spacing, color
 Follow the repo's patterns. Keep the change scoped to the ticket. Add or update tests where the project has them. Note unrelated problems in your report instead of fixing them
 
 ## 3. Verify
+cd "<worktree path>" && <verify commands>
