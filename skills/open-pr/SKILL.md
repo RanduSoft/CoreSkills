@@ -27,3 +27,6 @@ A PR needs a ticket by default. Take it from the caller, the conversation, the b
 
 ## 3. Branch, commit and push
 
+On the base branch, create a branch first: the repo's naming convention, otherwise the tracker's suggested name, otherwise `<KEY>-<ticket title in lowercase kebab case>`
+
+Then follow [references/commit-and-push.md](references/commit-and-push.md). It commits everything that belongs to the change, stops when someone else pushed to the branch, finds an existing PR, rebases, squashes when the repo doesn't say otherwise, and pushes safely. When it finds an open PR, update that PR in step 7 instead of creating one
