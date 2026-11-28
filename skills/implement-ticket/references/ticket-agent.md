@@ -40,3 +40,7 @@ Start from the plan and read what you need around it to change the code safely, 
 When the work touches an API, read the related repo for the real endpoints, payloads, validation and errors instead of guessing them. Never change that repo
 When there's a design, read it through the design MCP for layout, spacing, colors, typography, assets and copy. Without a design MCP, work from the images in the ticket and say so in your report
 
+## 2. Implement
+Follow the repo's patterns. Keep the change scoped to the ticket. Add or update tests where the project has them. Note unrelated problems in your report instead of fixing them
+
+## 3. Verify
