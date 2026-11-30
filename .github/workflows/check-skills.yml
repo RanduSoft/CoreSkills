@@ -9,3 +9,5 @@ permissions:
 
 jobs:
   check:
+    runs-on: ubuntu-latest
+    steps:

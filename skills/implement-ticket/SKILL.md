@@ -101,3 +101,6 @@ Every handoff carries the full [work context](references/work-context.md)
 6. From the main checkout, `git worktree remove "<folder>"` and `git branch -d "<branch>"`. When leftover files block the removal, list them and ask before forcing it
 
 ## 9. Report
+
+| # | Ticket | Branch | PR or commit | Status |
+| --- | --- | --- | --- | --- |
