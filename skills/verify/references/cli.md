@@ -52,3 +52,6 @@ adb -s "<serial>" shell getprop sys.boot_completed
 | Screenshot | `adb -s "<serial>" exec-out screencap -p > "<file>.png"` |
 | Recording | `adb -s "<serial>" shell screenrecord /sdcard/demo.mp4`, stopped by killing it (3 minutes max), then `adb pull /sdcard/demo.mp4 "<file>.mp4"` |
 | App logs | `adb -s "<serial>" logcat -d --pid=$(adb -s "<serial>" shell pidof <package>)` |
+| Crashes | `adb -s "<serial>" logcat -b crash -d` |
+| Shut down | `adb -s "<serial>" emu kill` |
+

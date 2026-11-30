@@ -24,3 +24,4 @@ README images live in `.github/assets` as SVG, each with a `-dark` and a `-light
 
 ## Writing
 
+Skills, docs, commits and PR text stay short and plain: no em dashes, no periods at the end of sentences, no "X, not Y" contrasts, slogans or filler
