@@ -107,3 +107,5 @@ Every handoff carries the full [work context](references/work-context.md)
 | 1 | ABC-123 | ABC-123-fix-login-timeout | #218 | In Progress |
 
 In the `pr` workflow, as each watch window closes: the fixes pushed with their commit SHAs, the comments ignored, and confirmation that the label and the end status are set. From then on a human owns the PR: no chasing reviewers, no more status changes, no waiting for the merge
+
+Also list tickets skipped because someone else owns them, tickets that hit a conflict, and offer each unrelated problem the agents found to `create-ticket`
