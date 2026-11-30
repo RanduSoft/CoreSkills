@@ -47,3 +47,5 @@ Follow the repo's patterns. Keep the change scoped to the ticket. Add or update 
 cd "<worktree path>" && <verify commands>
 Fix and rerun until it passes, or stop when you're stuck
 
+## 4. Check it in the app
+When users can see the change, follow the `verify` skill on <simulator, emulator or browser target>, comparing with the design when there is one. Use <simulator UDID, emulator serial or dev server port>, other agents use the others. Save screenshots and recordings in "<temporary folder>"
