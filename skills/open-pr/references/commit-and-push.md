@@ -56,3 +56,5 @@ The first command must succeed, otherwise the rebase didn't take and the reset w
 
 ```bash
 git push --force-with-lease --force-if-includes -u origin "<branch>"
+```
+
