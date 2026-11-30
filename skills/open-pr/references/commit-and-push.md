@@ -50,3 +50,7 @@ The first command must succeed, otherwise the rebase didn't take and the reset w
 
 ## 5. Check and push
 
+- `git diff --stat "origin/<base>"` lists only this change's files, and `git diff "origin/<base>"` shows no lines the change didn't make. Anything else, stop and report
+- When `$before` differs from `git rev-parse "origin/<base>"`, the rebase brought in new commits: run the verify commands again
+- Push:
+
