@@ -54,3 +54,5 @@ The first command must succeed, otherwise the rebase didn't take and the reset w
 - When `$before` differs from `git rev-parse "origin/<base>"`, the rebase brought in new commits: run the verify commands again
 - Push:
 
+```bash
+git push --force-with-lease --force-if-includes -u origin "<branch>"
