@@ -33,3 +33,4 @@ Then follow [references/commit-and-push.md](references/commit-and-push.md). It c
 
 ## 4. Title
 
+The repo's convention when it has one, including title checks in `.github/workflows`, otherwise:

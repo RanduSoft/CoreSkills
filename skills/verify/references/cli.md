@@ -58,3 +58,5 @@ adb -s "<serial>" shell getprop sys.boot_completed
 ## Cross platform
 
 | Stack | Run on iOS | Run on Android |
+| --- | --- | --- |
+| React Native | `npx react-native run-ios --udid "<udid>"` | `npx react-native run-android --deviceId "<serial>"` |
