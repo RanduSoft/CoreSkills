@@ -47,3 +47,4 @@ Fill everything else the context supports, using only values that already exist 
 - **Relations and links**: related or blocking tickets, plus PRs, docs, dashboards or threads the user mentioned
 
 Look up the allowed values first (labels, projects, cycles, components, priorities, Jira required fields for the issue type). Leave a field empty rather than guess when nothing points to a value
+

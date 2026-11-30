@@ -58,3 +58,4 @@ The first command must succeed, otherwise the rebase didn't take and the reset w
 git push --force-with-lease --force-if-includes -u origin "<branch>"
 ```
 
+When the push is rejected, stop and report. Never fall back to `--force`
