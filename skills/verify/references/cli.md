@@ -55,3 +55,6 @@ adb -s "<serial>" shell getprop sys.boot_completed
 | Crashes | `adb -s "<serial>" logcat -b crash -d` |
 | Shut down | `adb -s "<serial>" emu kill` |
 
+## Cross platform
+
+| Stack | Run on iOS | Run on Android |
