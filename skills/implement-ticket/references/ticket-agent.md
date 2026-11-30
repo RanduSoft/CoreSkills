@@ -45,3 +45,5 @@ Follow the repo's patterns. Keep the change scoped to the ticket. Add or update 
 
 ## 3. Verify
 cd "<worktree path>" && <verify commands>
+Fix and rerun until it passes, or stop when you're stuck
+
