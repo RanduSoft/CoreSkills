@@ -32,3 +32,4 @@ Sweep at minute 0, 3, 6 and 9 without blocking other work, using whatever the ag
 - General comments: `gh api --paginate "repos/{owner}/{repo}/issues/<number>/comments"`
 - Reviews: `gh api --paginate "repos/{owner}/{repo}/pulls/<number>/reviews"`
 - CI checks: `gh pr checks <number> --json name,state,link`
+

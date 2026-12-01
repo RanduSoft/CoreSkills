@@ -7,3 +7,4 @@ description: Read a Jira or Linear ticket and talk it through before any code ch
 
 Reach a shared understanding of a ticket before anyone writes code. Nothing changes in the tracker or the repo unless the user asks
 
+## 1. Load the ticket
