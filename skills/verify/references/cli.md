@@ -60,3 +60,7 @@ adb -s "<serial>" shell getprop sys.boot_completed
 | Stack | Run on iOS | Run on Android |
 | --- | --- | --- |
 | React Native | `npx react-native run-ios --udid "<udid>"` | `npx react-native run-android --deviceId "<serial>"` |
+| Expo | `npx expo run:ios --device "<udid>"` | `npx expo run:android --device "<serial>"` |
+| Flutter | `flutter run -d "<udid>"` | `flutter run -d "<serial>"` |
+
+Prefer the scripts in the project's `package.json` or docs when it has them. For parallel agents, start Metro on its own port with `--port <port>`

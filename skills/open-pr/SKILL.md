@@ -34,3 +34,5 @@ Then follow [references/commit-and-push.md](references/commit-and-push.md). It c
 ## 4. Title
 
 The repo's convention when it has one, including title checks in `.github/workflows`, otherwise:
+
+- **With a ticket**: `[<KEY>] <ticket title>`, the title as the tracker has it, like `[ABC-123] Use Xcode 26.5 in iOS workflows`. Swap curly quotes for straight ones
