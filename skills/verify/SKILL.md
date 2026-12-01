@@ -78,3 +78,6 @@ Never report a check as passed if it didn't run
 
 Save a screenshot of each changed screen, in light and dark mode when both apply, or a short recording when the change is a flow or an animation. Name them `<KEY>-<screen>-<variant>`, like `ABC-123-settings-dark` or `ABC-123-settings-large-text`, with the screen name alone when there's no ticket. Keep them in the caller's folder or a temporary folder outside the repo, never commit them, and include the paths in the report so `open-pr` can put them in the PR's `# Demo` section. Tools that save screenshots somewhere else need them copied over
 
+## 6. Clean up
+
+Put back the starting state you noted, stop the bundler and dev server, and shut down any simulator or emulator you booted. Delete data the check created on shared servers, like test records or share links, unless the project says test data can stay
