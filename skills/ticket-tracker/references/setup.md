@@ -11,3 +11,4 @@ If the company runs Runlayer or another MCP gateway, connect Jira or Linear from
 - Claude Code: `claude mcp add --transport http linear https://mcp.linear.app/mcp`, then `/mcp` to sign in
 - Codex: `codex mcp add linear --url https://mcp.linear.app/mcp`, then `codex mcp login linear`
 - Claude apps: Settings, Connectors, Linear
+- Anything else: add `https://mcp.linear.app/mcp` as a remote MCP server
