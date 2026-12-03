@@ -8,3 +8,8 @@ description: Read a Jira or Linear ticket and talk it through before any code ch
 Reach a shared understanding of a ticket before anyone writes code. Nothing changes in the tracker or the repo unless the user asks
 
 ## 1. Load the ticket
+
+Resolve the tracker with the `ticket-tracker` skill, then fetch the ticket with its comments, attachments, parent and linked tickets. Comments often hold the real requirements, repro steps or decisions the description lacks
+
+## 2. Read the code
+

@@ -18,3 +18,4 @@ No other workflow shells out to Xcode (the lint job runs on Ubuntu)
 [ABC-123](https://example.atlassian.net/browse/ABC-123)
 ```
 
+Why it works: the Purpose says why in one paragraph, the Implementation lists files because one change spans three of them, and the last line answers the reviewer's obvious question before they ask it. No Demo, since nothing visual changed
