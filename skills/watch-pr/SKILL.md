@@ -33,3 +33,9 @@ Sweep at minute 0, 3, 6 and 9 without blocking other work, using whatever the ag
 - Reviews: `gh api --paginate "repos/{owner}/{repo}/pulls/<number>/reviews"`
 - CI checks: `gh pr checks <number> --json name,state,link`
 
+Keep only new items worth an agent:
+
+- Skip comments by the PR author
+- Skip bots that report instead of review: deploy previews, coverage, changelog, CLA, tracker link bots
+- Skip reviews with an empty body, like a bare approval, and review bodies that only summarize their own inline comments
+- A failing check counts as an item, identified by its name plus the PR's head commit, so a rerun after a fix counts again. Its log comes from `gh run view <run id> --log-failed` when the link points to a GitHub Actions run, otherwise from the link itself
