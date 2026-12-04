@@ -41,3 +41,6 @@ Keep only new items worth an agent:
 - A failing check counts as an item, identified by its name plus the PR's head commit, so a rerun after a fix counts again. Its log comes from `gh run view <run id> --log-failed` when the link points to a GitHub Actions run, otherwise from the link itself
 
 ## 3. Judge each item
+
+Give each item its own background agent, with a self contained prompt built from [references/comment-agent.md](references/comment-agent.md). Without subagents, judge each item on its own, one at a time
+
