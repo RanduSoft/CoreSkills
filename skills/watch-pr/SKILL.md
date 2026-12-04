@@ -49,3 +49,7 @@ Agents for the same PR share its worktree and push to the same branch, so start 
 ## 4. Hand over at minute 10
 
 Let running agents finish. Items still waiting for an agent are dropped and listed in the report. Then:
+
+- `gh pr edit <number> --add-label awaiting-human-review`. If the repo doesn't have the label yet, ask once to create it with `gh label create awaiting-human-review`
+- Move the ticket to the end status with the `ticket-tracker` skill, unless it's already there or further along, or assigned to someone else
+
