@@ -41,3 +41,6 @@ The repo's convention when it has one, including title checks in `.github/workfl
 ## 5. Body
 
 The repo's PR template when it has one, filled in properly. Otherwise these sections in this order, and nothing else:
+
+```markdown
+# Purpose

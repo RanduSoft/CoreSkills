@@ -15,3 +15,4 @@ Resolve the tracker with the `ticket-tracker` skill, then fetch the ticket with 
 
 Find where the ticket lands in this repo: the files, modules and tests involved, plus recent commits in that area. Read only what's close to the problem, searching first and following the trail instead of reading whole folders. Stop once you can explain the change
 
+- **API work**: look for the backend or frontend repo this code talks to, as a local clone next to this repo or named in `AGENTS.md`, otherwise ask for its path or remote URL, and read the real endpoints and payloads there
