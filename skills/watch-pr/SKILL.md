@@ -44,3 +44,6 @@ Keep only new items worth an agent:
 
 Give each item its own background agent, with a self contained prompt built from [references/comment-agent.md](references/comment-agent.md). Without subagents, judge each item on its own, one at a time
 
+Agents for the same PR share its worktree and push to the same branch, so start the next one for a PR only once the previous one is done. Different PRs run in parallel
+
+## 4. Hand over at minute 10
