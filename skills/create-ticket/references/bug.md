@@ -16,3 +16,5 @@
 
 ### Acceptance criteria
 
+* <the observable outcome, usually "volume drops to ~0/wk" or "X no longer reproduces">
+* <manual verification step on a fresh install / simulator>
