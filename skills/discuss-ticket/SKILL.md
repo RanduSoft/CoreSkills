@@ -13,3 +13,5 @@ Resolve the tracker with the `ticket-tracker` skill, then fetch the ticket with 
 
 ## 2. Read the code
 
+Find where the ticket lands in this repo: the files, modules and tests involved, plus recent commits in that area. Read only what's close to the problem, searching first and following the trail instead of reading whole folders. Stop once you can explain the change
+
