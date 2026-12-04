@@ -50,3 +50,4 @@ Look up the allowed values first (labels, projects, cycles, components, prioriti
 
 ## 6. Confirm and create
 
+Show the draft: title, team or project, type, assignee, the other fields set, and the body. Create it on the user's go. If the user already gave everything and said to create it, skip the confirmation. For several tickets at once, draft them all and confirm once
