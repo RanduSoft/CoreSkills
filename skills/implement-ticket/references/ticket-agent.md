@@ -53,3 +53,5 @@ When users can see the change, follow the `verify` skill on <simulator, emulator
 ## 5. Commit
 Commit in the worktree, following the repo's commit rules: small steps when it asks for them, otherwise one commit. Never push, that happens after your report
 
+## Report
+- Ticket title and what it asked for

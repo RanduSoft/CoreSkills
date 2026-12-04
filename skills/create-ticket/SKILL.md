@@ -54,3 +54,4 @@ Show the draft: title, team or project, type, assignee, the other fields set, an
 
 The body is Markdown. When a Jira tool asks for a content format, choose Markdown
 
+Finish with the key and link of each ticket. When it came from a code finding or the user wants it done now, offer `discuss-ticket` or `implement-ticket` for it
