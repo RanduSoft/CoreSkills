@@ -48,3 +48,6 @@ The repo's PR template when it has one, filled in properly. Otherwise these sect
 
 # Implementation
 <what changed and how>
+
+# Demo
+<screenshots or recordings, only when there are some>

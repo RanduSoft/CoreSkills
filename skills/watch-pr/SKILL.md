@@ -53,3 +53,4 @@ Let running agents finish. Items still waiting for an agent are dropped and list
 - `gh pr edit <number> --add-label awaiting-human-review`. If the repo doesn't have the label yet, ask once to create it with `gh label create awaiting-human-review`
 - Move the ticket to the end status with the `ticket-tracker` skill, unless it's already there or further along, or assigned to someone else
 
+Then stop. No review requests, no chasing reviewers, no further status changes, a human owns the PR now
