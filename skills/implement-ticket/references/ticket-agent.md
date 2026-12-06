@@ -55,3 +55,5 @@ Commit in the worktree, following the repo's commit rules: small steps when it a
 
 ## Report
 - Ticket title and what it asked for
+- Findings, including the root cause for a bug, and anything that turned out different from the plan
+- Changes made, as file:line, and the commits

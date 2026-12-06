@@ -21,3 +21,5 @@ Find where the ticket lands in this repo: the files, modules and tests involved,
 ## 3. Brief the user
 
 Short enough to read in a minute:
+
+- **Ask**: what the ticket wants, in a sentence or two
