@@ -60,3 +60,9 @@ The repo's PR template when it has one, filled in properly. Otherwise these sect
 - **Implementation**: the approach and the decisions a reviewer with the diff open needs. List files when one change spans several of them. Say what was deliberately left alone when a reviewer would wonder. Call out anything risky
 - **Demo**: only for screenshots or recordings made during this work, usually by `verify`
 - **Ticket**: only when there is a ticket
+
+[references/example.md](references/example.md) shows a finished body
+
+## 6. Demo assets
+
+`gh pr create --attach` and `gh pr edit --attach` upload images and videos and point body references at the uploads. If `gh pr create --help` doesn't mention `--attach`, gh is too old: offer `brew upgrade gh`. If the user declines, leave `# Demo` out and tell them which files to drag into the PR on GitHub
