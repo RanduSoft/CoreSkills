@@ -47,3 +47,9 @@
 <path d="M95 333l-5 -8h10z" fill="#8ca4bc" />
 <path d="M702 286V326" fill="none" stroke="#8ca4bc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M702 333l-5 -8h10z" fill="#8ca4bc" />
+<rect x="24" y="335" width="142" height="68" rx="12" fill="#19293d" stroke="#34485f" stroke-width="1.35"/>
+<g transform="translate(45.4 358) scale(0.916667)"><path d="M7.5 5.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0ZM7.5 18.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0ZM5 8v8M21 18.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0ZM18.5 16V9Q18.5 5.5 15 5.5h-3.5M14.5 2.5l-3 3 3 3" fill="none" stroke="#84b8ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="111.0" y="374.4" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="600" letter-spacing="-0.35" text-anchor="middle" fill="#eff6ff">open-pr</text>
+<path d="M166 369H192" fill="none" stroke="#8ca4bc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M199 369l-8 -5v10z" fill="#8ca4bc" />
+<rect x="201" y="335" width="151" height="68" rx="12" fill="#19293d" stroke="#34485f" stroke-width="1.35"/>

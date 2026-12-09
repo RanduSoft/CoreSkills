@@ -61,3 +61,5 @@ Commit in the worktree, following the repo's commit rules: small steps when it a
 - App check result per acceptance criterion and the target it ran on, or why it was skipped
 - Paths of the screenshots or recordings
 - Anything only a person can check (real hardware, payments, third party flows)
+- Unrelated problems you noticed
+```
