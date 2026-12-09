@@ -28,3 +28,4 @@ Short enough to read in a minute:
 - **Risks**: what could break, migrations, other teams or platforms affected
 - **Open questions**: what the ticket leaves unanswered that blocks the work
 
+Skip any section with nothing real in it

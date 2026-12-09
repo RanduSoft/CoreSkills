@@ -55,3 +55,8 @@ The repo's PR template when it has one, filled in properly. Otherwise these sect
 # Ticket
 [<KEY>](<ticket URL>)
 ```
+
+- **Purpose**: the reason and the outcome, in your own words
+- **Implementation**: the approach and the decisions a reviewer with the diff open needs. List files when one change spans several of them. Say what was deliberately left alone when a reviewer would wonder. Call out anything risky
+- **Demo**: only for screenshots or recordings made during this work, usually by `verify`
+- **Ticket**: only when there is a ticket
