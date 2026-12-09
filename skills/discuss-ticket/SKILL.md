@@ -23,3 +23,8 @@ Find where the ticket lands in this repo: the files, modules and tests involved,
 Short enough to read in a minute:
 
 - **Ask**: what the ticket wants, in a sentence or two
+- **Where**: the files and areas involved
+- **Approach**: how you would do it, plus alternatives only when they are genuinely different
+- **Risks**: what could break, migrations, other teams or platforms affected
+- **Open questions**: what the ticket leaves unanswered that blocks the work
+
