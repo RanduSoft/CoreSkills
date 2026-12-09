@@ -68,3 +68,4 @@ The repo's PR template when it has one, filled in properly. Otherwise these sect
 `gh pr create --attach` and `gh pr edit --attach` upload images and videos and point body references at the uploads. If `gh pr create --help` doesn't mention `--attach`, gh is too old: offer `brew upgrade gh`. If the user declines, leave `# Demo` out and tell them which files to drag into the PR on GitHub
 
 - Put copies of the assets and the body file in one temporary folder outside the repo. Never commit them
+- Reference each asset in `# Demo` by filename, one per line, like `![Login error state](login-error.png)`. Videos go the same way with empty alt text, like `![](checkout-flow.mp4)`
