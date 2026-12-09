@@ -14,3 +14,6 @@ If the company runs Runlayer or another MCP gateway, connect Jira or Linear from
 - Anything else: add `https://mcp.linear.app/mcp` as a remote MCP server
 
 ## Jira Cloud
+
+- Claude Code: `claude mcp add --transport http atlassian https://mcp.atlassian.com/v2/mcp`, then `/mcp` to sign in
+- Codex: `codex mcp add atlassian --url https://mcp.atlassian.com/v2/mcp`, then `codex mcp login atlassian`
