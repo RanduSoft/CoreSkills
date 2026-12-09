@@ -57,3 +57,5 @@ Then stop. No review requests, no chasing reviewers, no further status changes, 
 
 ## Reporting
 
+One line per event, as it happens:
+

@@ -59,3 +59,5 @@ Commit in the worktree, following the repo's commit rules: small steps when it a
 - Changes made, as file:line, and the commits
 - Verification result, with the failing output if it failed
 - App check result per acceptance criterion and the target it ran on, or why it was skipped
+- Paths of the screenshots or recordings
+- Anything only a person can check (real hardware, payments, third party flows)

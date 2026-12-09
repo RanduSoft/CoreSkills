@@ -18,3 +18,5 @@ If the company runs Runlayer or another MCP gateway, connect Jira or Linear from
 - Claude Code: `claude mcp add --transport http atlassian https://mcp.atlassian.com/v2/mcp`, then `/mcp` to sign in
 - Codex: `codex mcp add atlassian --url https://mcp.atlassian.com/v2/mcp`, then `codex mcp login atlassian`
 - Claude apps: Settings, Connectors, Atlassian
+- Cursor and VS Code: install Atlassian from the MCP marketplace
+
