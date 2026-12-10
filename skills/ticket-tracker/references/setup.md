@@ -20,3 +20,4 @@ If the company runs Runlayer or another MCP gateway, connect Jira or Linear from
 - Claude apps: Settings, Connectors, Atlassian
 - Cursor and VS Code: install Atlassian from the MCP marketplace
 
+If sign in is refused, an Atlassian org admin has to allow the Rovo MCP server for the site

@@ -53,3 +53,5 @@
 <path d="M166 369H192" fill="none" stroke="#8ca4bc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M199 369l-8 -5v10z" fill="#8ca4bc" />
 <rect x="201" y="335" width="151" height="68" rx="12" fill="#19293d" stroke="#34485f" stroke-width="1.35"/>
+<g transform="translate(222.1 358) scale(0.916667)"><path d="M2 12Q12 -3 22 12 12 27 2 12ZM15.2 12a3.2 3.2 0 1 1-6.4 0 3.2 3.2 0 1 1 6.4 0Z" fill="none" stroke="#84b8ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="292.5" y="374.4" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="600" letter-spacing="-0.35" text-anchor="middle" fill="#eff6ff">watch-pr</text>
