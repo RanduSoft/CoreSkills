@@ -69,3 +69,6 @@ The repo's PR template when it has one, filled in properly. Otherwise these sect
 
 - Put copies of the assets and the body file in one temporary folder outside the repo. Never commit them
 - Reference each asset in `# Demo` by filename, one per line, like `![Login error state](login-error.png)`. Videos go the same way with empty alt text, like `![](checkout-flow.mp4)`
+- Pass every asset with `--attach`, up to 50 per command
+- gh appends any attachment the body doesn't reference to the end of the body, and still opens the PR if some uploads fail, exiting with an error. So afterwards read the body with `gh pr view --json body`, fix its layout with `gh pr edit --body-file` if needed, and tell the user about failed uploads
+
