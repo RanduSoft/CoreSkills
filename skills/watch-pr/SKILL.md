@@ -59,3 +59,5 @@ Then stop. No review requests, no chasing reviewers, no further status changes, 
 
 One line per event, as it happens:
 
+- "Cursor Bot commented on #218, judging it"
+- "#218 comment: valid, pushed `a1b2c3d`"
