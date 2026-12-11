@@ -79,3 +79,4 @@ The repo's PR template when it has one, filled in properly. Otherwise these sect
 - Open as a draft when the work is incomplete or the user asks for one
 - Add reviewers and labels only when the user names them or the repo defines them
 
+## 8. Link the ticket

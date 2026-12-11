@@ -64,3 +64,4 @@ One line per event, as it happens:
 - "#218 comment: invalid, ignored"
 - "#218 check `test` failed, judging it"
 
+When the window closes, per PR: the fixes with their commit SHAs, the items ignored with a few words on why, items dropped at the deadline, checks still failing, and confirmation that the label and the review status are set
