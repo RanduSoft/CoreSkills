@@ -75,3 +75,7 @@ The repo's PR template when it has one, filled in properly. Otherwise these sect
 ## 7. Open it
 
 - New PR: `gh pr create --base "<base>" --title "<title>" --body-file "<file>"`, plus an `--attach` for each demo asset
+- Existing PR: `gh pr edit "<number>" --title "<title>" --body-file "<file>"` with the same attachments
+- Open as a draft when the work is incomplete or the user asks for one
+- Add reviewers and labels only when the user names them or the repo defines them
+
