@@ -61,3 +61,6 @@ One line per event, as it happens:
 
 - "Cursor Bot commented on #218, judging it"
 - "#218 comment: valid, pushed `a1b2c3d`"
+- "#218 comment: invalid, ignored"
+- "#218 check `test` failed, judging it"
+

@@ -72,3 +72,6 @@ The repo's PR template when it has one, filled in properly. Otherwise these sect
 - Pass every asset with `--attach`, up to 50 per command
 - gh appends any attachment the body doesn't reference to the end of the body, and still opens the PR if some uploads fail, exiting with an error. So afterwards read the body with `gh pr view --json body`, fix its layout with `gh pr edit --body-file` if needed, and tell the user about failed uploads
 
+## 7. Open it
+
+- New PR: `gh pr create --base "<base>" --title "<title>" --body-file "<file>"`, plus an `--attach` for each demo asset
