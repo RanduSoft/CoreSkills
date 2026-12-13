@@ -83,3 +83,7 @@ The repo's PR template when it has one, filled in properly. Otherwise these sect
 
 - Linear attaches the PR on its own when the branch name or title contains the issue key, if the team has the GitHub integration
 - Jira shows it under Development when the key is in the branch, title or a commit and the integration is installed
+- If the link didn't attach and the ticket is the user's, comment on the ticket with it. Leave the status alone, `watch-pr` moves it at the end of its window
+
+## 9. Watch it
+
