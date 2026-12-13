@@ -80,3 +80,6 @@ The repo's PR template when it has one, filled in properly. Otherwise these sect
 - Add reviewers and labels only when the user names them or the repo defines them
 
 ## 8. Link the ticket
+
+- Linear attaches the PR on its own when the branch name or title contains the issue key, if the team has the GitHub integration
+- Jira shows it under Development when the key is in the branch, title or a commit and the integration is installed

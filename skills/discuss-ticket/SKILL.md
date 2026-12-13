@@ -29,3 +29,4 @@ Short enough to read in a minute:
 - **Open questions**: what the ticket leaves unanswered that blocks the work
 
 Skip any section with nothing real in it
+
