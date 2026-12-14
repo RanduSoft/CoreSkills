@@ -9,7 +9,7 @@ The product owner owns the product and the PRD. This skill drafts, checks and as
 
 ## 1. Gather the sources
 
-- The PRD, brief, shaping doc or research the product owner points to. Where PRDs live differs per team (Confluence pages, Jira epics, Linear projects or documents), so use the `PRD:` line in `AGENTS.md` or `CLAUDE.md` when there is one, otherwise ask, and offer to add that line so the next session knows. Confluence and Jira both come through the Atlassian MCP that `ticket-tracker` finds
+- The PRD, brief, shaping doc or research the product owner points to. PRDs live in Confluence: take the page link the product owner gives, or search Confluence for the feature, through the Atlassian MCP that `ticket-tracker` finds. A new PRD gets drafted for a Confluence page
 - The team's PRD template, when there is one
 - Related tickets and earlier decisions, through the `ticket-tracker` skill
 - When the feature changes an existing product, the code close to it, read only, for current behaviour and constraints like the data model
@@ -32,6 +32,6 @@ Ask the open questions with the agent's question tool (`AskUserQuestion` in Clau
 
 - **Drafting a PRD** from research or a shaping doc: follow the team's template, mark assumptions as assumptions, and leave the decisions to the product owner
 - **The result**: the gaps found, the decisions made, and the open questions with owners, short enough to read in a minute
-- **Recording**: offer to write the decisions where the PRD lives, as a comment or an edit for the product owner to review, or as ticket comments. Only on a yes
+- **Recording**: offer to write the decisions into the Confluence PRD, as a comment or an edit for the product owner to review, or as ticket comments. Only on a yes
 
 Then offer the next step: `design-review` once design starts, or `create-ticket` for work that's ready to build
