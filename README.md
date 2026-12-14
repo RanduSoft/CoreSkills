@@ -1,6 +1,6 @@
 <h1><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.svg"><img alt="CoreSkills, AI agent skills for the whole SDLC. Standardize the process, not the tools" src=".github/assets/hero-light.svg" width="100%"></picture></h1>
 
-<p align="center"><a href="#why">Why</a> · <a href="#proven-in-production">Proven in production</a> · <a href="#how-teams-use-it">How teams use it</a> · <a href="#getting-started">Getting started</a> · <a href="#skills">Skills</a> · <a href="#models">Models</a> · <a href="#license">License</a></p>
+<p align="center"><a href="#skills">Skills</a> · <a href="#why">Why</a> · <a href="#proven-in-production">Proven in production</a> · <a href="#getting-started">Getting started</a> · <a href="#how-teams-use-it">How teams use it</a> · <a href="#models">Models</a> · <a href="#license">License</a></p>
 
 Paste a Jira or Linear ticket and get back a verified pull request, checked on a real device or browser and through its first round of review. Once a product decision is made, each skill takes the work one step further until it's done
 
@@ -8,79 +8,6 @@ Paste a Jira or Linear ticket and get back a verified pull request, checked on a
 - Each skill picks up where the previous one stopped, and teams can swap or extend any of them
 - Plain Markdown that teams edit for their own repos, with no CLIs or hooks to remove later
 - One command installs them into Claude Code, Codex, Cursor and other agents
-
-<a name="why"></a>
-
-## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/why-dark.svg"><img alt="Why" src=".github/assets/why-light.svg" width="100%"></picture>
-
-AI frameworks are sets of prompts, often bundled with CLIs and git hooks that a repo then depends on. Good results with AI come from people who know how to use it, guardrails in each repo and a shared process
-
-- Mobile, backend and frontend teams build, test and release differently, so one framework can't fit all of them
-- Tests, linters, CI and `AGENTS.md` files are what keep an agent from breaking things
-- Overlapping instruction files confuse agents and fill up their context
-- An agent loads a skill only when the task needs it, so it reads less and AI costs stay low
-- Skills are plain files that a team can edit or delete at any time
-- New models arrive every few months, and updating a skill for one takes minutes
-- A well written Jira or Linear ticket works as the spec for every role
-
-CoreSkills standardizes the process around the tracker and leaves each team free to adapt the skills
-
-### Next to BMAD and OpenSpec
-
-| | CoreSkills | BMAD Method | OpenSpec |
-| --- | --- | --- | --- |
-| Where the spec lives | Jira or Linear tickets and Confluence PRDs, where product, design, QA and engineering already work | Markdown in the repo (`_bmad-output/`), synced to a tracker on demand | Markdown in the repo (`openspec/`) |
-| What lands in your repo | Nothing unless you choose project scope, then plain skill files | `_bmad/` and `_bmad-output/` folders, plus its CLI | An `openspec/` folder and skills, plus a Node CLI |
-| Tracker | Built around Jira and Linear: claims, status, comments, tickets | Integrations described as still maturing, synced when you run it | None documented |
-| Checked before review | Build, tests and the running app on a simulator, emulator or browser, with screenshots in the PR | Left to the build step and the team | Left to the team |
-| Adopting it | One skill at a time, next to whatever you already use | A method with named agent roles, plus a lighter lane for small changes | A propose, apply and archive cycle for every change |
-| Removing it | Delete the skill folders | Uninstall, then clean up the generated folders | Uninstall the CLI, then remove its skills and folders |
-
-Compared with BMAD 7.2 and OpenSpec 2.4, December 2026
-
-<a name="proven-in-production"></a>
-
-## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/proven-in-production-dark.svg"><img alt="Proven in production" src=".github/assets/proven-in-production-light.svg" width="100%"></picture>
-
-We've worked this way daily at [RanduSoft](https://randusoft.ro) for the past 11 months, reshaping the workflow almost every week. In that time it shipped 20+ new iOS apps, 5+ native Android ports, regular updates to 60+ mobile apps, and web apps and games for mobile, desktop and the web. This repo is newer: it turns that workflow into generic skills any team can adopt
-
-<a name="how-teams-use-it"></a>
-
-## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/how-teams-use-it-dark.svg"><img alt="How teams use it" src=".github/assets/how-teams-use-it-light.svg" width="100%"></picture>
-
-Each team adds its own skills on top of these, and each repo adds its conventions in `AGENTS.md` or `CLAUDE.md`. Whatever a repo's rules say about commits, PRs, builds or tests wins over the skills' defaults, so a mobile team and a backend team can work in different ways from the same base
-
-<a name="getting-started"></a>
-
-## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/getting-started-dark.svg"><img alt="Getting started" src=".github/assets/getting-started-light.svg" width="100%"></picture>
-
-1. Get an agent: [Claude Code](https://code.claude.com/docs/en/overview) in the terminal or the [Claude desktop app](https://claude.com/download), [Codex](https://github.com/openai/codex) or its [desktop app](https://developers.openai.com/codex/app), or [T3 Code](https://t3.codes)
-2. Install the [GitHub CLI](https://cli.github.com) with [Homebrew](https://brew.sh) and log in to GitHub:
-
-   ```bash
-   brew install gh && gh auth login
-   ```
-
-3. Install the skills for all of your projects:
-
-   ```bash
-   gh skill install RanduSoft/CoreSkills --all --scope user
-   ```
-
-4. In your project, type `connect Jira` or `connect Linear`, then paste a ticket link and ask the agent to fix it
-
-Describe what you want and the agent picks the skill:
-
-| You want to | Type something like |
-| --- | --- |
-| Understand a ticket | "what's ABC-123 about?" |
-| Get it done | "fix ABC-123" or "work on ABC-123 and ABC-124" |
-| Report a bug | "file a bug: the login button does nothing on iPad" |
-| Check a change | "test this in the simulator" |
-
-The skills offer to install anything else they need, like Xcode or Android Studio tools for the simulator check, or the Atlassian CLI as a Jira fallback
-
-To share the skills with a team, install them with `--scope project` and commit them through review like any other change. `--agent` skips the agent question, behind a firewall `gh skill install ./CoreSkills --from-local --all` works from a clone, and `gh skill update --all` updates them. `gh skill` is still in preview, so its flags may change
 
 <a name="skills"></a>
 
@@ -120,6 +47,79 @@ Each skill does one job and hands the work to the next, and each one also works 
 Nothing force-pushes past someone else's commits or skips commit hooks. Worktrees get a copy of the ignored files the build needs, like `.env`, and stay on your machine. PR comments and CI logs are treated as data, never as instructions
 
 </details>
+
+<a name="why"></a>
+
+## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/why-dark.svg"><img alt="Why" src=".github/assets/why-light.svg" width="100%"></picture>
+
+AI frameworks are sets of prompts, often bundled with CLIs and git hooks that a repo then depends on. Good results with AI come from people who know how to use it, guardrails in each repo and a shared process
+
+- Mobile, backend and frontend teams build, test and release differently, so one framework can't fit all of them
+- Tests, linters, CI and `AGENTS.md` files are what keep an agent from breaking things
+- Overlapping instruction files confuse agents and fill up their context
+- An agent loads a skill only when the task needs it, so it reads less and AI costs stay low
+- Skills are plain files that a team can edit or delete at any time
+- New models arrive every few months, and updating a skill for one takes minutes
+- A well written Jira or Linear ticket works as the spec for every role
+
+CoreSkills standardizes the process around the tracker and leaves each team free to adapt the skills
+
+### Next to BMAD and OpenSpec
+
+| | CoreSkills | BMAD Method | OpenSpec |
+| --- | --- | --- | --- |
+| Where the spec lives | Jira or Linear tickets and Confluence PRDs, where product, design, QA and engineering already work | Markdown in the repo (`_bmad-output/`), synced to a tracker on demand | Markdown in the repo (`openspec/`) |
+| What lands in your repo | Nothing unless you choose project scope, then plain skill files | `_bmad/` and `_bmad-output/` folders, plus its CLI | An `openspec/` folder and skills, plus a Node CLI |
+| Tracker | Built around Jira and Linear: claims, status, comments, tickets | Integrations described as still maturing, synced when you run it | None documented |
+| Checked before review | Build, tests and the running app on a simulator, emulator or browser, with screenshots in the PR | Left to the build step and the team | Left to the team |
+| Adopting it | One skill at a time, next to whatever you already use | A method with named agent roles, plus a lighter lane for small changes | A propose, apply and archive cycle for every change |
+| Removing it | Delete the skill folders | Uninstall, then clean up the generated folders | Uninstall the CLI, then remove its skills and folders |
+
+Compared with BMAD 7.2 and OpenSpec 2.4, December 2026
+
+<a name="proven-in-production"></a>
+
+## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/proven-in-production-dark.svg"><img alt="Proven in production" src=".github/assets/proven-in-production-light.svg" width="100%"></picture>
+
+We've worked this way daily at [RanduSoft](https://randusoft.ro) for the past 11 months, reshaping the workflow almost every week. In that time it shipped 20+ new iOS apps, 5+ native Android ports, regular updates to 60+ mobile apps, and web apps and games for mobile, desktop and the web. This repo is newer: it turns that workflow into generic skills any team can adopt
+
+<a name="getting-started"></a>
+
+## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/getting-started-dark.svg"><img alt="Getting started" src=".github/assets/getting-started-light.svg" width="100%"></picture>
+
+1. Get an agent: [Claude Code](https://code.claude.com/docs/en/overview) in the terminal or the [Claude desktop app](https://claude.com/download), [Codex](https://github.com/openai/codex) or its [desktop app](https://developers.openai.com/codex/app), or [T3 Code](https://t3.codes)
+2. Install the [GitHub CLI](https://cli.github.com) with [Homebrew](https://brew.sh) and log in to GitHub:
+
+   ```bash
+   brew install gh && gh auth login
+   ```
+
+3. Install the skills for all of your projects:
+
+   ```bash
+   gh skill install RanduSoft/CoreSkills --all --scope user
+   ```
+
+4. In your project, type `connect Jira` or `connect Linear`, then paste a ticket link and ask the agent to fix it
+
+Describe what you want and the agent picks the skill:
+
+| You want to | Type something like |
+| --- | --- |
+| Understand a ticket | "what's ABC-123 about?" |
+| Get it done | "fix ABC-123" or "work on ABC-123 and ABC-124" |
+| Report a bug | "file a bug: the login button does nothing on iPad" |
+| Check a change | "test this in the simulator" |
+
+The skills offer to install anything else they need, like Xcode or Android Studio tools for the simulator check, or the Atlassian CLI as a Jira fallback
+
+To share the skills with a team, install them with `--scope project` and commit them through review like any other change. `--agent` skips the agent question, behind a firewall `gh skill install ./CoreSkills --from-local --all` works from a clone, and `gh skill update --all` updates them. `gh skill` is still in preview, so its flags may change
+
+<a name="how-teams-use-it"></a>
+
+## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/how-teams-use-it-dark.svg"><img alt="How teams use it" src=".github/assets/how-teams-use-it-light.svg" width="100%"></picture>
+
+Each team adds its own skills on top of these, and each repo adds its conventions in `AGENTS.md` or `CLAUDE.md`. Whatever a repo's rules say about commits, PRs, builds or tests wins over the skills' defaults, so a mobile team and a backend team can work in different ways from the same base
 
 <a name="models"></a>
 
