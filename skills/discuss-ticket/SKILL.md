@@ -31,3 +31,7 @@ Short enough to read in a minute:
 Skip any section with nothing real in it
 
 ## 4. Discuss
+
+Answer questions, push back where the ticket is wrong or underspecified, and refine the approach with the user. When the discussion settles something the ticket doesn't say, offer to post it as a ticket comment so the decision doesn't get lost in chat. Post only on a yes
+
+When the discussion turns up work that belongs in a separate ticket, offer it to `create-ticket`. When the user wants to start, continue with `implement-ticket`, passing the agreed approach and decisions so it skips its own planning
