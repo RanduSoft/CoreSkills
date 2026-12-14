@@ -34,6 +34,6 @@ Ask the open questions with the agent's question tool (`AskUserQuestion` in Clau
 
 - **Drafting a PRD** from research or a shaping doc: follow the team's template, mark assumptions as assumptions, and leave the decisions to the product owner
 - **The result**: the gaps found, the decisions made, and the open questions with owners, short enough to read in a minute
-- **Recording**: offer to write the decisions into the Confluence PRD, as a comment or an edit for the product owner to review, or as ticket comments. Only on a yes
+- **Recording**: offer to post the decisions as a comment on the Confluence PRD page, or as ticket comments. Only on a yes. Edit the page body only when the person running this is the page's product owner, showing the exact change first, since rewriting a page through the MCP can drop macros and inline comments
 
-Then offer the next step: `design-review` once design starts, or `create-ticket` for work that's ready to build
+Then offer the next step: `design-handoff` once design starts, or `create-ticket` for work that's ready to build

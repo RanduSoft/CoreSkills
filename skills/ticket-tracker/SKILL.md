@@ -1,6 +1,6 @@
 ---
 name: ticket-tracker
-description: Work out whether a ticket lives in Jira or Linear, find the MCP connection for it (direct, Claude connector or an enterprise gateway like Runlayer) and guide setup when none exists. Used by discuss-ticket, implement-ticket, open-pr, watch-pr and create-ticket before they touch a tracker. Use directly when the user asks to connect, set up or check Jira or Linear access
+description: Work out whether a ticket lives in Jira or Linear, find the MCP connection for it (direct, Claude connector or an enterprise gateway like Runlayer) and guide setup when none exists. Used by every skill that touches a ticket or a PRD before it does. Use directly when the user asks to connect, set up or check Jira or Linear access
 ---
 
 # Ticket tracker
@@ -26,7 +26,7 @@ Look at your available tools by what they do, not by server name. Claude connect
 - **Jira**: `getJiraIssue`, `searchJiraIssuesUsingJql` (Atlassian), `jira_get_issue` (self hosted servers), `JIRA_*` (Composio), or anything containing `jira` or `atlassian`
 - **Hidden behind a gateway**: when you see meta tools instead, search them for `jira` and `linear` before deciding nothing is connected. That means `discover` with `executeRead` and `executeWrite` (Atlassian), `search_tools` with `execute_tool` (Runlayer), `COMPOSIO_*` (Composio) or `portal_list_servers` (Cloudflare)
 
-Nothing found but a config mentions the tracker (`.mcp.json`, `~/.claude.json`, `~/.cursor/mcp.json`, `~/.codex/config.toml`, `.vscode/mcp.json`), with a `linear`, `atlassian` or `runlayer` entry, or a URL containing `/api/v1/proxy/`: it's set up but not signed in or not loaded. Tell the user to authenticate (`/mcp` in Claude Code) or restart the session, don't send them through setup again
+Nothing found but a config mentions the tracker (`.mcp.json`, `~/.claude.json`, `~/.cursor/mcp.json`, `~/.codex/config.toml`, `.vscode/mcp.json`, searched for server names only, since these files can hold tokens), with a `linear`, `atlassian` or `runlayer` entry, or a URL containing `/api/v1/proxy/`: it's set up but not signed in or not loaded. Tell the user to authenticate (`/mcp` in Claude Code) or restart the session, don't send them through setup again
 
 ## 3. Nothing connected
 

@@ -32,7 +32,7 @@ Paste the frame link: the server reads the file and node from it. A link's `node
 3. **States**: check component variants, instance properties, overrides, nested components and overlays before calling a state missing, since many live in the components rather than in their own frame
 4. **Design system**: check that instances come from the library and that colors, spacing and type are bound to variables, with their modes (light, dark). Code Connect shows the mapping to code for the target platform. A missing mapping doesn't prove a component is off system
 5. **Prototype**: read triggers, destinations, dismissal and back behaviour where the file has them. Treat Figma Make files as explorations until the designer confirms what made it into the handoff
-6. **Accessibility**: draft the intended labels, focus order and announcements. Checking them in the running app is `verify`'s job
+6. **Accessibility**: draft the intended labels, focus order and announcements. Checking them in the running app is `verify-change`'s job
 
 ## Version history
 
@@ -40,7 +40,7 @@ The review compares PRD versions against the baseline the last review recorded, 
 
 ## Writing
 
-The remote server can edit files through `use_figma`, which runs the Figma Plugin API, and resolve comment threads. It has no tool for posting comments. Place handoff notes on the frames through `use_figma` only after the designer approves them, and never change the design itself
+The remote server can edit files through `use_figma`, which runs the Figma Plugin API, and can resolve comment threads. It has no tool for posting comments. Place handoff notes on the frames through `use_figma` only for the file's designer and after they approve them. Never change the design itself and never resolve anyone's comment threads
 
 ## Sketch
 

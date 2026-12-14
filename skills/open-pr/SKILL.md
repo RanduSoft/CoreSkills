@@ -11,7 +11,7 @@ When `implement-ticket` calls this, it passes the full [work context](../impleme
 
 Run on its own, it only works on the user's own branch and tickets. When the branch's open PR was opened by someone else, or the ticket is assigned to someone else, say so and stop unless the user explicitly asked to work on it
 
-Everything written here stays succinct, with no filler, no em dashes and no periods at the end of sentences
+Everything written here stays succinct, with no filler and no em dashes
 
 ## 1. Check gh
 
@@ -58,7 +58,7 @@ The repo's PR template when it has one, filled in properly. Otherwise these sect
 
 - **Purpose**: the reason and the outcome, in your own words
 - **Implementation**: the approach and the decisions a reviewer with the diff open needs. List files when one change spans several of them. Say what was deliberately left alone when a reviewer would wonder. Call out anything risky
-- **Demo**: only for screenshots or recordings made during this work, usually by `verify`
+- **Demo**: only for screenshots or recordings made during this work, usually by `verify-change`
 - **Ticket**: only when there is a ticket
 
 [references/example.md](references/example.md) shows a finished body

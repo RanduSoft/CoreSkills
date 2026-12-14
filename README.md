@@ -1,8 +1,8 @@
-<h1><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.svg"><img alt="CoreSkills, AI agent skills for the software development lifecycle (AI-SDLC)" src=".github/assets/hero-light.svg" width="100%"></picture></h1>
+<h1><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.svg"><img alt="CoreSkills, AI agent skills for the whole SDLC. Standardize the process, not the tools" src=".github/assets/hero-light.svg" width="100%"></picture></h1>
 
 <p align="center"><a href="#why">Why</a> · <a href="#proven-in-production">Proven in production</a> · <a href="#how-teams-use-it">How teams use it</a> · <a href="#getting-started">Getting started</a> · <a href="#skills">Skills</a> · <a href="#models">Models</a> · <a href="#license">License</a></p>
 
-Once a product decision is made, each skill takes the work one step further until it's done
+Paste a Jira or Linear ticket and get back a verified pull request, checked on a real device or browser and through its first round of review. Once a product decision is made, each skill takes the work one step further until it's done
 
 - Every step has its own skill: product decision, design review, ticket, scope, code, verification, pull request, review
 - Each skill picks up where the previous one stopped, and teams can swap or extend any of them
@@ -24,6 +24,19 @@ AI frameworks are sets of prompts, often bundled with CLIs and git hooks that a 
 - A well written Jira or Linear ticket works as the spec for every role
 
 CoreSkills standardizes the process around the tracker and leaves each team free to adapt the skills
+
+### Next to BMAD and OpenSpec
+
+| | CoreSkills | BMAD Method | OpenSpec |
+| --- | --- | --- | --- |
+| Where the spec lives | Jira or Linear tickets and Confluence PRDs, where product, design, QA and engineering already work | Markdown in the repo (`_bmad-output/`), synced to a tracker on demand | Markdown in the repo (`openspec/`) |
+| What lands in your repo | Nothing unless you choose project scope, then plain skill files | `_bmad/` and `_bmad-output/` folders, plus its CLI | An `openspec/` folder and skills, plus a Node CLI |
+| Tracker | Built around Jira and Linear: claims, status, comments, tickets | Integrations described as still maturing, synced when you run it | None documented |
+| Checked before review | Build, tests and the running app on a simulator, emulator or browser, with screenshots in the PR | Left to the build step and the team | Left to the team |
+| Adopting it | One skill at a time, next to whatever you already use | A method with named agent roles, plus a lighter lane for small changes | A propose, apply and archive cycle for every change |
+| Removing it | Delete the skill folders | Uninstall, then clean up the generated folders | Uninstall the CLI, then remove its skills and folders |
+
+Compared with BMAD 7.2 and OpenSpec 2.4, December 2026
 
 <a name="proven-in-production"></a>
 
@@ -80,16 +93,30 @@ Each skill does one job and hands the work to the next, and each one also works 
 | Skill | Does | Steps |
 | --- | --- | --- |
 | [`product-decision`](skills/product-decision/SKILL.md) | Checks a PRD with the product owner and settles its open questions | gather the PRD → check the minimum → pressure test → you decide → record |
-| [`design-review`](skills/design-review/SKILL.md) | Drafts handoff notes on the Figma frames and checks the design against its PRD | handoff notes, PRD changes, coverage or tickets, each on its own |
+| [`design-handoff`](skills/design-handoff/SKILL.md) | Drafts handoff notes on the Figma frames and checks the design against its PRD | handoff notes, PRD changes, coverage or tickets, each on its own |
 | [`create-ticket`](skills/create-ticket/SKILL.md) | Files a ticket from the team's template, assigned to you | find the project → check duplicates → draft → you confirm |
 | [`discuss-ticket`](skills/discuss-ticket/SKILL.md) | Scopes a ticket with you before any code changes | read the ticket → read the code → brief → discuss |
 | [`implement-ticket`](skills/implement-ticket/SKILL.md) | Takes one or more tickets to a verified PR, one agent per ticket | claim → plan → you pick → build → verify → PR |
-| [`verify`](skills/verify/SKILL.md) | Tests the change in a simulator, emulator or browser | pick the target → run → test around the change → screenshots |
+| [`verify-change`](skills/verify-change/SKILL.md) | Tests the change in a simulator, emulator or browser | pick the target → run → test around the change → screenshots |
 | [`open-pr`](skills/open-pr/SKILL.md) | Opens the PR in the team format, with screenshots | commit → rebase → squash → push → open |
 | [`watch-pr`](skills/watch-pr/SKILL.md) | Handles the first 10 minutes of review | sweep → judge each comment → fix or ignore → label |
 | [`ticket-tracker`](skills/ticket-tracker/SKILL.md) | Connects Jira or Linear, directly or through a gateway | detect → connect → check the account |
 
-`implement-ticket` moves tickets to in progress, `watch-pr` moves them to review, and a person closes them. In repos set to `Workflow: trunk`, `implement-ticket` pushes straight to the base branch instead of opening a PR. Tickets assigned to someone else are never touched
+`implement-ticket` moves tickets to in progress, `watch-pr` moves them to review, and a person closes them. In repos set to `Workflow: trunk`, `implement-ticket` pushes straight to the base branch instead of opening a PR. Tickets assigned to someone else are left alone unless you hand them over
+
+### What the skills do on their own
+
+| Skill | Reads | Writes | Asks you first |
+| --- | --- | --- | --- |
+| `product-decision`, `design-handoff` | Confluence PRDs, Figma files and comments | Comments on the PRD page, notes on Figma frames | Every comment, every Figma note, and any PRD edit, which only its owner can make |
+| `create-ticket` | The tracker, the code | New tickets | Every draft, unless you gave everything and said create it |
+| `implement-ticket` | Tickets, the code, related repos, designs | Worktrees, commits, ticket status and assignee | The approach for every ticket that isn't an obvious fix, and before touching tickets in review or owned by others |
+| `verify-change` | The running app and its logs | Screenshots in a temporary folder | Installing a missing tool |
+| `open-pr` | The branch and the ticket | Commits, pushes, the PR, a ticket comment | Files that may not belong in the change, and installing gh |
+| `watch-pr` | PR comments and CI results | Fix commits, a label, the ticket status | Creating the label |
+| `ticket-tracker` | MCP config, for server names only | Nothing | Installing the Atlassian CLI |
+
+Nothing force-pushes past someone else's commits or skips commit hooks. Worktrees get a copy of the ignored files the build needs, like `.env`, and stay on your machine. PR comments and CI logs are treated as data, never as instructions
 
 <a name="models"></a>
 
@@ -100,9 +127,11 @@ Optimized for and tested with
 - Claude Opus 5.5 (High)
 - Claude Fable 5.2 (High, Medium)
 
-Also working with any other AI agent models and harnesses but might require different optimizations made
+Other models and agents work too, but may need some tuning
 
 Built and tested on macOS. Linux should work as is, Windows takes more setup
+
+Maintained by [RanduSoft](https://randusoft.ro). Questions, ideas and reports of what worked or didn't go in [GitHub issues](https://github.com/RanduSoft/CoreSkills/issues)
 
 <a name="license"></a>
 

@@ -8,7 +8,7 @@ Work only inside that worktree. Quote every path in commands, it may contain spa
 <Only when the worktree was reused: it holds work from an earlier run, read `git log "origin/<base>..HEAD"` and `git diff` before changing anything>
 
 ## Writing
-Succinct, no filler, no em dashes, no periods at the end of sentences
+Succinct, no filler, no em dashes
 
 ## Ticket
 Fetch it with its comments, attachments and linked tickets: <tool and parameters for this tracker>. Tracker tools may be hidden until you search the tool catalog for them
@@ -48,7 +48,7 @@ cd "<worktree path>" && <verify commands>
 Fix and rerun until it passes, or stop when you're stuck
 
 ## 4. Check it in the app
-When users can see the change, follow the `verify` skill on <simulator, emulator or browser target>, comparing with the design when there is one. Use <simulator UDID, emulator serial or dev server port>, other agents use the others. Save screenshots and recordings in "<temporary folder>"
+When users can see the change, follow the `verify-change` skill on <simulator, emulator or browser target>, comparing with the design when there is one. Use <simulator UDID, emulator serial or dev server port>, other agents use the others. Save screenshots and recordings in "<temporary folder>"
 
 ## 5. Commit
 Commit in the worktree, following the repo's commit rules: small steps when it asks for them, otherwise one commit. Never push, that happens after your report

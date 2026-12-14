@@ -16,5 +16,5 @@ The one list of facts that travels with a ticket from skill to skill. Every call
 | Verify commands | `implement-ticket` from the repo |
 | App check target, the device, emulator or port to use | `implement-ticket` |
 | Start and end status | `implement-ticket` from the team's workflow |
-| Demo asset paths | `verify` |
+| Demo asset paths | `verify-change` |
 | PR number, and whether `open-pr` created the PR or updated an existing one | `open-pr` |

@@ -1,6 +1,6 @@
 ---
 name: create-ticket
-description: Write and file a Jira or Linear ticket sized to the work, from a few lines for a small fix to a full feature ticket from a PRD and design, assigned to the signed in user with its metadata filled from the project context. Works from a conversation, a bug report, an error, a code finding, a PRD, a design or a rough idea. Use when the user asks to create, file, log, open or raise a ticket, issue, bug, task or story, or to turn something into a ticket
+description: Write and file a Jira or Linear ticket sized to the work, from a few lines for a small fix to a full feature ticket from a PRD and design, assigned to the signed in user with its metadata filled from the project context. Works from a conversation, a bug report, an error, a code finding, a PRD, a design or a rough idea. Use when the user asks to create, file, log, open or raise a ticket, issue, bug, task or story, or to turn something into a ticket. Files in Jira or Linear, so GitHub issues go through gh instead
 ---
 
 # Create ticket
@@ -19,7 +19,7 @@ Include a detail when leaving it out could change what someone builds, how they 
 
 - **Small**: a bug fix, a copy change, a dependency bump, a chore. A clear title and a few lines: what's wrong or what to change, where it is (`file:line`), and how to tell it's done. "The crash no longer happens" is a fine acceptance criterion. No template sections
 - **Regular**: a bug whose root cause needs explaining, or a task with several changes: [references/bug.md](references/bug.md) or [references/task.md](references/task.md)
-- **Feature from a PRD or design**: [references/feature.md](references/feature.md), filled from the PRD and the design, usually handed over by `design-review`. Add the PRD section link, non functional requirements (accessibility, deep links, sensitive data) and analytics events only when the PRD has them for this ticket
+- **Feature from a PRD or design**: [references/feature.md](references/feature.md), filled from the PRD and the design, usually handed over by `design-handoff`. Add the PRD section link, non functional requirements (accessibility, deep links, sensitive data) and analytics events only when the PRD has them for this ticket
 
 The team's own template replaces these when the project has one (a Linear template, a Jira description template or one named in `AGENTS.md`)
 
@@ -41,7 +41,7 @@ Specific and searchable, like "Login times out after 30s on slow networks", neve
 
 ## 5. Metadata
 
-**Assignee**: the signed in user (Linear `me`, Jira the account id of the current user), unless the user names someone else. Tickets drafted from `design-review` or for another team's work stay unassigned unless the user says otherwise
+**Assignee**: the signed in user (Linear `me`, Jira the account id of the current user), unless the user names someone else. Tickets drafted from `design-handoff` or for another team's work stay unassigned unless the user says otherwise
 
 Fill everything else the context supports, using only values that already exist in the tracker:
 
@@ -57,7 +57,7 @@ Look up the allowed values first (labels, projects, cycles, components, prioriti
 
 ## 6. Confirm and create
 
-Show the draft: title, team or project, type, assignee, the other fields set, and the body. Create it on the user's go. If the user already gave everything and said to create it, skip the confirmation, except for drafts from `design-review` or `product-decision`, which are always shown first. For several tickets at once, draft them all and confirm once
+Show the draft: title, team or project, type, assignee, the other fields set, and the body. Create it on the user's go. If the user already gave everything and said to create it, skip the confirmation, except for drafts from `design-handoff` or `product-decision`, which are always shown first. For several tickets at once, draft them all and confirm once
 
 The body is Markdown. When a Jira tool asks for a content format, choose Markdown
 

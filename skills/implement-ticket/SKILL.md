@@ -5,11 +5,11 @@ description: Implement or fix one or more Jira or Linear tickets end to end, eac
 
 # Implement ticket
 
-One ticket or a batch, the flow is the same. The ticket says what to build, the code says how: each ticket gets investigated, the user picks the approach, then its own agent builds it in its own worktree. Agents run in parallel, and every ticket ends verified, as a PR handed to human review or, in trunk based repos, pushed straight to the base branch
+One ticket or a batch, the flow is the same. Each ticket gets investigated in the code, the user picks the approach, then its own agent builds it in its own worktree. Agents run in parallel, and every ticket ends verified, as a PR handed to human review or, in trunk based repos, pushed straight to the base branch
 
 The repo's own rules come first. Its `AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING` and hooks override the defaults here wherever they say something, from commit style to how verification runs
 
-Everything written along the way (commits, PR text, reports) stays succinct, with no filler, no em dashes and no periods at the end of sentences
+Everything written along the way (commits, PR text, reports) stays succinct, with no filler and no em dashes
 
 ## 1. Preflight
 
@@ -21,7 +21,7 @@ Everything written along the way (commits, PR text, reports) stays succinct, wit
 | Workflow | `pr`. Use `trunk` only when `AGENTS.md` or `CLAUDE.md` says `Workflow: trunk` |
 | Base branch | the repo's default branch |
 | Verify commands | the build plus the tests, and lint only when the repo has a lint config or CI runs it |
-| App check | `verify` for anything a user can see, skipped for changes with nothing to run |
+| App check | `verify-change` for anything a user can see, skipped for changes with nothing to run |
 | Related repos | when the ticket touches an API, the backend or frontend it talks to. Look in `AGENTS.md`, the repo's API docs, docker or compose files and package manifests before asking. Make sure a local folder is that repo and not another client. A remote gets a shallow clone in a temporary folder, at the version the app targets. Read only |
 | Design | Figma, Sketch or other design links from the ticket, read through a design MCP when one is connected |
 | Start status | the team's in progress status |
@@ -30,15 +30,15 @@ Everything written along the way (commits, PR text, reports) stays succinct, wit
 - In the `pr` workflow, check gh now as `open-pr` describes, so a missing sign in doesn't block the PRs later
 - When settings had to be worked out or asked for, offer to record them in `AGENTS.md` or `CLAUDE.md`, through a PR when the repo needs one for that file
 
-## 2. Claim the tickets, first
+## 2. Check who owns each ticket
 
-Before any code work, read each ticket's assignee and status, and compare the assignee with the tracker's current user. Take the first rule that matches:
+Before any work, read each ticket's assignee and status, and compare the assignee with the tracker's current user. Take the first rule that matches:
 
 1. **Assigned to someone else**: leave it alone. Don't move it, don't reassign it, tell the user. Take it over only when the user says so explicitly
-2. **Already in review or done**: ask before moving it back
-3. **Unassigned or the user's**: assign it to the user and move it to the start status, in parallel across tickets. Missing acceptance criteria are fine, the agent works from what the ticket says
+2. **Already in review or done**: ask before working on it again
+3. **Unassigned or the user's**: it goes on. Missing acceptance criteria are fine, the agent works from what the ticket says
 
-Look up the status or transition ids once per team or project and reuse them for the whole run. If a move fails, report the error verbatim and leave that ticket out, the rest carry on
+Nothing moves in the tracker yet. Tickets get claimed once their approach is agreed in step 5
 
 ## 3. One worktree per ticket
 
@@ -68,7 +68,9 @@ A ticket already discussed with `discuss-ticket` in this session, with an approa
 - **Obvious fixes**: go ahead with the one approach, and list them for the user in one line each so nothing happens unseen
 - **Everything else**: ask the user with the agent's question tool (`AskUserQuestion` in Claude Code), otherwise in chat, and wait. One question per ticket with its approaches as the options, the recommended one first, then one question per open question. Put a two line summary of where the change goes and the root cause in the question so it stands on its own. Batch tickets into as few rounds as the tool allows
 
-Once the answers are in, offer once to post each ticket's decision as a short comment on the ticket, so it lives in the tracker and not only in chat. Post only on a yes, and only on the user's own tickets
+Once the answers are in, claim each agreed ticket before building: assign it to the user and move it to the start status, in parallel across tickets. Look up the status or transition ids once per team or project and reuse them. If a move fails, report the error verbatim and leave that ticket out, the rest carry on. Tickets the user dropped at this step stay untouched
+
+Then offer once to post each ticket's decision as a short comment on the ticket, so it lives in the tracker and not only in chat. Post only on a yes, and only on the user's own tickets
 
 ## 6. Build
 
@@ -81,7 +83,7 @@ As each agent finishes, from its worktree:
 - `git status --porcelain` and `git diff --stat "origin/<base>"` show changes only in files the ticket explains
 - The full diff is sensible, complete and scoped to the ticket
 - The verify commands passed
-- The `verify` check passed, or the report says why it was skipped
+- The `verify-change` check passed, or the report says why it was skipped
 
 Report each failure with its reason, never drop one silently. On a failed verification, show the output and ask how to proceed. When an agent stopped because the agreed approach can't work, show its reason and ask again with the question tool. Only passing tickets go on
 
