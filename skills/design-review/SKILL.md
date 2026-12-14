@@ -9,7 +9,7 @@ The PRD is the source of truth and the design follows it. Design decisions stay 
 
 ## 1. Gather the inputs
 
-- **The PRD**: a Confluence page, from the link the user gives or a Confluence search for the feature, through the Atlassian MCP, the same one Jira uses, connected with `ticket-tracker`'s Jira setup when missing. Read its page history for changes
+- **The PRD**: a Confluence page, from the link the user gives or a Confluence search for the feature, through the Atlassian MCP, the same one Jira uses. When the team tracks work in Linear, ask where its PRDs live instead. Read its page history for changes
 - **The discussion**: the Figma file's comments, where decisions often hide
 - **The design**: the Figma file or the frame and flow links in scope, read through the official Figma MCP, connected directly or through a gateway like Runlayer. Read only the frames in scope, and see [references/figma.md](references/figma.md) for the tools and setup
 - **The design system**: its components and tokens, through the Figma MCP's library tools and Code Connect, plus the design system's own MCP when one is connected. Search the tool catalog for the design system's name to find it. The review still runs without it
