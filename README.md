@@ -102,6 +102,8 @@ Optimized for and tested with
 
 Also working with any other AI agent models and harnesses but might require different optimizations made
 
+Built and tested on macOS. Linux should work as is, Windows takes more setup
+
 <a name="license"></a>
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/license-dark.svg"><img alt="License" src=".github/assets/license-light.svg" width="100%"></picture>
