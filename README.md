@@ -4,7 +4,7 @@
 
 Once a product decision is made, each skill takes the work one step further until it's done
 
-- Every step has its own skill: ticket, scope, code, in-app check, pull request, review
+- Every step has its own skill: product decision, design review, ticket, scope, code, verification, pull request, review
 - Each skill picks up where the previous one stopped, and teams can swap or extend any of them
 - Plain Markdown that teams edit for their own repos, with no CLIs or hooks to remove later
 - One command installs them into Claude Code, Codex, Cursor and other agents
@@ -73,12 +73,14 @@ To share the skills with a team, install them with `--scope project` and commit 
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/skills-dark.svg"><img alt="Skills" src=".github/assets/skills-light.svg" width="100%"></picture>
 
-Each skill does one job and hands the work to the next, and each one also works on its own. Dashed lines lead from skills that are still planned
+Each skill does one job and hands the work to the next, and each one also works on its own
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/workflow-dark.svg"><img alt="How the skills connect, from a product decision to human review" src=".github/assets/workflow-light.svg" width="100%"></picture></p>
 
 | Skill | Does | Steps |
 | --- | --- | --- |
+| [`product-decision`](skills/product-decision/SKILL.md) | Checks a PRD with the product owner and settles its open questions | gather the PRD → check the minimum → pressure test → you decide → record |
+| [`design-review`](skills/design-review/SKILL.md) | Checks a Figma design against its PRD and drafts the handoff | read PRD and Figma → flag gaps → draft specs → tickets |
 | [`create-ticket`](skills/create-ticket/SKILL.md) | Files a ticket from the team's template, assigned to you | find the project → check duplicates → draft → you confirm |
 | [`discuss-ticket`](skills/discuss-ticket/SKILL.md) | Scopes a ticket with you before any code changes | read the ticket → read the code → brief → discuss |
 | [`implement-ticket`](skills/implement-ticket/SKILL.md) | Takes one or more tickets to a verified PR, one agent per ticket | claim → plan → you pick → build → verify → PR |
@@ -86,8 +88,6 @@ Each skill does one job and hands the work to the next, and each one also works 
 | [`open-pr`](skills/open-pr/SKILL.md) | Opens the PR in the team format, with screenshots | commit → rebase → squash → push → open |
 | [`watch-pr`](skills/watch-pr/SKILL.md) | Handles the first 10 minutes of review | sweep → judge each comment → fix or ignore → label |
 | [`ticket-tracker`](skills/ticket-tracker/SKILL.md) | Connects Jira or Linear, directly or through a gateway | detect → connect → check the account |
-| `product-decision` | Planned: a Q&A that settles a product question and records it | |
-| `design-review` | Planned: turns Figma or Sketch designs into tickets and checks builds against them | |
 
 `implement-ticket` moves tickets to in progress, `watch-pr` moves them to review, and a person closes them. In repos set to `Workflow: trunk`, `implement-ticket` pushes straight to the base branch instead of opening a PR. Tickets assigned to someone else are never touched
 

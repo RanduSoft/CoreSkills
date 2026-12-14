@@ -1,6 +1,6 @@
 ---
 name: create-ticket
-description: Write and file a Jira or Linear ticket from the team's bug or task template, assigned to the signed in user with its metadata filled from the project context. Works from a conversation, a bug report, an error, a code finding or a rough idea. Use when the user asks to create, file, log, open or raise a ticket, issue, bug, task or story, or to turn something into a ticket
+description: Write and file a Jira or Linear ticket sized to the work, from a few lines for a small fix to a full feature ticket from a PRD and design, assigned to the signed in user with its metadata filled from the project context. Works from a conversation, a bug report, an error, a code finding, a PRD, a design or a rough idea. Use when the user asks to create, file, log, open or raise a ticket, issue, bug, task or story, or to turn something into a ticket
 ---
 
 # Create ticket
@@ -13,19 +13,24 @@ Resolve the tracker with the `ticket-tracker` skill. Take the Linear team or Jir
 
 Search open tickets for the key terms. On a likely match, show it and ask whether to update it, link to it or still create a new one
 
-## 3. Pick the template
+## 3. Size it to the work
 
-The team's own template comes first, when the project has one (a Linear template, a Jira description template or one named in `AGENTS.md`). Otherwise:
+Write what the person picking the ticket up needs, and nothing they'd skip. A section earns its place when someone would otherwise have to ask about it. When unsure between two sizes, pick the smaller one
 
-- **Bug**, something broken: [references/bug.md](references/bug.md)
-- **Task**, anything else (task, story, feature, chore, improvement): [references/task.md](references/task.md)
+- **Small**: a bug fix, a copy change, a dependency bump, a chore. A clear title and a few lines: what's wrong or what to change, where it is (`file:line`), and how to tell it's done. "The crash no longer happens" is a fine acceptance criterion. No template sections
+- **Regular**: a bug whose root cause needs explaining, or a task with several changes: [references/bug.md](references/bug.md) or [references/task.md](references/task.md)
+- **Feature from a PRD or design**: [references/feature.md](references/feature.md), filled from the PRD and the design, usually handed over by `design-review`. Add the PRD section link, non functional requirements (accessibility, deep links, sensitive data) and analytics events only when the PRD has them for this ticket
 
-Use the template's sections exactly, in order, and replace every placeholder:
+The team's own template replaces these when the project has one (a Linear template, a Jira description template or one named in `AGENTS.md`)
+
+**Design**: a ticket that changes what users see in a new way should link its design. When it has none and the user gave none, ask once for the Figma or Sketch link, or whether there is a design at all. Bug fixes that restore intended behaviour, backend work, infrastructure and chores never need one
+
+When filling a template:
 
 - Ground it in the code: `file:line` refs on the default branch, short snippets only when they make the point
 - Include the data the user gave or you can pull (error counts, Datadog queries, logs, dashboards). Never invent numbers or queries. Placeholder hints that don't fit the project, like a Datadog query where nobody uses Datadog, get skipped
+- Leave out a section with nothing real in it, rather than filling it with restated or invented text
 - When a section can't be filled yet, like a root cause nobody has found, say what's known and what's missing in one line instead of guessing
-- Skip "Why this matters" when the symptom makes it obvious, as the template says. Every other section stays
 - For a bug reported from testing rather than from the code, the symptom carries the steps to reproduce, expected and actual result, build and device, and the root cause says it's not known yet
 
 ## 4. Title
