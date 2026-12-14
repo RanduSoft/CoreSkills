@@ -87,3 +87,4 @@ The repo's PR template when it has one, filled in properly. Otherwise these sect
 
 ## 9. Watch it
 
+Share the PR link, then hand the PR to the `watch-pr` skill with the work context, including the PR number and whether this run created the PR or updated an existing one. It runs in the background, so other work carries on
