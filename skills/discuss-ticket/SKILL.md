@@ -30,3 +30,4 @@ Short enough to read in a minute:
 
 Skip any section with nothing real in it
 
+## 4. Discuss
