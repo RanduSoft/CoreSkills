@@ -134,8 +134,6 @@ Other models and agents work too, but may need some tuning
 
 Built and tested on macOS. Linux should work as is, Windows takes more setup
 
-Maintained by [RanduSoft](https://randusoft.ro). Questions, ideas and reports of what worked or didn't go in [GitHub issues](https://github.com/RanduSoft/CoreSkills/issues)
-
 <a name="license"></a>
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/license-dark.svg"><img alt="License" src=".github/assets/license-light.svg" width="100%"></picture>
