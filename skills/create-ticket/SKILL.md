@@ -15,7 +15,7 @@ Search open tickets for the key terms. On a likely match, show it and ask whethe
 
 ## 3. Size it to the work
 
-Write what the person picking the ticket up needs, and nothing they'd skip. A section earns its place when someone would otherwise have to ask about it. When unsure between two sizes, pick the smaller one
+Include a detail when leaving it out could change what someone builds, how they test it or a decision they need to make. Say it once, where it belongs, and link to the rest. When unsure between two sizes, pick the smaller one. [references/examples.md](references/examples.md) shows the difference
 
 - **Small**: a bug fix, a copy change, a dependency bump, a chore. A clear title and a few lines: what's wrong or what to change, where it is (`file:line`), and how to tell it's done. "The crash no longer happens" is a fine acceptance criterion. No template sections
 - **Regular**: a bug whose root cause needs explaining, or a task with several changes: [references/bug.md](references/bug.md) or [references/task.md](references/task.md)
@@ -23,11 +23,13 @@ Write what the person picking the ticket up needs, and nothing they'd skip. A se
 
 The team's own template replaces these when the project has one (a Linear template, a Jira description template or one named in `AGENTS.md`)
 
-**Design**: a ticket that changes what users see in a new way should link its design. When it has none and the user gave none, ask once for the Figma or Sketch link, or whether there is a design at all. Bug fixes that restore intended behaviour, backend work, infrastructure and chores never need one
+**Design**: link one when the ticket carries a visual or interaction decision someone has to see. When it has none and the user gave none, ask once for the Figma or Sketch link, or whether there is a design at all. Bug fixes that restore intended behaviour, exact copy changes, backend work, infrastructure and chores never need one
+
+**Splitting**: one ticket per piece of behaviour that can ship on its own. A flow across six screens can still be one ticket
 
 When filling a template:
 
-- Ground it in the code: `file:line` refs on the default branch, short snippets only when they make the point
+- Ground it in the code: `file:line` refs on the default branch when you know them and they help, short snippets only when they make the point
 - Include the data the user gave or you can pull (error counts, Datadog queries, logs, dashboards). Never invent numbers or queries. Placeholder hints that don't fit the project, like a Datadog query where nobody uses Datadog, get skipped
 - Leave out a section with nothing real in it, rather than filling it with restated or invented text
 - When a section can't be filled yet, like a root cause nobody has found, say what's known and what's missing in one line instead of guessing
@@ -39,7 +41,7 @@ Specific and searchable, like "Login times out after 30s on slow networks", neve
 
 ## 5. Metadata
 
-**Assignee**: always the signed in user (Linear `me`, Jira the account id of the current user), unless the user names someone else
+**Assignee**: the signed in user (Linear `me`, Jira the account id of the current user), unless the user names someone else. Tickets drafted from `design-review` or for another team's work stay unassigned unless the user says otherwise
 
 Fill everything else the context supports, using only values that already exist in the tracker:
 
@@ -55,7 +57,7 @@ Look up the allowed values first (labels, projects, cycles, components, prioriti
 
 ## 6. Confirm and create
 
-Show the draft: title, team or project, type, assignee, the other fields set, and the body. Create it on the user's go. If the user already gave everything and said to create it, skip the confirmation. For several tickets at once, draft them all and confirm once
+Show the draft: title, team or project, type, assignee, the other fields set, and the body. Create it on the user's go. If the user already gave everything and said to create it, skip the confirmation, except for drafts from `design-review` or `product-decision`, which are always shown first. For several tickets at once, draft them all and confirm once
 
 The body is Markdown. When a Jira tool asks for a content format, choose Markdown
 

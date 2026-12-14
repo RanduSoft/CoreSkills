@@ -16,7 +16,9 @@ The product owner owns the product and the PRD. This skill drafts, checks and as
 
 ## 2. Check the minimum
 
-Design and engineering can start once the PRD has user stories, user journeys, acceptance criteria, and edge cases and complex scenarios, plus whatever the team's template adds. List what's missing or too vague to build from
+Size the PRD to the change. A small change can be a paragraph and the decisions it needs. A new feature needs user stories, user journeys, acceptance criteria, and edge cases and complex scenarios before design and engineering start, plus whatever the team's template adds. List what's missing or too vague to build from
+
+Include a detail when leaving it out could change what someone builds, how they test it or a decision they need to make. Say it once and link the rest
 
 ## 3. Pressure test
 

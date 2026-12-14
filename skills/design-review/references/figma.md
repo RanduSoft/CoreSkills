@@ -25,13 +25,22 @@ Reading needs a Dev or Full seat. View and Collab seats get 20 calls a month, so
 
 Paste the frame link: the server reads the file and node from it. A link's `node-id=12-34` is node `12:34`
 
+## Inspecting a file
+
+1. **Scope**: start with `get_metadata` on the page or section, find the handoff section and the frames in scope, and skip explorations and abandoned alternatives unless asked
+2. **Frames**: fetch `get_design_context` and `get_screenshot` only for the frames in scope
+3. **States**: check component variants, instance properties, overrides, nested components and overlays before calling a state missing, since many live in the components rather than in their own frame
+4. **Design system**: check that instances come from the library and that colors, spacing and type are bound to variables, with their modes (light, dark). Code Connect shows the mapping to code for the target platform. A missing mapping doesn't prove a component is off system
+5. **Prototype**: read triggers, destinations, dismissal and back behaviour where the file has them. Treat Figma Make files as explorations until the designer confirms what made it into the handoff
+6. **Accessibility**: draft the intended labels, focus order and announcements. Checking them in the running app is `verify`'s job
+
 ## Version history
 
-No MCP tool reads a file's history. To compare PRD changes with design changes, the REST API's `GET https://api.figma.com/v1/files/<file key>/versions` returns them, with a personal access token in the `X-Figma-Token` header and the `file_versions:read` scope. Without a token, compare the PRD's change dates with what the frames show today, and say the history wasn't checked
+The review compares PRD versions against the baseline the last review recorded, so Figma's own history is optional. No MCP tool reads it. The REST API's `GET https://api.figma.com/v1/files/<file key>/versions` does, with a personal access token in the `X-Figma-Token` header and the `file_versions:read` scope. A file's edit date says little on its own, since an untouched frame can sit in a file edited yesterday
 
 ## Writing
 
-The remote server can edit files through `use_figma` and resolve comment threads, and it has no tool for posting comments. Write into Figma only when the designer says yes, and prefer giving the specs as Markdown for them to place
+The remote server can edit files through `use_figma`, which runs the Figma Plugin API, and resolve comment threads. It has no tool for posting comments. Place handoff notes on the frames through `use_figma` only after the designer approves them, and never change the design itself
 
 ## Sketch
 

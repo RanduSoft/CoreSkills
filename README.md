@@ -80,7 +80,7 @@ Each skill does one job and hands the work to the next, and each one also works 
 | Skill | Does | Steps |
 | --- | --- | --- |
 | [`product-decision`](skills/product-decision/SKILL.md) | Checks a PRD with the product owner and settles its open questions | gather the PRD → check the minimum → pressure test → you decide → record |
-| [`design-review`](skills/design-review/SKILL.md) | Checks a Figma design against its PRD and drafts the handoff | read PRD and Figma → flag gaps → draft specs → tickets |
+| [`design-review`](skills/design-review/SKILL.md) | Drafts handoff notes on the Figma frames and checks the design against its PRD | handoff notes, PRD changes, coverage or tickets, each on its own |
 | [`create-ticket`](skills/create-ticket/SKILL.md) | Files a ticket from the team's template, assigned to you | find the project → check duplicates → draft → you confirm |
 | [`discuss-ticket`](skills/discuss-ticket/SKILL.md) | Scopes a ticket with you before any code changes | read the ticket → read the code → brief → discuss |
 | [`implement-ticket`](skills/implement-ticket/SKILL.md) | Takes one or more tickets to a verified PR, one agent per ticket | claim → plan → you pick → build → verify → PR |
