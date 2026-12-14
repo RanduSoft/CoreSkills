@@ -29,7 +29,7 @@ CoreSkills standardizes the process around the tracker and leaves each team free
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/proven-in-production-dark.svg"><img alt="Proven in production" src=".github/assets/proven-in-production-light.svg" width="100%"></picture>
 
-We use them daily at [RanduSoft](https://randusoft.ro) and have reshaped them almost every week over the past 11 months. In that time we shipped 20+ new iOS apps, 5+ native Android ports, regular updates to 60+ mobile apps, and web apps and games for mobile, desktop and the web
+We've worked this way daily at [RanduSoft](https://randusoft.ro) for the past 11 months, reshaping the workflow almost every week. In that time it shipped 20+ new iOS apps, 5+ native Android ports, regular updates to 60+ mobile apps, and web apps and games for mobile, desktop and the web. This repo is newer: it turns that workflow into generic skills any team can adopt
 
 <a name="how-teams-use-it"></a>
 
