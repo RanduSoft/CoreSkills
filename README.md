@@ -42,7 +42,7 @@ Each team adds its own skills on top of these, and each repo adds its convention
 ## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/getting-started-dark.svg"><img alt="Getting started" src=".github/assets/getting-started-light.svg" width="100%"></picture>
 
 1. Get an agent: [Claude Code](https://code.claude.com/docs/en/overview) in the terminal or the [Claude desktop app](https://claude.com/download), [Codex](https://github.com/openai/codex) or its [desktop app](https://developers.openai.com/codex/app), or [T3 Code](https://t3.codes)
-2. Install the [GitHub CLI](https://cli.github.com) with [Homebrew](https://brew.sh) and sign in, picking your company's GitHub when it asks:
+2. Install the [GitHub CLI](https://cli.github.com) with [Homebrew](https://brew.sh) and log in to GitHub:
 
    ```bash
    brew install gh && gh auth login
