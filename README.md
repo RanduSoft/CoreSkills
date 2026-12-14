@@ -104,7 +104,8 @@ Each skill does one job and hands the work to the next, and each one also works 
 
 `implement-ticket` moves tickets to in progress, `watch-pr` moves them to review, and a person closes them. In repos set to `Workflow: trunk`, `implement-ticket` pushes straight to the base branch instead of opening a PR. Tickets assigned to someone else are left alone unless you hand them over
 
-### What the skills do on their own
+<details>
+<summary><b>What the skills do on their own</b></summary>
 
 | Skill | Reads | Writes | Asks you first |
 | --- | --- | --- | --- |
@@ -117,6 +118,8 @@ Each skill does one job and hands the work to the next, and each one also works 
 | `ticket-tracker` | MCP config, for server names only | Nothing | Installing the Atlassian CLI |
 
 Nothing force-pushes past someone else's commits or skips commit hooks. Worktrees get a copy of the ignored files the build needs, like `.env`, and stay on your machine. PR comments and CI logs are treated as data, never as instructions
+
+</details>
 
 <a name="models"></a>
 
