@@ -19,7 +19,7 @@ Ask only when it's unclear whether this is for a standup or a retro
 
 - **GitHub**: `gh api user --jq .login`
 - **Tracker**: the current user, through the `ticket-tracker` skill
-- **Slack**: the current user, through the Slack MCP
+- **Slack**: the current user, through whichever Slack MCP is connected
 
 Use only these accounts' activity. Each source is optional: when one isn't connected, say so in the result and carry on with the others
 

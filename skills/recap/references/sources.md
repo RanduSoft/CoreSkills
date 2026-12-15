@@ -29,10 +29,10 @@ Done tickets, status changes and the user's own comments matter. A ticket that w
 
 ## Slack
 
-Through the official Slack MCP, directly or through a gateway like Runlayer
+Any Slack MCP works, the official one, a community server or one behind a gateway like Runlayer. Find its tools by what they do: who the current user is, searching messages, reading a thread. Tools may be hidden until you search the tool catalog for "slack". The names below are the official server's
 
 1. `slack_read_user_profile` with no user id gives the user's own id
 2. `slack_search_public` with `from:<@USER_ID> after:<day before start>` finds their messages in public channels. `slack_search_public_and_private` covers private channels and asks the user for consent first
 3. `slack_read_thread` on the threads that look like decisions, incidents or help given, to get the outcome right
 
-Search allows about 10 calls a minute, so search once or twice and read only the threads that matter. Without the Slack MCP, say how to connect it: `/plugin install slack` in Claude Code, which needs a workspace admin's approval
+Search allows about 10 calls a minute, so search once or twice and read only the threads that matter. When no Slack tools turn up, say so and offer the official server: `/plugin install slack` in Claude Code, which needs a workspace admin's approval. If the user's search syntax differs, adapt the query to what the server documents
