@@ -36,4 +36,4 @@ Ask the open questions with the agent's question tool (`AskUserQuestion` in Clau
 - **The result**: the gaps found, the decisions made, and the open questions with owners, short enough to read in a minute
 - **Recording**: offer to post the decisions as a comment on the Confluence PRD page, or as ticket comments. Only on a yes. Edit the page body only when the person running this is the page's product owner, showing the exact change first, since rewriting a page through the MCP can drop macros and inline comments
 
-Then offer the next step: `design-handoff` once design starts, or `create-ticket` for work that's ready to build
+Then offer the next step: `design-handoff` once design starts, `discuss-implementation` when how to build it still needs deciding, or `create-ticket` for work that's ready to build

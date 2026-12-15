@@ -61,7 +61,7 @@ Agents don't see this conversation, so every agent prompt below is self containe
 
 Give each ticket a read only agent with a prompt built from [references/plan-agent.md](references/plan-agent.md), all at once in the background. A single small ticket can be planned inline. Each one investigates only what's close to the problem, in this repo, the related repos and the design, and returns where the change goes, the approaches with a recommendation, open questions, and whether the fix is obvious
 
-A ticket already discussed with `discuss-ticket` in this session, with an approach agreed, skips this step and the next
+A ticket covered by an ADR linked on it, or already discussed with `discuss-implementation` in this session, with an approach agreed, skips this step and the next for what's already decided
 
 ## 5. Agree the approach
 

@@ -4,7 +4,7 @@
 
 Paste a Jira or Linear ticket and get back a verified pull request, checked on a real device or browser and through its first round of review. Once a product decision is made, each skill takes the work one step further until it's done
 
-- Every step has its own skill: product decision, design review, ticket, scope, code, verification, pull request, review
+- Every step has its own skill: product decision, design handoff, implementation plan, ticket, code, verification, pull request, review
 - Each skill picks up where the previous one stopped, and teams can swap or extend any of them
 - Plain Markdown that teams edit for their own repos, with no CLIs or hooks to remove later
 - One command installs them into Claude Code, Codex, Cursor and other agents
@@ -21,8 +21,8 @@ Each skill does one job and hands the work to the next, and each one also works 
 | --- | --- | --- |
 | [`product-decision`](skills/product-decision/SKILL.md) | Checks a PRD with the product owner and settles its open questions | gather the PRD → check the minimum → pressure test → you decide → record |
 | [`design-handoff`](skills/design-handoff/SKILL.md) | Drafts handoff notes on the Figma frames and checks the design against its PRD | handoff notes, PRD changes, coverage or tickets, each on its own |
+| [`discuss-implementation`](skills/discuss-implementation/SKILL.md) | Settles how to build it with you and records lasting decisions as an ADR in Confluence | read the input → read the code → brief → you decide → ADR when needed |
 | [`create-ticket`](skills/create-ticket/SKILL.md) | Files a ticket from the team's template, assigned to you | find the project → check duplicates → draft → you confirm |
-| [`discuss-ticket`](skills/discuss-ticket/SKILL.md) | Scopes a ticket with you before any code changes | read the ticket → read the code → brief → discuss |
 | [`implement-ticket`](skills/implement-ticket/SKILL.md) | Takes one or more tickets to a verified PR, one agent per ticket | claim → plan → you pick → build → verify → PR |
 | [`verify-change`](skills/verify-change/SKILL.md) | Tests the change in a simulator, emulator or browser | pick the target → run → test around the change → screenshots |
 | [`open-pr`](skills/open-pr/SKILL.md) | Opens the PR in the team format, with screenshots | commit → rebase → squash → push → open |
@@ -37,6 +37,7 @@ Each skill does one job and hands the work to the next, and each one also works 
 | Skill | Reads | Writes | Asks you first |
 | --- | --- | --- | --- |
 | `product-decision`, `design-handoff` | Confluence PRDs, Figma files and comments | Comments on the PRD page, notes on Figma frames | Every comment, every Figma note, and any PRD edit, which only its owner can make |
+| `discuss-implementation` | Tickets, PRDs, the code, related repos, earlier ADRs | ADR pages in Confluence, ticket comments and links | Every ADR and comment before it's published |
 | `create-ticket` | The tracker, the code | New tickets | Every draft, unless you gave everything and said create it |
 | `implement-ticket` | Tickets, the code, related repos, designs | Worktrees, commits, ticket status and assignee | The approach for every ticket that isn't an obvious fix, and before touching tickets in review or owned by others |
 | `verify-change` | The running app and its logs | Screenshots in a temporary folder | Installing a missing tool |

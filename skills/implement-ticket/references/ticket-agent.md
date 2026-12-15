@@ -21,7 +21,7 @@ Plan:
 <where the change goes and the root cause, from the plan step>
 
 Decisions already made:
-<answers to the open questions, and decisions from discuss-ticket>
+<answers to the open questions, decisions from discuss-implementation and the ADR linked on the ticket>
 
 Build the agreed approach. If the code proves it can't work, stop and report why instead of switching to another approach
 

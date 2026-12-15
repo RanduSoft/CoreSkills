@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="430" viewBox="0 0 840 430" role="img" aria-labelledby="title desc">
 <title id="title">CoreSkills workflow</title>
-<desc id="desc">product-decision and design-handoff lead to create-ticket, then optionally discuss-ticket, then implement-ticket, which plans, asks you, builds and uses verify-change / The pull request route goes through open-pr and watch-pr to human review / Workflow: trunk pushes directly to the base branch</desc>
+<desc id="desc">product-decision and design-handoff lead to discuss-implementation, which records an ADR when needed, then create-ticket, then implement-ticket, which plans, asks you, builds and uses verify-change / The pull request route goes through open-pr and watch-pr to human review / Workflow: trunk pushes directly to the base branch</desc>
 <rect x="1" y="1" width="838" height="428" rx="18" fill="#f6f9fd" stroke="#cbd9e8" stroke-width="1.25"/>
 <rect x="24" y="24" width="276" height="52" rx="11" fill="#ffffff" stroke="#cbd9e8" stroke-width="1.2"/>
 <g transform="translate(36 40) scale(0.833333)"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9ZM10 21h4" fill="none" stroke="#516886" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g>
@@ -11,18 +11,18 @@
 <path d="M300 50H312Q321 50 321 59V73Q321 82 330 82H335" fill="none" stroke="#6347b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M341 82l-8 -5v10z" fill="#6347b5" />
 <path d="M300 114H312Q321 114 321 105V91Q321 82 330 82" fill="none" stroke="#6347b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="343" y="51" width="207" height="62" rx="12" fill="#ffffff" stroke="#cbd9e8" stroke-width="1.35"/>
-<g transform="translate(368.1 71) scale(0.916667)"><path d="M4 4.5h16q2 0 2 2V10a2 2 0 0 0 0 4v3.5q0 2-2 2H4q-2 0-2-2V14a2 2 0 0 0 0-4V6.5q0-2 2-2ZM12 9v6m-3-3h6" fill="none" stroke="#275ec3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g>
-<text x="462.5" y="87.4" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="600" letter-spacing="-0.35" text-anchor="middle" fill="#122b46">create-ticket</text>
-<path d="M550 82H591" fill="none" stroke="#6a819f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M598 82l-8 -5v10z" fill="#6a819f" />
-<rect x="600" y="51" width="216" height="62" rx="12" fill="#ffffff" stroke="#cbd9e8" stroke-width="1.35"/>
-<g transform="translate(624.8 71) scale(0.916667)"><path d="M6 3h12q3 0 3 3v8q0 3-3 3h-8l-6.5 4v-5q-.5-.8-.5-2V6q0-3 3-3ZM7.5 8h9m-9 4h5" fill="none" stroke="#275ec3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g>
-<text x="724.0" y="87.4" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="600" letter-spacing="-0.35" text-anchor="middle" fill="#122b46">discuss-ticket</text>
-<path d="M446 113V161" fill="none" stroke="#6a819f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M446 168l-5 -8h10z" fill="#6a819f" />
-<path d="M708 113V161" fill="none" stroke="#6a819f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M708 168l-5 -8h10z" fill="#6a819f" />
+<rect x="343" y="51" width="268" height="62" rx="12" fill="#ffffff" stroke="#cbd9e8" stroke-width="1.35"/>
+<g transform="translate(358.5 71) scale(0.916667)"><path d="M6 3h12q3 0 3 3v8q0 3-3 3h-8l-6.5 4v-5q-.5-.8-.5-2V6q0-3 3-3ZM7.5 8h9m-9 4h5" fill="none" stroke="#275ec3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="493" y="87.4" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="600" letter-spacing="-0.35" text-anchor="middle" fill="#122b46">discuss-implementation</text>
+<path d="M611 82H642" fill="none" stroke="#6a819f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M649 82l-8 -5v10z" fill="#6a819f" />
+<rect x="651" y="51" width="165" height="62" rx="12" fill="#ffffff" stroke="#cbd9e8" stroke-width="1.35"/>
+<g transform="translate(657 71) scale(0.916667)"><path d="M4 4.5h16q2 0 2 2V10a2 2 0 0 0 0 4v3.5q0 2-2 2H4q-2 0-2-2V14a2 2 0 0 0 0-4V6.5q0-2 2-2ZM12 9v6m-3-3h6" fill="none" stroke="#275ec3" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="749.5" y="87.4" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="600" letter-spacing="-0.35" text-anchor="middle" fill="#122b46">create-ticket</text>
+<path d="M477 113V161" fill="none" stroke="#6a819f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M477 168l-5 -8h10z" fill="#6a819f" />
+<path d="M733 113V161" fill="none" stroke="#6a819f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M733 168l-5 -8h10z" fill="#6a819f" />
 <rect x="24" y="170" width="792" height="116" rx="14" fill="#e2f7f4" stroke="#78c5bf" stroke-width="1.4"/>
 <g transform="translate(46.5 194.5) scale(1.125)"><path d="M6.5 7L1.5 12l5 5M17.5 7l5 5-5 5M14 4l-4 16" fill="none" stroke="#00776f" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" /></g>
 <text x="86" y="214" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" letter-spacing="-0.55" text-anchor="start" fill="#122b46">implement-ticket</text>

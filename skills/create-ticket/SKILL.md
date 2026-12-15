@@ -52,6 +52,7 @@ Fill everything else the context supports, using only values that already exist 
 - **Cycle or sprint**: the current one when the user is picking it up now
 - **Estimate**: only when the team uses estimates and the scope is clear
 - **Relations and links**: related or blocking tickets, plus PRs, docs, dashboards or threads the user mentioned
+- **ADR**: when the work comes from `discuss-implementation` with an ADR, link it on every ticket: in Jira as a Confluence page link, in Linear as a link attachment
 
 Look up the allowed values first (labels, projects, cycles, components, priorities, Jira required fields for the issue type). Leave a field empty rather than guess when nothing points to a value
 
@@ -61,4 +62,4 @@ Show the draft: title, team or project, type, assignee, the other fields set, an
 
 The body is Markdown. When a Jira tool asks for a content format, choose Markdown
 
-Finish with the key and link of each ticket. When it came from a code finding or the user wants it done now, offer `discuss-ticket` or `implement-ticket` for it
+Finish with the key and link of each ticket. When it came from a code finding or the user wants it done now, offer `discuss-implementation` or `implement-ticket` for it
