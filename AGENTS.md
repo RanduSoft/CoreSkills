@@ -9,7 +9,7 @@ Workflow: trunk
 Update all of these in the same change:
 
 - The skills table in `README.md`: a linked row for each skill, an unlinked row for each planned one
-- Both workflow diagrams, `.github/assets/workflow-dark.svg` and `.github/assets/workflow-light.svg`, for every skill in the flow. `ticket-tracker` stays out of the diagram since every skill uses it
+- Both workflow diagrams, `.github/assets/workflow-dark.svg` and `.github/assets/workflow-light.svg`, for every skill in the flow. `ticket-tracker` stays out of the diagram since every skill uses it, and `recap` since it sits outside the flow
 - Every reference to the skill in other skills and in the README
 
 Then run the check, which CI also runs on every push:

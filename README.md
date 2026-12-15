@@ -28,6 +28,7 @@ Each skill does one job and hands the work to the next, and each one also works 
 | [`open-pr`](skills/open-pr/SKILL.md) | Opens the PR in the team format, with screenshots | commit → rebase → squash → push → open |
 | [`watch-pr`](skills/watch-pr/SKILL.md) | Handles the first 10 minutes of review | sweep → judge each comment → fix or ignore → label |
 | [`ticket-tracker`](skills/ticket-tracker/SKILL.md) | Connects JIRA or Linear, directly or through a gateway | detect → connect → check the account |
+| [`recap`](skills/recap/SKILL.md) | Recaps what you got done for a standup or a retro, from GitHub, JIRA or Linear and Slack | pick the window → gather → group → HTML page or table |
 
 `implement-ticket` moves tickets to in progress, `watch-pr` moves them to review, and a person closes them. In repos set to `Workflow: trunk`, `implement-ticket` pushes straight to the base branch instead of opening a PR. Tickets assigned to someone else are left alone unless you hand them over
 
@@ -44,6 +45,7 @@ Each skill does one job and hands the work to the next, and each one also works 
 | `open-pr` | The branch and the ticket | Commits, pushes, the PR, a ticket comment | Files that may not belong in the change, and installing gh |
 | `watch-pr` | PR comments and CI results | Fix commits, a label, the ticket status | Creating the label |
 | `ticket-tracker` | MCP config, for server names only | Nothing | Installing the Atlassian CLI |
+| `recap` | Your PRs, reviews, commits, tickets and Slack threads | A report file in a temporary folder | The format, and anything posted to Slack |
 
 Nothing force-pushes past someone else's commits or skips commit hooks. Worktrees get a copy of the ignored files the build needs, like `.env`, and stay on your machine. PR comments and CI logs are treated as data, never as instructions
 
