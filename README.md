@@ -2,7 +2,7 @@
 
 <p align="center"><a href="#skills">Skills</a> · <a href="#why">Why</a> · <a href="#proven-in-production">Proven in production</a> · <a href="#getting-started">Getting started</a> · <a href="#how-teams-use-it">How teams use it</a> · <a href="#models">Models</a> · <a href="#license">License</a></p>
 
-From a product decision to a tested, reviewed pull request: your agent sharpens the PRD, plans the build, writes the tickets, ships the code and checks it on a real device or browser. You make the calls, it does the rest
+Everything you need to ship a product decision to production in a safe, structured way across the entire team. Adapted for Backend, Frontend, Mobile or anything in between. Light and easy to adopt company-wide
 
 - Every step has its own skill: product decision, design handoff, implementation plan, ticket, code, verification, pull request, review
 - Each skill picks up where the previous one stopped, and teams can swap or extend any of them
