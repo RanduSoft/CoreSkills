@@ -82,7 +82,7 @@ Compared with BMAD 7.2 and OpenSpec 2.4, December 2026
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/proven-in-production-dark.svg"><img alt="Proven in production" src=".github/assets/proven-in-production-light.svg" width="100%"></picture>
 
-We've worked this way daily at [RanduSoft](https://randusoft.ro) for the past 11 months, reshaping the workflow almost every week. In that time it shipped 20+ new iOS apps, 5+ native Android ports, regular updates to 60+ mobile apps, web apps and games for mobile, desktop and the web. This repo is newer: it turns that workflow into generic skills any team can adopt
+We've worked this way daily at [RanduSoft](https://randusoft.ro) for the past 11 months, reshaping the workflow almost every week. In that time we shipped 20+ new iOS apps, 5+ native Android ports, regular updates to 60+ mobile apps, web apps and games for mobile, desktop and the web. This repo is newer: it turns that workflow into generic skills any team can adopt
 
 <a name="getting-started"></a>
 
