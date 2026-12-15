@@ -7,7 +7,7 @@ Everything you need to ship a product decision to production in a safe, structur
 - Every step has its own skill: product decision, design handoff, implementation plan, ticket, code, verification, pull request, review
 - Each skill picks up where the previous one stopped, and teams can swap or extend any of them
 - Plain Markdown that teams edit for their own repos, with no CLIs or hooks to remove later
-- Install them with a single command, whether you use Claude Code, Codex, Cursor or another agent
+- One-command install and update for any agent and harness
 
 <a name="skills"></a>
 
