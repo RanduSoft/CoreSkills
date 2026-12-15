@@ -2,7 +2,7 @@
 
 <p align="center"><a href="#skills">Skills</a> · <a href="#why">Why</a> · <a href="#proven-in-production">Proven in production</a> · <a href="#getting-started">Getting started</a> · <a href="#how-teams-use-it">How teams use it</a> · <a href="#models">Models</a> · <a href="#license">License</a></p>
 
-Paste a Jira or Linear ticket and get back a verified pull request, checked on a real device or browser and through its first round of review. Once a product decision is made, each skill takes the work one step further until it's done
+Paste a JIRA or Linear ticket and get back a verified pull request, checked on a real device or browser and through its first round of review. Once a product decision is made, each skill takes the work one step further until it's done
 
 - Every step has its own skill: product decision, design handoff, implementation plan, ticket, code, verification, pull request, review
 - Each skill picks up where the previous one stopped, and teams can swap or extend any of them
@@ -27,7 +27,7 @@ Each skill does one job and hands the work to the next, and each one also works 
 | [`verify-change`](skills/verify-change/SKILL.md) | Tests the change in a simulator, emulator or browser | pick the target → run → test around the change → screenshots |
 | [`open-pr`](skills/open-pr/SKILL.md) | Opens the PR in the team format, with screenshots | commit → rebase → squash → push → open |
 | [`watch-pr`](skills/watch-pr/SKILL.md) | Handles the first 10 minutes of review | sweep → judge each comment → fix or ignore → label |
-| [`ticket-tracker`](skills/ticket-tracker/SKILL.md) | Connects Jira or Linear, directly or through a gateway | detect → connect → check the account |
+| [`ticket-tracker`](skills/ticket-tracker/SKILL.md) | Connects JIRA or Linear, directly or through a gateway | detect → connect → check the account |
 
 `implement-ticket` moves tickets to in progress, `watch-pr` moves them to review, and a person closes them. In repos set to `Workflow: trunk`, `implement-ticket` pushes straight to the base branch instead of opening a PR. Tickets assigned to someone else are left alone unless you hand them over
 
@@ -61,7 +61,7 @@ AI frameworks are sets of prompts, often bundled with CLIs and git hooks that a 
 - An agent loads a skill only when the task needs it, so it reads less and AI costs stay low
 - Skills are plain files that a team can edit or delete at any time
 - New models arrive every few months, and updating a skill for one takes minutes
-- A well written Jira or Linear ticket works as the spec for every role
+- A well written JIRA or Linear ticket works as the spec for every role
 
 CoreSkills standardizes the process around the tracker and leaves each team free to adapt the skills
 
@@ -69,9 +69,9 @@ CoreSkills standardizes the process around the tracker and leaves each team free
 
 | | CoreSkills | BMAD Method | OpenSpec |
 | --- | --- | --- | --- |
-| Where the spec lives | Jira or Linear tickets and Confluence PRDs, where product, design, QA and engineering already work | Markdown in the repo (`_bmad-output/`), synced to a tracker on demand | Markdown in the repo (`openspec/`) |
+| Where the spec lives | JIRA or Linear tickets and Confluence PRDs, where product, design, QA and engineering already work | Markdown in the repo (`_bmad-output/`), synced to a tracker on demand | Markdown in the repo (`openspec/`) |
 | What lands in your repo | Nothing unless you choose project scope, then plain skill files | `_bmad/` and `_bmad-output/` folders, plus its CLI | An `openspec/` folder and skills, plus a Node CLI |
-| Tracker | Built around Jira and Linear: claims, status, comments, tickets | Integrations described as still maturing, synced when you run it | None documented |
+| Tracker | Built around JIRA and Linear: claims, status, comments, tickets | Integrations described as still maturing, synced when you run it | None documented |
 | Checked before review | Build, tests and the running app on a simulator, emulator or browser, with screenshots in the PR | Left to the build step and the team | Left to the team |
 | Adopting it | One skill at a time, next to whatever you already use | A method with named agent roles, plus a lighter lane for small changes | A propose, apply and archive cycle for every change |
 | Removing it | Delete the skill folders | Uninstall, then clean up the generated folders | Uninstall the CLI, then remove its skills and folders |
@@ -101,7 +101,7 @@ We've worked this way daily at [RanduSoft](https://randusoft.ro) for the past 11
    gh skill install RanduSoft/CoreSkills --all --scope user
    ```
 
-4. In your project, type `connect Jira` or `connect Linear`, then paste a ticket link and ask the agent to fix it
+4. In your project, type `connect JIRA` or `connect Linear`, then paste a ticket link and ask the agent to fix it
 
 Describe what you want and the agent picks the skill:
 
@@ -112,7 +112,7 @@ Describe what you want and the agent picks the skill:
 | Report a bug | "file a bug: the login button does nothing on iPad" |
 | Check a change | "test this in the simulator" |
 
-The skills offer to install anything else they need, like Xcode or Android Studio tools for the simulator check, or the Atlassian CLI as a Jira fallback
+The skills offer to install anything else they need, like Xcode or Android Studio tools for the simulator check, or the Atlassian CLI as a JIRA fallback
 
 To share the skills with a team, install them with `--scope project` and commit them through review like any other change. `--agent` skips the agent question, behind a firewall `gh skill install ./CoreSkills --from-local --all` works from a clone, and `gh skill update --all` updates them. `gh skill` is still in preview, so its flags may change
 

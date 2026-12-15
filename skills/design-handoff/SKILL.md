@@ -15,7 +15,7 @@ Include a detail when leaving it out could change what someone builds, how they 
 
 ## Inputs
 
-- **The PRD**: a Confluence page, from the link the user gives or a Confluence search for the feature, through the Atlassian MCP, the same one Jira uses. When the team tracks work in Linear, ask where its PRDs live instead
+- **The PRD**: a Confluence page, from the link the user gives or a Confluence search for the feature, through the Atlassian MCP, the same one JIRA uses. When the team tracks work in Linear, ask where its PRDs live instead
 - **The design**: the Figma file or the frames and flows in scope, through the official Figma MCP, connected directly or through a gateway like Runlayer. [references/figma.md](references/figma.md) has the setup, the tools and the order to inspect a file in
 - **The design system**: whatever the team uses, through the Figma MCP's library tools and Code Connect, plus the design system's own MCP when one is connected. Search the tool catalog for its name to find it
 - **The discussion**: the Figma file's comments, where decisions often hide
@@ -53,7 +53,7 @@ Flag only gaps that change what gets built. Designers settle plenty of details a
 
 ### Tickets
 
-Draft the tickets with `create-ticket`, using its feature template, one ticket per piece of behaviour that can ship on its own. Each gets its story and acceptance criteria from the PRD, the frame and prototype links, the relevant states, components, dependencies and open questions. The designer and the team decide the split, and every draft is shown before anything reaches Jira or Linear
+Draft the tickets with `create-ticket`, using its feature template, one ticket per piece of behaviour that can ship on its own. Each gets its story and acceptance criteria from the PRD, the frame and prototype links, the relevant states, components, dependencies and open questions. The designer and the team decide the split, and every draft is shown before anything reaches JIRA or Linear
 
 ## Questions
 

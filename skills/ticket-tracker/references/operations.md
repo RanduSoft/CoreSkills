@@ -2,7 +2,7 @@
 
 Names as the official servers expose them. Gateways may add prefixes or suffixes, and other servers use their own names, so match by what the tool does
 
-| Operation | Linear | Jira (Atlassian) |
+| Operation | Linear | JIRA (Atlassian) |
 | --- | --- | --- |
 | Current user | `whoami` | `getJiraCurrentUser` or `atlassianUserInfo` |
 | Read a ticket | `get_issue` | `getJiraIssue` |
@@ -30,13 +30,13 @@ Names as the official servers expose them. Gateways may add prefixes or suffixes
 - Linear has no issue types. Bug, feature and the like are labels
 - Older Linear servers name the current user tool `get_authenticated_user`
 
-## Jira notes
+## JIRA notes
 
 - The Atlassian v2 server lists only its main tools. Reach the rest (transitions, projects, issue type fields, user lookup) through `discover`, then `executeRead` or `executeWrite`
 - Older v1 connections use `getVisibleJiraProjects`, `getTransitionsForJiraIssue`, `addCommentToJiraIssue` and `getJiraProjectIssueTypesMetadata`
 - Self hosted servers like `sooperset/mcp-atlassian` use snake case: `jira_get_issue`, `jira_search`, `jira_create_issue`, `jira_update_issue`, `jira_transition_issue`, `jira_add_comment`
 
-## Jira through acli
+## JIRA through acli
 
 The fallback when the Atlassian MCP is down. Install with `brew tap atlassian/homebrew-acli && brew install acli`, sign in with `acli jira auth login --web`
 

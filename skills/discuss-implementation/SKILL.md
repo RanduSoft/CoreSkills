@@ -1,6 +1,6 @@
 ---
 name: discuss-implementation
-description: Work out how to build something before the tickets are written, through a short Q&A grounded in the code, related repos and the design, and record lasting decisions as an ADR in Confluence that the tickets then link. Takes a PRD, a design, an idea or an existing Jira or Linear ticket. Use when the user wants to discuss, scope, estimate or plan an implementation, decide on an approach or architecture, write an ADR, or asks what a ticket is about or how to tackle it
+description: Work out how to build something before the tickets are written, through a short Q&A grounded in the code, related repos and the design, and record lasting decisions as an ADR in Confluence that the tickets then link. Takes a PRD, a design, an idea or an existing JIRA or Linear ticket. Use when the user wants to discuss, scope, estimate or plan an implementation, decide on an approach or architecture, write an ADR, or asks what a ticket is about or how to tackle it
 ---
 
 # Discuss implementation

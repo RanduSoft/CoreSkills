@@ -1,6 +1,6 @@
 ---
 name: open-pr
-description: Commit and open a GitHub pull request with the gh CLI, titled after its Jira or Linear ticket, with a Purpose, Implementation, Demo and Ticket body and screenshots or recordings uploaded, then hand it to watch-pr. Use when the user asks to open, create or raise a PR, or to send work for review. Also called by implement-ticket for each ticket in repos that work through PRs
+description: Commit and open a GitHub pull request with the gh CLI, titled after its JIRA or Linear ticket, with a Purpose, Implementation, Demo and Ticket body and screenshots or recordings uploaded, then hand it to watch-pr. Use when the user asks to open, create or raise a PR, or to send work for review. Also called by implement-ticket for each ticket in repos that work through PRs
 ---
 
 # Open PR
@@ -82,7 +82,7 @@ The repo's PR template when it has one, filled in properly. Otherwise these sect
 ## 8. Link the ticket
 
 - Linear attaches the PR on its own when the branch name or title contains the issue key, if the team has the GitHub integration
-- Jira shows it under Development when the key is in the branch, title or a commit and the integration is installed
+- JIRA shows it under Development when the key is in the branch, title or a commit and the integration is installed
 - If the link didn't attach and the ticket is the user's, comment on the ticket with it. Leave the status alone, `watch-pr` moves it at the end of its window
 
 ## 9. Watch it

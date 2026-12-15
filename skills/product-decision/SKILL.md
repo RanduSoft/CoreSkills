@@ -9,7 +9,7 @@ The product owner owns the product and the PRD. This skill drafts, checks and as
 
 ## 1. Gather the sources
 
-- The PRD, brief, shaping doc or research the product owner points to. PRDs live in Confluence: take the page link the product owner gives, or search Confluence for the feature, through the Atlassian MCP, the same one Jira uses. When the team tracks work in Linear, ask where its PRDs live instead. A new PRD gets drafted for the same place
+- The PRD, brief, shaping doc or research the product owner points to. PRDs live in Confluence: take the page link the product owner gives, or search Confluence for the feature, through the Atlassian MCP, the same one JIRA uses. When the team tracks work in Linear, ask where its PRDs live instead. A new PRD gets drafted for the same place
 - The team's PRD template, when there is one
 - Related tickets and earlier decisions, through the `ticket-tracker` skill
 - When the feature changes an existing product, the code close to it, read only, for current behaviour and constraints like the data model
