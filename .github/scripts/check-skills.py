@@ -26,10 +26,10 @@ for name in skills:
         errors.append(f"skills/{name}/SKILL.md declares name '{declared}', expected '{name}'")
 
 readme = README.read_text()
-table = re.search(r"^\| Skill \| Does \|.*?(?=\n\n)", readme, re.M | re.S)
-if not table:
+tables = re.findall(r"^\| Skill \| Does \|.*?(?=\n\n|\Z)", readme, re.M | re.S)
+if not tables:
     errors.append("README has no skills table starting with '| Skill | Does |'")
-table_text = table.group(0) if table else ""
+table_text = "\n".join(tables)
 linked = set(re.findall(r"^\| \[`([a-z0-9-]+)`\]\(skills/([a-z0-9-]+)/SKILL\.md\) \|", table_text, re.M))
 planned = set(re.findall(r"^\| `([a-z0-9-]+)` \|", table_text, re.M))
 for name, folder in linked:

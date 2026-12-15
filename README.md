@@ -27,10 +27,17 @@ Each skill does one job and hands the work to the next, and each one also works 
 | [`verify-change`](skills/verify-change/SKILL.md) | Tests the change in a simulator, emulator or browser | pick the target → run → test around the change → screenshots |
 | [`open-pr`](skills/open-pr/SKILL.md) | Opens the PR in the team format, with screenshots | commit → rebase → squash → push → open |
 | [`watch-pr`](skills/watch-pr/SKILL.md) | Handles the first 10 minutes of review | sweep → judge each comment → fix or ignore → label |
-| [`ticket-tracker`](skills/ticket-tracker/SKILL.md) | Connects JIRA or Linear, directly or through a gateway | detect → connect → check the account |
-| [`recap`](skills/recap/SKILL.md) | Recaps what you got done for a standup or a retro, from GitHub, JIRA or Linear and Slack | pick the window → gather → group → HTML page or table |
 
 `implement-ticket` moves tickets to in progress, `watch-pr` moves them to review, and a person closes them. In repos set to `Workflow: trunk`, `implement-ticket` pushes straight to the base branch instead of opening a PR. Tickets assigned to someone else are left alone unless you hand them over
+
+### Utilities
+
+On-demand helpers outside the main flow. Run them whenever you need them. The other skills also call `ticket-tracker` on their own whenever they need JIRA or Linear
+
+| Skill | Does | Steps |
+| --- | --- | --- |
+| [`ticket-tracker`](skills/ticket-tracker/SKILL.md) | Connects JIRA or Linear, directly or through a gateway | detect → connect → check the account |
+| [`recap`](skills/recap/SKILL.md) | Recaps what you got done for a standup or a retro, from GitHub, JIRA or Linear and Slack | pick the window → gather → group → HTML page or table |
 
 <details>
 <summary><b>What the skills do on their own</b></summary>
