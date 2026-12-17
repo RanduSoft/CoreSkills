@@ -114,14 +114,7 @@ This repo is the result of those learnings, with the skills turned into a generi
 
 4. In your project, type `connect JIRA` or `connect Linear`, then paste a ticket link and ask the agent to fix it
 
-Describe what you want and the agent picks the skill:
-
-| You want to | Type something like |
-| --- | --- |
-| Understand a ticket | "what's ABC-123 about?" |
-| Get it done | "fix ABC-123" or "work on ABC-123 and ABC-124" |
-| Report a bug | "file a bug: the login button does nothing on iPad" |
-| Check a change | "test this in the simulator" |
+Not sure what to type? Copy one of the [examples](#how-teams-use-it)
 
 The skills offer to install anything else they need, like Xcode or Android Studio tools for the simulator check, or the Atlassian CLI as a JIRA fallback
 
@@ -132,6 +125,24 @@ To share the skills with a team, install them with `--scope project` and commit 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/how-teams-use-it-dark.svg"><img alt="How teams use it" src=".github/assets/how-teams-use-it-light.svg" width="100%"></picture>
 
 Each team adds its own skills on top of these, and each repo adds its conventions in `AGENTS.md` or `CLAUDE.md`. Whatever a repo's rules say about commits, PRs, builds or tests wins over the skills' defaults, so a mobile team and a backend team can work in different ways from the same base
+
+### Copy, paste, go
+
+Type one of these into your agent and swap in your own ticket number or link. In Codex, start with `$` instead of `/`
+
+| Type this | What happens |
+| --- | --- |
+| `/implement-ticket ABC-123` | Starts on a ticket that already exists, asks you how to solve it, builds and tests it, then opens the PR |
+| `/implement-ticket ABC-123 ABC-124` | Does the same for several tickets at once, with a PR for each |
+| `/create-ticket the login button does nothing on iPad` | Writes the ticket for you and shows it before creating it |
+| `/discuss-implementation ABC-123` | Explains the ticket in plain words and helps you decide how to build it, without changing any code |
+| `/product-decision <Confluence link>` | Reads your PRD, tells you what's missing and asks you the open questions one by one |
+| `/design-handoff <Figma link>` | Writes the handoff notes for your design |
+| `/verify-change` | Opens the app, tests what was just changed and takes screenshots |
+| `/open-pr` | Sends your finished work for review |
+| `/recap standup` | Tells you what you did since the last working day |
+
+Plain words work too: "fix ABC-123" does the same as `/implement-ticket ABC-123`. When the agent needs something from you, it asks
 
 <a name="models"></a>
 
