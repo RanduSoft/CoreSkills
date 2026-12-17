@@ -1,6 +1,6 @@
 <h1><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.svg"><img alt="CoreSkills, AI agent skills for the whole SDLC. Standardize the process, not the tools" src=".github/assets/hero-light.svg" width="100%"></picture></h1>
 
-<p align="center"><a href="#skills">Skills</a> · <a href="#why">Why</a> · <a href="#proven-in-production">Proven in production</a> · <a href="#getting-started">Getting started</a> · <a href="#how-teams-use-it">How teams use it</a> · <a href="#models">Models</a> · <a href="#license">License</a></p>
+<p align="center"><a href="#skills">Skills</a> · <a href="#why">Why</a> · <a href="#proven-in-production">Proven in production</a> · <a href="#getting-started">Getting started</a> · <a href="#how-teams-use-it">How teams use it, with examples</a> · <a href="#models">Models</a> · <a href="#license">License</a></p>
 
 Everything you need to ship a product decision to production in a safe, structured way across the entire team. Adapted for Backend, Frontend, Mobile or anything in between. Light and easy to adopt company-wide
 
@@ -122,13 +122,11 @@ To share the skills with a team, install them with `--scope project` and commit 
 
 <a name="how-teams-use-it"></a>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/how-teams-use-it-dark.svg"><img alt="How teams use it" src=".github/assets/how-teams-use-it-light.svg" width="100%"></picture>
+## <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/how-teams-use-it-dark.svg"><img alt="How teams use it, with examples" src=".github/assets/how-teams-use-it-light.svg" width="100%"></picture>
 
 Each team adds its own skills on top of these, and each repo adds its conventions in `AGENTS.md` or `CLAUDE.md`. Whatever a repo's rules say about commits, PRs, builds or tests wins over the skills' defaults, so a mobile team and a backend team can work in different ways from the same base
 
-### Copy, paste, go
-
-Type one of these into your agent and swap in your own ticket number or link. In Codex, start with `$` instead of `/`
+Type any of these into your agent with your own ticket number or link. In Codex, start with `$` instead of `/`
 
 | Type this | What happens |
 | --- | --- |
@@ -142,7 +140,7 @@ Type one of these into your agent and swap in your own ticket number or link. In
 | `/open-pr` | Sends your finished work for review |
 | `/recap standup` | Tells you what you did since the last working day |
 
-Plain words work too: "fix ABC-123" does the same as `/implement-ticket ABC-123`. When the agent needs something from you, it asks
+Plain words work too, like "fix ABC-123"
 
 <a name="models"></a>
 
